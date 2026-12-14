@@ -95,14 +95,14 @@ LOOKS["freeze"] = dict(        # time stopped at night: cold blue, a little drai
     haze=dict(color="#1b3a5c", start=25.0, scale=45.0, max=0.85),
     dof=((18.0, 1.5), (10.0, 6.5), (5.5, 10.0)),
     sun=dict(energy=4.0, elev=50.0, az=35.0, color="#cfe3ff", angle=2.0),
-    ambient=dict(color="#5d86d6", strength=0.55))
+    ambient=dict(color="#5d86d6", strength=0.55), night=True)
 LOOKS["street_night"] = dict(  # a dark rainy street: low moonlight, lamps and headlights carry the scene
     exposure=-0.1, sat=1.0, contrast=0.12, lift=(0.0, 0.0, 0.015),
     bloom=0.7, bloom_threshold=0.8, bloom_size=0.65,
     haze=dict(color="#0b1622", start=20.0, scale=40.0, max=0.9),
     dof=((18.0, 1.5), (10.0, 6.5), (5.5, 10.0)),
     sun=dict(energy=1.3, elev=40.0, az=35.0, color="#b8c6ff", angle=2.0),
-    ambient=dict(color="#3e4f8f", strength=0.3))
+    ambient=dict(color="#3e4f8f", strength=0.3), night=True)
 LOOKS["aerial"] = dict(LOOKS["day"], haze=None,
                        dof=((18.0, 0.0), (10.0, 0.0), (5.5, 0.0)))     # high aerials: no haze wash, no blur
 SET_LOOK = {"baseplate": "day", "baseplate_night": "night", "driveway": "day", "interior": "interior",

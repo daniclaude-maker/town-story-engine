@@ -731,7 +731,7 @@ def rain(k):
 
 def rain_frozen(k):
     """Rain stopped in mid-air: short beads hanging from z 0 to 22 over 44 x 36 studs."""
-    _drops(k, 2200, (0.12, 0.12, 0.34), (-22, -18, 0.3, 22, 18, 22), "#dbeafe", 1.2, 11)
+    _drops(k, 2600, (0.06, 0.06, 0.18), (-22, -18, 0.3, 22, 18, 22), "#cfe6ff", 0.5, 11)
 
 
 def fireball(k):

@@ -1287,7 +1287,7 @@
     "leo": [
      0,
      -9.5,
-     45
+     25
     ]
    },
    "props": [
@@ -1341,32 +1341,6 @@
        0
       ]
      ]
-    },
-    {
-     "prop": "headlight_beams",
-     "name": "beams",
-     "pos": [
-      -95,
-      -9.5,
-      0
-     ],
-     "yaw": -90,
-     "path": [
-      [
-       0,
-       -95,
-       -9.5,
-       -90,
-       0
-      ],
-      [
-       1.7,
-       -45,
-       -9.5,
-       -90,
-       0
-      ]
-     ]
     }
    ],
    "do": [
@@ -1395,7 +1369,7 @@
      "on": "leo",
      "size": "medium",
      "height": "chest",
-     "az": -55
+     "az": -35
     }
    ],
    "life": [
@@ -1411,7 +1385,7 @@
     "leo": [
      0,
      -9.5,
-     45
+     25
     ]
    },
    "props": [
@@ -1465,32 +1439,6 @@
        0
       ]
      ]
-    },
-    {
-     "prop": "headlight_beams",
-     "name": "beams",
-     "pos": [
-      -45,
-      -9.5,
-      0
-     ],
-     "yaw": -90,
-     "path": [
-      [
-       0,
-       -45,
-       -9.5,
-       -90,
-       0
-      ],
-      [
-       2.2,
-       -24,
-       -9.5,
-       -90,
-       0
-      ]
-     ]
     }
    ],
    "do": [
@@ -1517,14 +1465,14 @@
      "on": "leo",
      "size": "medium",
      "height": "chest",
-     "az": -55
+     "az": -35
     },
     {
      "at": "w4",
      "on": "leo",
      "size": "close",
      "height": "chest",
-     "az": -55
+     "az": -35
     }
    ],
    "life": [
@@ -1540,7 +1488,7 @@
     "leo": [
      0,
      -9.5,
-     45
+     25
     ]
    },
    "props": [
@@ -1594,32 +1542,6 @@
        0
       ]
      ]
-    },
-    {
-     "prop": "headlight_beams",
-     "name": "beams",
-     "pos": [
-      -24,
-      -9.5,
-      0
-     ],
-     "yaw": -90,
-     "path": [
-      [
-       0,
-       -24,
-       -9.5,
-       -90,
-       0
-      ],
-      [
-       2.1,
-       -12,
-       -9.5,
-       -90,
-       0
-      ]
-     ]
     }
    ],
    "do": [
@@ -1638,14 +1560,14 @@
      "on": "leo",
      "size": "close",
      "height": "chest",
-     "az": -55
+     "az": -35
     },
     {
      "at": "w4",
      "on": "leo",
      "size": "wide",
      "height": "ground",
-     "az": -55
+     "az": -35
     }
    ],
    "life": [
@@ -1661,7 +1583,7 @@
     "leo": [
      0,
      -9.5,
-     45
+     25
     ]
    },
    "props": [
@@ -1726,32 +1648,6 @@
        0
       ]
      ]
-    },
-    {
-     "prop": "headlight_beams",
-     "name": "beams",
-     "pos": [
-      -12,
-      -9.5,
-      0
-     ],
-     "yaw": -90,
-     "path": [
-      [
-       0,
-       -12,
-       -9.5,
-       -90,
-       0
-      ],
-      [
-       "w2",
-       -7.8,
-       -9.5,
-       -90,
-       0
-      ]
-     ]
     }
    ],
    "do": [
@@ -1791,7 +1687,7 @@
      "on": "leo",
      "size": "close",
      "height": "chest",
-     "az": -55
+     "az": -35
     },
     {
      "at": "w3",
@@ -1834,16 +1730,6 @@
     {
      "prop": "car",
      "name": "car",
-     "pos": [
-      -7.8,
-      -9.5,
-      0
-     ],
-     "yaw": -90
-    },
-    {
-     "prop": "headlight_beams",
-     "name": "beams",
      "pos": [
       -7.8,
       -9.5,
@@ -1920,16 +1806,6 @@
       0
      ],
      "yaw": -90
-    },
-    {
-     "prop": "headlight_beams",
-     "name": "beams",
-     "pos": [
-      -7.8,
-      -9.5,
-      0
-     ],
-     "yaw": -90
     }
    ],
    "do": [
@@ -1994,16 +1870,6 @@
     {
      "prop": "car",
      "name": "car",
-     "pos": [
-      -7.8,
-      -9.5,
-      0
-     ],
-     "yaw": -90
-    },
-    {
-     "prop": "headlight_beams",
-     "name": "beams",
      "pos": [
       -7.8,
       -9.5,
@@ -2081,16 +1947,6 @@
       0
      ],
      "yaw": -90
-    },
-    {
-     "prop": "headlight_beams",
-     "name": "beams",
-     "pos": [
-      -7.8,
-      -9.5,
-      0
-     ],
-     "yaw": -90
     }
    ],
    "do": [
@@ -2141,16 +1997,6 @@
     {
      "prop": "car",
      "name": "car",
-     "pos": [
-      -7.8,
-      -9.5,
-      0
-     ],
-     "yaw": -90
-    },
-    {
-     "prop": "headlight_beams",
-     "name": "beams",
      "pos": [
       -7.8,
       -9.5,
@@ -2228,16 +2074,6 @@
       0
      ],
      "yaw": -90
-    },
-    {
-     "prop": "headlight_beams",
-     "name": "beams",
-     "pos": [
-      -7.8,
-      -9.5,
-      0
-     ],
-     "yaw": -90
     }
    ],
    "do": [
@@ -2297,16 +2133,6 @@
     {
      "prop": "car",
      "name": "car",
-     "pos": [
-      -7.8,
-      -9.5,
-      0
-     ],
-     "yaw": -90
-    },
-    {
-     "prop": "headlight_beams",
-     "name": "beams",
      "pos": [
       -7.8,
       -9.5,
@@ -2377,16 +2203,6 @@
     {
      "prop": "car",
      "name": "car",
-     "pos": [
-      -7.8,
-      -9.5,
-      0
-     ],
-     "yaw": -90
-    },
-    {
-     "prop": "headlight_beams",
-     "name": "beams",
      "pos": [
       -7.8,
       -9.5,
@@ -2470,16 +2286,6 @@
       0
      ],
      "yaw": -90
-    },
-    {
-     "prop": "headlight_beams",
-     "name": "beams",
-     "pos": [
-      -7.8,
-      -9.5,
-      0
-     ],
-     "yaw": -90
     }
    ],
    "do": [
@@ -2544,16 +2350,6 @@
     {
      "prop": "car",
      "name": "car",
-     "pos": [
-      -11,
-      -9.5,
-      0
-     ],
-     "yaw": -90
-    },
-    {
-     "prop": "headlight_beams",
-     "name": "beams",
      "pos": [
       -11,
       -9.5,
@@ -2632,16 +2428,6 @@
     {
      "prop": "car",
      "name": "car",
-     "pos": [
-      -11,
-      -9.5,
-      0
-     ],
-     "yaw": -90
-    },
-    {
-     "prop": "headlight_beams",
-     "name": "beams",
      "pos": [
       -11,
       -9.5,
@@ -2728,16 +2514,6 @@
     {
      "prop": "car",
      "name": "car",
-     "pos": [
-      -11,
-      -9.5,
-      0
-     ],
-     "yaw": -90
-    },
-    {
-     "prop": "headlight_beams",
-     "name": "beams",
      "pos": [
       -11,
       -9.5,

@@ -49,7 +49,7 @@ def rain_fall(dur, x=0, y=-6, hide=None):
 
 def car(x0, x1=None, t1=None):
     out = []
-    for prop, nm in (("car", "car"), ("headlight_beams", "beams")):
+    for prop, nm in (("car", "car"),):
         c = {"prop": prop, "name": nm, "pos": [x0, CAR_Y, 0], "yaw": -90}
         if x1 is not None:
             c["path"] = [[0, x0, CAR_Y, -90, 0], [t1, x1, CAR_Y, -90, 0]]
@@ -60,7 +60,7 @@ def car(x0, x1=None, t1=None):
 FROZEN = {"prop": "rain_frozen", "name": "drops", "pos": [0, -6, 0]}
 CAR2 = {"prop": "car2", "name": "cars", "pos": [16, -17.5, 0], "yaw": 90}
 CAR_STOP = -7.8                  # front bumper ~1.6 studs from Leo
-LEO_F = [0, CAR_Y, 45]
+LEO_F = [0, CAR_Y, 25]
 LEO_Z = [0, CAR_Y, -25]
 FAM = {"leo": [0, 1, 0], "mom": [-4.2, 0, 30], "dad": [4.2, 0, -30], "grandma": [7.5, -1.5, -30]}
 CAKE = {"prop": "cake", "name": "cake", "on": "dining_table", "x": 0}
@@ -219,18 +219,18 @@ B.append(dict(NIGHT, place={"leo": LEO_F}, props=[rain_fall(1.7)] + car(-95, -45
               do=[{"who": "leo", "do": "shock", "at": "w3"},
                   {"who": "leo", "do": "face", "face": "terror", "at": "w3"}],
               shots=[{"at": 0, "on": "prop:car", "size": "wide", "height": "ground", "az": 0},
-                     {"at": "w3", "on": "leo", "size": "medium", "height": "chest", "az": -55}]))
+                     {"at": "w3", "on": "leo", "size": "medium", "height": "chest", "az": -35}]))
 # 17 lights blinding, couldn't move
 B.append(dict(NIGHT, place={"leo": LEO_F}, props=[rain_fall(2.2)] + car(-45, -24, 2.2),
               do=[{"who": "leo", "do": "flash", "color": "#fff7d6", "peak": 0.75, "half": 3.0, "at": "w2"},
                   {"who": "leo", "do": "pose", "pose": "cover", "face": "terror", "at": "w2", "keep": True}],
-              shots=[{"at": 0, "on": "leo", "size": "medium", "height": "chest", "az": -55},
-                     {"at": "w4", "on": "leo", "size": "close", "height": "chest", "az": -55}]))
+              shots=[{"at": 0, "on": "leo", "size": "medium", "height": "chest", "az": -35},
+                     {"at": "w4", "on": "leo", "size": "close", "height": "chest", "az": -35}]))
 # 18 closed my eyes
 B.append(dict(NIGHT, place={"leo": LEO_F}, props=[rain_fall(2.1)] + car(-24, -12, 2.1),
               do=[{"who": "leo", "do": "pose", "pose": "cover", "face": "sleep", "at": "w1", "keep": True}],
-              shots=[{"at": 0, "on": "leo", "size": "close", "height": "chest", "az": -55},
-                     {"at": "w4", "on": "leo", "size": "wide", "height": "ground", "az": -55}]))
+              shots=[{"at": 0, "on": "leo", "size": "close", "height": "chest", "az": -35},
+                     {"at": "w4", "on": "leo", "size": "wide", "height": "ground", "az": -35}]))
 # 19 opened: everything stopped
 stop = [dict(c, path=[[0, -12, CAR_Y, -90, 0], ["w2", CAR_STOP, CAR_Y, -90, 0]]) for c in car(-12)]
 B.append(dict(NIGHT, place={"leo": LEO_F},
@@ -239,7 +239,7 @@ B.append(dict(NIGHT, place={"leo": LEO_F},
                   {"who": "leo", "do": "flash", "color": "#a5f3fc", "peak": 0.7, "at": "w2"},
                   {"who": "leo", "do": "pose", "pose": "neutral", "face": "shock", "at": "w2"}],
               sfx=[["rise", "w2", 0.6]],
-              shots=[{"at": 0, "on": "leo", "size": "close", "height": "chest", "az": -55},
+              shots=[{"at": 0, "on": "leo", "size": "close", "height": "chest", "az": -35},
                      {"at": "w3", "on": ["leo", "prop:car"], "size": "wide", "height": "chest", "az": -20, "world_az": True}]))
 # 20 the rain was frozen
 B.append(dict(FREEZE, place={"leo": LEO_Z}, props=[FROZEN] + car(CAR_STOP),
