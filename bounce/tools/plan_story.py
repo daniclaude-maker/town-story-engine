@@ -747,6 +747,9 @@ def build_beat(plan, i):
             S.effect(t, "sfx", name="whoosh", gain=0.5)
         elif verb == "land":
             fly_to(a, t, 0.0, d.get("dur", 0.45))
+        elif verb == "flash":                        # whole-screen flash: {"color": "#a5f3fc", "peak": 0.7}
+            S.effect(t, "flash", color=d.get("color", "#ffffff"), half=d.get("half", 2.0), peak=d.get("peak", 0.6),
+                     frames=d.get("frames", 6))
         elif verb == "hide":
             a.show(t, False)
         elif verb == "vanish":                       # gone forever: poof of sparkles and the person disappears

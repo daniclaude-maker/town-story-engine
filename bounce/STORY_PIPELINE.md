@@ -367,6 +367,22 @@ walls with ivy, a real random grid maze, lanterns, moon fills, houses, the tiny 
 - **Cast**: `gary` (long grey beard) and `pizza_guy` (red cap, beard).
 - **Test**: `python bounce/run.py bounce/scenes/gktest.py ...` renders the Gatekeeper.
 
+### Superpower kit: cars, rain, frozen time (2026-12-14)
+
+Built for "Everyone Gets One Superpower" (`bounce/clips/superpower_p1`, plan made by its `tools/gen_plan.py`).
+- **Props:** `car` (blue) / `car2` (yellow): blocky sedans, front +y, so yaw -90 drives along +x; move them with a
+  `path`. `headlight_beams` (same pos/yaw/path as the car) for night. `rain`: thin streaks 100 studs tall; give it a
+  path that lowers z by ~25 a second. `rain_frozen`: beads hanging in the air. Hand items: `fireball`, `time_mark`
+  (glowing clock symbol). Name rain props something the line doesn't say ("streaks", "drops"): their size is tiny
+  on purpose so they never block or get framed.
+- **Look** `freeze`: cold blue night for "time stopped". **Verb** `flash` (`color`, `peak`, `half`): whole-screen flash
+  (lightning, headlights, the moment time stops).
+- **Facing:** an actor's forward is (-sin yaw, cos yaw): yaw 90 faces -x, yaw -90 faces +x. A shot's `az` is added to
+  the subject's yaw; the camera sits along that direction. `"world_az": true` makes az absolute.
+- **Quick look without a full preview:** `FRAME_STEP=10` makes blender_render draw every 10th frame.
+- **No graphics card (cloud):** run one render job per 2 cores (`--jobs 2`), draw at 720x1280 with 4 samples and
+  enlarge to 1080x1920 afterwards (looks the same, ~2x faster).
+
 ## 4. Render
 
 ```

@@ -673,12 +673,93 @@ def cake(k):
         k.box((0.12, 0.05, 0.05), (0.62 * math.cos(t), 0.62 * math.sin(t), 0.67), ("#ef4444", "#3b82f6")[a % 2], bevel=0.0)
 
 
+# ------------------------------------------------------------------ superpower video (2026-12-14)
+
+def _car(k, body, trim):
+    """Blocky Roblox-style car, front toward +y (yaw -90 drives it along +x). 6.4 wide, 12.4 long, 4.9 tall."""
+    glass = "#1e3a5f"
+    k.box((6.2, 12.0, 1.9), (0, 0, 1.75), body, bevel=0.3)                                 # lower body
+    k.box((5.4, 6.0, 1.9), (0, -0.8, 3.6), body, bevel=0.35)                               # cabin
+    k.box((5.5, 0.2, 1.5), (0, 2.25, 3.55), glass, rot=(-18, 0, 0), rough=0.1, bevel=0.0)  # windscreen
+    k.box((5.5, 0.2, 1.4), (0, -3.85, 3.55), glass, rot=(15, 0, 0), rough=0.1, bevel=0.0)  # rear window
+    for sx in (-1, 1):
+        k.box((0.12, 2.3, 1.3), (sx * 2.72, 0.35, 3.65), glass, rough=0.1, bevel=0.0)      # side windows
+        k.box((0.12, 2.3, 1.3), (sx * 2.72, -2.25, 3.65), glass, rough=0.1, bevel=0.0)
+        k.box((0.14, 0.25, 1.6), (sx * 2.73, -0.95, 3.6), body, bevel=0.0)                # door pillar
+        for y in (3.9, -3.9):                                                                # wheels
+            k.cyl(1.25, 0.9, (sx * 2.9, y, 1.25), "#18181b", rot=(0, 90, 0), sides=20, rough=0.8)
+            k.cyl(0.6, 0.95, (sx * 2.9, y, 1.25), "#d4d4d8", rot=(0, 90, 0), sides=14, rough=0.3)
+        k.box((0.9, 0.2, 0.55), (sx * 2.1, 6.02, 2.15), "#fff7d6", emit=6.0, bevel=0.0)    # headlights
+        k.box((0.9, 0.2, 0.45), (sx * 2.1, -6.02, 2.15), "#ff2020", emit=3.0, bevel=0.0)   # tail lights
+    k.box((6.4, 0.5, 0.6), (0, 6.1, 1.0), trim, bevel=0.15)                                 # bumpers
+    k.box((6.4, 0.5, 0.6), (0, -6.1, 1.0), trim, bevel=0.15)
+    k.box((2.2, 0.15, 0.8), (0, 6.08, 2.0), "#27272a", bevel=0.0)                          # grille
+
+
+def car(k):
+    _car(k, "#2563eb", "#cbd5e1")
+
+
+def car2(k):
+    _car(k, "#facc15", "#3f3f46")
+
+
+def headlight_beams(k):
+    """Two soft light cones in front of a car (put it at the car's spot with the same yaw/path)."""
+    for sx in (-1, 1):
+        k.cyl(0.5, 14.0, (sx * 2.1, 13.0, 2.0), "#fff3c4", rot=(90, 0, 0), r2=3.2, sides=16, emit=0.6, bevel=0.0)
+
+
+def _drops(k, n, size, area, color, emit, seed):
+    """One mesh of n small boxes scattered in area (x0, y0, z0, x1, y1, z1)."""
+    rng = random.Random(seed)
+    bm = bmesh.new()
+    x0, y0, z0, x1, y1, z1 = area
+    for _ in range(n):
+        g = bmesh.ops.create_cube(bm, size=1.0)
+        vs = g["verts"]
+        bmesh.ops.scale(bm, vec=size, verts=vs)
+        bmesh.ops.translate(bm, vec=(rng.uniform(x0, x1), rng.uniform(y0, y1), rng.uniform(z0, z1)), verts=vs)
+    return k._ob(bm, color, (0, 0, 0), (0, 0, 0), 0.15, emit, 0.0, False)
+
+
+def rain(k):
+    """Falling rain: thin streaks from z 0 up to 100 over 44 x 36 studs. Give it a path that lowers z by ~25 a
+    second (z 0 -> -75 over 3 s); streaks below the ground are hidden by it."""
+    _drops(k, 9000, (0.06, 0.06, 1.5), (-22, -18, 0, 22, 18, 100), "#bfdbfe", 0.5, 7)
+
+
+def rain_frozen(k):
+    """Rain stopped in mid-air: short beads hanging from z 0 to 22 over 44 x 36 studs."""
+    _drops(k, 2200, (0.12, 0.12, 0.34), (-22, -18, 0.3, 22, 18, 22), "#dbeafe", 1.2, 11)
+
+
+def fireball(k):
+    """A ball of fire held in the hand: layered glowing blobs."""
+    k.sphere(0.55, (0, 0, 0.6), "#ff6a00", rough=0.4, emit=8.0)
+    k.sphere(0.4, (0, 0, 1.0), "#ffb020", scale=(0.8, 0.8, 1.3), rough=0.4, emit=10.0)
+    k.sphere(0.25, (0, 0, 1.45), "#fff1a8", scale=(0.7, 0.7, 1.4), rough=0.4, emit=14.0)
+    for a in range(5):
+        t = a * 1.2566
+        k.sphere(0.16, (0.45 * math.cos(t), 0.45 * math.sin(t), 0.95 + 0.1 * a), "#ff4500", rough=0.4, emit=9.0)
+
+
+def time_mark(k):
+    """The glowing time symbol on Leo's hand: a clock ring with two hands (faces +y)."""
+    k.torus(0.42, 0.07, (0, 0, 0.5), "#67e8f9", rot=(90, 0, 0), emit=10.0)
+    k.box((0.07, 0.06, 0.3), (0, 0, 0.62), "#a5f3fc", emit=12.0, bevel=0.0)
+    k.box((0.22, 0.06, 0.07), (0.1, 0, 0.5), "#a5f3fc", emit=12.0, bevel=0.0)
+    for a in range(4):
+        t = a * math.pi / 2
+        k.box((0.08, 0.06, 0.08), (0.42 * math.cos(t), 0, 0.5 + 0.42 * math.sin(t)), "#ecfeff", emit=14.0, bevel=0.0)
+
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
     "swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
-    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon finger laptop burger gaming_chair cake").split()}
+    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon finger laptop burger gaming_chair cake car car2 headlight_beams rain rain_frozen fireball time_mark").split()}
 
 
 def build(name, parent=None):

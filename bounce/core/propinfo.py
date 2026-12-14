@@ -76,6 +76,14 @@ PROPS = {
     "map_pile":     dict(size=(3.0, 2.0, 0.4)),
     "pizza_box_open": dict(size=(2.4, 2.4, 2.6), hand=True),
     "finish_ribbon": dict(size=(8.4, 0.6, 4.8)),
+    # superpower (2026-12-14)
+    "car":          dict(size=(6.4, 12.4, 4.9)),
+    "car2":         dict(size=(6.4, 12.4, 4.9)),
+    "headlight_beams": dict(size=(0.2, 0.2, 0.2)),     # glow only: never framed, never an occluder
+    "rain":         dict(size=(0.2, 0.2, 0.2)),        # fills the air around the action: never framed
+    "rain_frozen":  dict(size=(0.2, 0.2, 0.2)),
+    "fireball":     dict(size=(1.1, 1.1, 1.7), hand=True),
+    "time_mark":    dict(size=(0.9, 0.2, 1.0), hand=True),
 }
 HAND = {k for k, v in PROPS.items() if v.get("hand")}
 
