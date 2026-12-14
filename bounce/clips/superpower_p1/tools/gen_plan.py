@@ -65,7 +65,7 @@ LEO_Z = [0, CAR_Y, -25]
 FAM = {"leo": [0, 1, 0], "mom": [-4.2, 0, 30], "dad": [4.2, 0, -30], "grandma": [7.5, -1.5, -30]}
 CAKE = {"prop": "cake", "name": "cake", "on": "dining_table", "x": 0}
 PAIR = {"leo": [-1.9, CAR_Y, -60], "man": [1.9, CAR_Y, 60]}
-NIGHT = dict(set="school_front", look="night", life=[0, 0])
+NIGHT = dict(set="school_front", look="street_night", life=[0, 0])
 FREEZE = dict(set="school_front", look="freeze", life=[0, 0])
 
 B = []
@@ -152,6 +152,8 @@ B.append(dict(set="dining_room", place=FAM, props=[CAKE],
 B.append(dict(set="school_front", place={"leo": [0, 0.5, 0], "mia": [-6, -2, 20], "kai": [6, -2, -20],
                                          "ben": [9, 1, -30]},
               flying={"mia": 6, "kai": 8},
+              shots=[{"at": 0, "on": ["leo", "mia", "kai"], "size": "wide", "height": "chest", "az": 0, "world_az": True},
+                     {"at": "w6", "on": "leo", "size": "medium", "height": "chest", "az": 0}],
               do=[{"who": "leo", "do": "face", "face": "sad", "at": 0},
                   {"who": "ben", "do": "hold", "item": "fireball", "at": 0},
                   {"who": "mia", "do": "pose", "pose": "both_arms_up", "face": "joy", "at": 0, "keep": True}],
@@ -164,6 +166,8 @@ B.append(dict(set="school_hall", place={"leo": [0, 0.5, 0], "jax": [-4, -1.5, 40
                   {"who": "mia", "do": "face", "face": "joy", "at": "w2"},
                   {"who": "kai", "do": "face", "face": "grin", "at": "w2"},
                   {"who": "zoe", "do": "point", "xy": [0, 0.5], "face": "joy", "at": "w3"}],
+              shots=[{"at": 0, "on": ["jax", "leo", "mia"], "size": "wide", "height": "chest", "az": 0, "world_az": True},
+                     {"at": "w3", "on": "jax", "size": "medium", "height": "chest", "az": -20}],
               life=[2, 0]))
 # 10 kids flew over my head
 B.append(dict(set="school_front", place={"leo": [0, 2.5, 0], "kai": [-14, -1, -90], "mia": [14, -4.5, 90]},
@@ -188,7 +192,7 @@ B.append(dict(set="school_hall", place={"leo": [-2.5, 0.5, -60], "jax": [2.5, 0.
               do=[{"who": "jax", "do": "pose", "pose": "arms_crossed", "face": "smug", "at": 0, "keep": True},
                   {"who": "leo", "do": "face", "face": "teary", "at": "w4"},
                   {"who": "leo", "do": "look", "nod": 20, "at": "w9"}],
-              shots=[{"at": 0, "on": ["jax", "leo"], "size": "medium", "height": "chest", "az": 0, "world_az": True},
+              shots=[{"at": 0, "on": "jax", "size": "medium", "height": "chest", "az": -30},
                      {"at": "w9", "on": "leo", "size": "close", "height": "chest", "az": 30}], life=[2, 1]))
 # 13 started believing him
 B.append(dict(set="school_hall", place={"leo": [0, -4.5, 0]},

@@ -726,7 +726,7 @@ def _drops(k, n, size, area, color, emit, seed):
 def rain(k):
     """Falling rain: thin streaks from z 0 up to 100 over 44 x 36 studs. Give it a path that lowers z by ~25 a
     second (z 0 -> -75 over 3 s); streaks below the ground are hidden by it."""
-    _drops(k, 9000, (0.06, 0.06, 1.5), (-22, -18, 0, 22, 18, 100), "#bfdbfe", 0.5, 7)
+    _drops(k, 5000, (0.04, 0.04, 1.3), (-22, -18, 0, 22, 18, 100), "#9fb8d8", 0.25, 7)
 
 
 def rain_frozen(k):

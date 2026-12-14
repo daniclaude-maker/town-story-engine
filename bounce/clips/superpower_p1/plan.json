@@ -755,6 +755,27 @@
      "keep": true
     }
    ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "mia",
+      "kai"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
    "life": [
     3,
     1
@@ -828,6 +849,27 @@
      ],
      "face": "joy",
      "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "jax",
+      "leo",
+      "mia"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": -20
     }
    ],
    "life": [
@@ -1016,14 +1058,10 @@
    "shots": [
     {
      "at": 0,
-     "on": [
-      "jax",
-      "leo"
-     ],
+     "on": "jax",
      "size": "medium",
      "height": "chest",
-     "az": 0,
-     "world_az": true
+     "az": -30
     },
     {
      "at": "w9",
@@ -1079,7 +1117,7 @@
   {
    "text": "But that night, something terrible happened.",
    "set": "school_front",
-   "look": "night",
+   "look": "street_night",
    "place": {
     "leo": [
      -3,
@@ -1171,7 +1209,7 @@
   {
    "text": "I was walking home alone in the pouring rain.",
    "set": "school_front",
-   "look": "night",
+   "look": "street_night",
    "place": {
     "leo": [
      -12,
@@ -1244,7 +1282,7 @@
   {
    "text": "A car came speeding towards me.",
    "set": "school_front",
-   "look": "night",
+   "look": "street_night",
    "place": {
     "leo": [
      0,
@@ -1368,7 +1406,7 @@
   {
    "text": "Its lights were blinding, and I couldn't move.",
    "set": "school_front",
-   "look": "night",
+   "look": "street_night",
    "place": {
     "leo": [
      0,
@@ -1497,7 +1535,7 @@
   {
    "text": "I closed my eyes, thinking it was over.",
    "set": "school_front",
-   "look": "night",
+   "look": "street_night",
    "place": {
     "leo": [
      0,
@@ -1618,7 +1656,7 @@
   {
    "text": "When I opened them, everything had stopped.",
    "set": "school_front",
-   "look": "night",
+   "look": "street_night",
    "place": {
     "leo": [
      0,
