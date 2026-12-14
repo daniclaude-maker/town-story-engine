@@ -1888,7 +1888,7 @@
     {
      "who": "leo",
      "do": "look",
-     "turn": -40,
+     "nod": 10,
      "at": "w2"
     }
    ],
@@ -2554,9 +2554,9 @@
     {
      "at": "w4",
      "on": "leo",
-     "size": "close",
+     "size": "medium",
      "height": "chest",
-     "az": 40
+     "az": 30
     }
    ],
    "life": [

@@ -254,7 +254,7 @@ B.append(dict(FREEZE, place={"leo": [0, CAR_Y, -40]}, props=[FROZEN, CAR2] + car
 # 22 one frozen inches away
 B.append(dict(FREEZE, place={"leo": [0, CAR_Y, -10]}, props=[FROZEN] + car(CAR_STOP),
               do=[{"who": "leo", "do": "face", "face": "terror", "at": "w2"},
-                  {"who": "leo", "do": "look", "turn": -40, "at": "w2"}],
+                  {"who": "leo", "do": "look", "nod": 10, "at": "w2"}],
               shots=[{"at": 0, "on": ["leo", "prop:car"], "size": "medium", "height": "chest", "az": -20, "world_az": True},
                      {"at": "w4", "on": "leo", "size": "close", "height": "chest", "az": 10}]))
 # 23 stopped time
@@ -308,7 +308,7 @@ B.append(dict(FREEZE, place=PAIR, props=[FROZEN] + car(-11),
                   {"who": "leo", "do": "face", "face": "shock", "at": "w5"}],
               sfx=[["sparkle", "w4", 0.6]],
               shots=[{"at": 0, "on": "leo", "size": "medium", "height": "chest", "az": 40},
-                     {"at": "w4", "on": "leo", "size": "close", "height": "chest", "az": 40}]))
+                     {"at": "w4", "on": "leo", "size": "medium", "height": "chest", "az": 30}]))
 
 assert len(B) == len(texts), (len(B), len(texts))
 order = ["text", "set", "look", "place", "flying", "props", "do", "signs", "sfx", "shots", "life", "not_shown"]
