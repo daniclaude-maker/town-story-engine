@@ -72,14 +72,14 @@ B = []
 # 0 hook: kids blast off into the sky on their birthday
 B.append(dict(set="school_front", place={"kai": [-4, 0.5, 10], "mia": [3.5, -1, -10], "milo": [9, -2, -25],
                                          "leo": [-9.5, 2.5, 30]},
-              do=[{"who": "kai", "do": "fly", "h": 9, "dur": 0.6, "at": 0},
+              do=[{"who": "kai", "do": "fly", "h": 6, "dur": 0.5, "at": 0},
                   {"who": "kai", "do": "pose", "pose": "both_arms_up", "face": "joy", "at": 0, "keep": True},
                   {"who": "mia", "do": "fly", "h": 7, "dur": 0.6, "at": 0.25},
                   {"who": "mia", "do": "pose", "pose": "both_arms_up", "face": "joy", "at": 0.25, "keep": True},
                   {"who": "milo", "do": "fly", "h": 8, "dur": 0.6, "at": 0.5},
                   {"who": "leo", "do": "face", "face": "shock", "at": "w2"}],
               sfx=[["rise", 0, 0.6], ["sparkle", "w6", 0.4]], life=[3, 1],
-              shots=[{"at": 0, "on": "kai", "size": "wide", "height": "ground", "az": 15, "follow": True},
+              shots=[{"at": 0, "on": "kai", "size": "wide", "height": "ground", "az": 15, "pose_at": 0.45},
                      {"at": "w4", "on": "leo", "size": "medium", "height": "chest", "az": 20}]))
 # 1 fly, invisible, fire
 B.append(dict(set="park", place={"mia": [-5, 1, 20], "zoe": [0, 0.5, 0], "ben": [5, 1, -20]},

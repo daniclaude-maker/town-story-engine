@@ -43,8 +43,8 @@
     {
      "who": "kai",
      "do": "fly",
-     "h": 9,
-     "dur": 0.6,
+     "h": 6,
+     "dur": 0.5,
      "at": 0
     },
     {
@@ -103,7 +103,7 @@
      "size": "wide",
      "height": "ground",
      "az": 15,
-     "follow": true
+     "pose_at": 0.45
     },
     {
      "at": "w4",
