@@ -1,0 +1,1455 @@
+{
+ "cast": {
+  "leo": "red",
+  "suit": "principal",
+  "max": "remy",
+  "mom": "mom",
+  "dad": "dad",
+  "milo": "milo",
+  "mia": "mia"
+ },
+ "beats": [
+  {
+   "text": "In this town, everything costs time, and my timer says infinity.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     2.5,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "jump",
+     "height": 7,
+     "at": 0.1
+    },
+    {
+     "who": "leo",
+     "do": "jump",
+     "height": 5,
+     "at": "w8"
+    }
+   ],
+   "signs": [
+    {
+     "text": "INFINITY",
+     "over": "leo",
+     "show": 0,
+     "color": "#facc15",
+     "size": 0.9
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.1,
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w7",
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "But the man in the black suit was not smiling.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     2.5,
+     1.0,
+     0
+    ],
+    "suit": [
+     -3.0,
+     1.0,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "suit",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "suit",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "He said, your time isn't infinite, Leo.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     2.5,
+     1.0,
+     0
+    ],
+    "suit": [
+     -3.0,
+     1.0,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "suit",
+     "do": "face",
+     "face": "talk",
+     "at": 0
+    },
+    {
+     "who": "suit",
+     "do": "point",
+     "xy": [
+      2.5,
+      1.0
+     ],
+     "at": "w2"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "worried",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "suit",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "It's borrowed.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     2.5,
+     1.0,
+     0
+    ],
+    "suit": [
+     -3.0,
+     1.0,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "BORROWED",
+     "over": "leo",
+     "show": 0.05,
+     "color": "#ef4444",
+     "size": 0.8
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     0.05,
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Every second you spend gets taken from someone else in this town.",
+   "set": "school_front",
+   "place": {
+    "milo": [
+     -4.0,
+     1.0,
+     10
+    ],
+    "mia": [
+     4.0,
+     1.0,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "face",
+     "face": "shock",
+     "at": "w4"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "shock",
+     "at": "w8"
+    }
+   ],
+   "signs": [
+    {
+     "text": "-1 HOUR",
+     "over": "milo",
+     "show": "w4",
+     "color": "#ef4444",
+     "size": 0.8
+    },
+    {
+     "text": "-1 DAY",
+     "over": "mia",
+     "show": "w8",
+     "color": "#ef4444",
+     "size": 0.8
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     "w4",
+     0.5
+    ],
+    [
+     "ui_error",
+     "w8",
+     0.5
+    ]
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "milo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w7",
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I laughed.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     2.5,
+     1.0,
+     0
+    ],
+    "suit": [
+     -3.0,
+     1.0,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Then I looked at Max.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     -5.0,
+     1.0,
+     10
+    ],
+    "max": [
+     0.0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "look",
+     "turn": -40,
+     "at": 0
+    },
+    {
+     "who": "max",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "max"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "His timer used to say sixty years.",
+   "set": "driveway",
+   "place": {
+    "max": [
+     0.0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "max",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "60 YEARS",
+     "over": "max",
+     "show": "w3",
+     "color": "#facc15",
+     "size": 0.8
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "max",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Now it said fifty-nine.",
+   "set": "driveway",
+   "place": {
+    "max": [
+     0.0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "max",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "max",
+     "do": "shock",
+     "at": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "59 YEARS",
+     "over": "max",
+     "show": "w2",
+     "color": "#ef4444",
+     "size": 0.8
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     "w2",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "max",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "My candy store cost him a whole year.",
+   "set": "candy_store",
+   "place": {
+    "leo": [
+     -3.0,
+     1.0,
+     10
+    ],
+    "max": [
+     3.0,
+     1.0,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "max",
+     "do": "face",
+     "face": "sad",
+     "at": "w5"
+    }
+   ],
+   "signs": [
+    {
+     "text": "-1 YEAR",
+     "over": "max",
+     "show": "w5",
+     "color": "#ef4444",
+     "size": 0.8
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "max"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Mom checked her hand.",
+   "set": "driveway",
+   "place": {
+    "mom": [
+     5.0,
+     1.0,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "look",
+     "nod": -30,
+     "at": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "She lost a week.",
+   "set": "driveway",
+   "place": {
+    "mom": [
+     5.0,
+     1.0,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "-1 WEEK",
+     "over": "mom",
+     "show": "w2",
+     "color": "#ef4444",
+     "size": 0.8
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     "w2",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Dad lost three days.",
+   "set": "driveway",
+   "place": {
+    "dad": [
+     10.0,
+     1.0,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "shock",
+     "at": "w1"
+    }
+   ],
+   "signs": [
+    {
+     "text": "-3 DAYS",
+     "over": "dad",
+     "show": "w1",
+     "color": "#ef4444",
+     "size": 0.8
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     "w1",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I felt sick.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     -5.0,
+     1.0,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "dizzy",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "punch": 0
+    }
+   ]
+  },
+  {
+   "text": "The man held up his own hand.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     2.5,
+     1.0,
+     0
+    ],
+    "suit": [
+     -3.0,
+     1.0,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "suit",
+     "do": "face",
+     "face": "neutral",
+     "at": 0
+    },
+    {
+     "who": "suit",
+     "do": "pose",
+     "pose": "wave",
+     "keep": true,
+     "at": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "suit",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "His timer was locked, just like mine used to be.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     2.5,
+     1.0,
+     0
+    ],
+    "suit": [
+     -3.0,
+     1.0,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "suit",
+     "do": "pose",
+     "pose": "wave",
+     "keep": true,
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": "w6"
+    }
+   ],
+   "signs": [
+    {
+     "text": "LOCKED",
+     "over": "suit",
+     "show": "w3",
+     "color": "#9ca3af",
+     "size": 0.8
+    }
+   ],
+   "sfx": [
+    [
+     "ui_toggle",
+     "w3",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "suit",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "He said, I had infinity once too.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     2.5,
+     1.0,
+     0
+    ],
+    "suit": [
+     -3.0,
+     1.0,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "suit",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "suit",
+     "do": "face",
+     "face": "talk",
+     "at": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "LOCKED",
+     "over": "suit",
+     "show": 0,
+     "color": "#9ca3af",
+     "size": 0.8
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "suit",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I spent it all, and this town never forgave me.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     2.5,
+     1.0,
+     0
+    ],
+    "suit": [
+     -3.0,
+     1.0,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "suit",
+     "do": "face",
+     "face": "teary",
+     "at": 0
+    },
+    {
+     "who": "suit",
+     "do": "look",
+     "nod": -25,
+     "at": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "suit",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "So I ran back to the candy store, and I returned every single piece.",
+   "set": "candy_store",
+   "place": {
+    "leo": [
+     -9.0,
+     1.0,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "run",
+     "to": [
+      6.0,
+      1.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "turn",
+     "yaw": 0,
+     "at": "w8"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "happy",
+     "at": "w9"
+    }
+   ],
+   "signs": [
+    {
+     "text": "RETURNED",
+     "pos": [
+      11.5,
+      -4.5,
+      6.5
+     ],
+     "show": "w10",
+     "color": "#22c55e",
+     "size": 1.0
+    }
+   ],
+   "sfx": [
+    [
+     "ui_confirm",
+     "w10",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": -1.0,
+      "y": 1.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w8",
+     "on": {
+      "x": 8.5,
+      "y": -1.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Max's timer clicked back to sixty years.",
+   "set": "driveway",
+   "place": {
+    "max": [
+     0.0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "max",
+     "do": "face",
+     "face": "joy",
+     "at": "w3"
+    },
+    {
+     "who": "max",
+     "do": "hop",
+     "at": "w4"
+    }
+   ],
+   "signs": [
+    {
+     "text": "60 YEARS",
+     "over": "max",
+     "show": "w3",
+     "color": "#22c55e",
+     "size": 0.8
+    }
+   ],
+   "sfx": [
+    [
+     "ui_confirm",
+     "w3",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "max",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Mom got her week back.",
+   "set": "driveway",
+   "place": {
+    "mom": [
+     5.0,
+     1.0,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "joy",
+     "at": "w3"
+    }
+   ],
+   "signs": [
+    {
+     "text": "+1 WEEK",
+     "over": "mom",
+     "show": "w3",
+     "color": "#22c55e",
+     "size": 0.8
+    }
+   ],
+   "sfx": [
+    [
+     "ui_confirm",
+     "w3",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "And my timer finally showed a normal number.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     -5.0,
+     1.0,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "look",
+     "nod": -25,
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "INFINITY",
+     "over": "leo",
+     "show": 0,
+     "color": "#facc15",
+     "size": 0.9,
+     "hide": "w5"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w5",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Twelve hours.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     -5.0,
+     1.0,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "12 HOURS",
+     "over": "leo",
+     "show": 0.05,
+     "color": "#22c55e",
+     "size": 0.8
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.05,
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "punch": 0.05
+    }
+   ]
+  },
+  {
+   "text": "Just enough to buy everyone pizza.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     -5.0,
+     1.0,
+     10
+    ],
+    "max": [
+     0.0,
+     1.0,
+     0
+    ],
+    "mom": [
+     5.0,
+     1.0,
+     -10
+    ],
+    "dad": [
+     10.0,
+     1.0,
+     -15
+    ]
+   },
+   "props": [
+    {
+     "prop": "pizza_box_open",
+     "name": "pizza",
+     "pos": [
+      2.5,
+      4.0,
+      0.0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "max",
+     "do": "eat",
+     "item": "pizza_slice",
+     "at": "w3",
+     "until": "end"
+    },
+    {
+     "who": "mom",
+     "do": "eat",
+     "item": "pizza_slice",
+     "at": "w3",
+     "until": "end"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "max"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w3",
+     "on": [
+      "max",
+      "mom"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "So be honest...",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     -5.0,
+     1.0,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "talk",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "point",
+     "xy": [
+      -5.0,
+      30.0
+     ],
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "would you have kept infinity?",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     -5.0,
+     1.0,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "INFINITY?",
+     "over": "leo",
+     "show": "w3",
+     "color": "#facc15",
+     "size": 0.9
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Tell me in the comments.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     -5.0,
+     1.0,
+     10
+    ],
+    "max": [
+     0.0,
+     1.0,
+     0
+    ],
+    "mom": [
+     5.0,
+     1.0,
+     -10
+    ],
+    "dad": [
+     10.0,
+     1.0,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "wave",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "max",
+     "do": "wave",
+     "at": "w1",
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "wave",
+     "at": "w2",
+     "face": "happy"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "max"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w2",
+     "on": [
+      "mom",
+      "dad"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  }
+ ]
+}

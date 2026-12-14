@@ -1,0 +1,9 @@
+{
+  "use": "candy store, sweet shop, buying candy, shopping, store",
+  "look": "room",
+  "surface": "tile",
+  "ambience": null,
+  "stage": [-10, -2, 10, 6],
+  "lanes": [],
+  "spots": [[-12, 4, 140], [12.5, 5, 200]]
+}

@@ -1,0 +1,9 @@
+{
+  "use": "inside a colourful Roblox obby / parkour tower, climbing to the top, racing, winning, kill bricks",
+  "look": "day",
+  "surface": "tile",
+  "ambience": null,
+  "stage": [-26, -4, 26, 6],
+  "lanes": [[-34, 3.0, 34, 3.0], [-34, 7.0, 34, 7.0]],
+  "spots": [[-28, -2, 20], [26, -2, -20]]
+}

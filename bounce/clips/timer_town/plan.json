@@ -1,0 +1,1558 @@
+{
+ "cast": {
+  "leo": "red",
+  "max": "remy",
+  "milo": "milo",
+  "lunchlady": "lunchlady",
+  "mia": "mia",
+  "jax": "jax",
+  "teacher": "teacher",
+  "doctor": "doctor",
+  "mom": "mom",
+  "dad": "dad",
+  "suit": "principal"
+ },
+ "beats": [
+  {
+   "text": "In this town, everyone is born with a timer on their hand, and everything costs time.",
+   "set": "school_front",
+   "place": {
+    "max": [
+     -12.0,
+     1.0,
+     -90
+    ],
+    "milo": [
+     5.0,
+     0.0,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "max",
+     "do": "run",
+     "to": [
+      -3.0,
+      1.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "max",
+     "do": "turn",
+     "yaw": 0,
+     "at": "w6"
+    },
+    {
+     "who": "max",
+     "do": "wave",
+     "at": "w9",
+     "face": "happy"
+    },
+    {
+     "who": "milo",
+     "do": "wave",
+     "at": "w14",
+     "face": "happy"
+    }
+   ],
+   "signs": [
+    {
+     "text": "60 YEARS",
+     "over": "max",
+     "show": "w9",
+     "color": "#facc15",
+     "size": 0.8
+    },
+    {
+     "text": "40 YEARS",
+     "over": "milo",
+     "show": "w14",
+     "color": "#facc15",
+     "size": 0.8
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "max",
+     "size": "wide",
+     "height": "chest",
+     "az": 30,
+     "follow": true
+    },
+    {
+     "at": "w8",
+     "on": "max",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w13",
+     "on": "milo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "A burger costs one hour.",
+   "set": "cafeteria",
+   "place": {
+    "milo": [
+     -1.5,
+     1.0,
+     10
+    ],
+    "lunchlady": [
+     3.5,
+     0.0,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "hold",
+     "item": "burger",
+     "at": 0
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "lunchlady",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "-1 HOUR",
+     "over": "milo",
+     "show": "w3",
+     "color": "#ef4444",
+     "size": 0.8
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     "w3",
+     0.5
+    ]
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "milo",
+      "lunchlady"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "A bus ride costs ten minutes.",
+   "set": "school_front",
+   "bus": "w1",
+   "place": {
+    "mia": [
+     0.0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "shock",
+     "at": "w4"
+    }
+   ],
+   "signs": [
+    {
+     "text": "-10 MIN",
+     "over": "mia",
+     "show": "w4",
+     "color": "#ef4444",
+     "size": 0.8
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     "w4",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "ride": "the bus she rides drives past behind her"
+   }
+  },
+  {
+   "text": "Being rude to your teacher costs a whole day.",
+   "set": "school_hall",
+   "place": {
+    "jax": [
+     -3.0,
+     1.0,
+     -40
+    ],
+    "teacher": [
+     3.0,
+     1.0,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "point",
+     "xy": [
+      3.0,
+      1.0
+     ],
+     "at": "w1"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "face": "angry",
+     "at": "w3"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "shock",
+     "at": "w6"
+    }
+   ],
+   "signs": [
+    {
+     "text": "-1 DAY",
+     "over": "jax",
+     "show": "w6",
+     "color": "#ef4444",
+     "size": 0.8
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     "w6",
+     0.6
+    ]
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "jax",
+      "teacher"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "My name is Leo, and my timer has said locked since the day I was born.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     0.0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "wave",
+     "at": "w1"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sad",
+     "at": "w8"
+    }
+   ],
+   "signs": [
+    {
+     "text": "LOCKED",
+     "over": "leo",
+     "show": "w8",
+     "color": "#9ca3af",
+     "size": 0.8
+    }
+   ],
+   "sfx": [
+    [
+     "ui_toggle",
+     "w8",
+     0.6
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w8",
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "The doctor said it opens when I turn thirteen.",
+   "set": "doctor_office",
+   "place": {
+    "doctor": [
+     -3.0,
+     1.0,
+     -40
+    ],
+    "leo": [
+     3.0,
+     1.0,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "doctor",
+     "do": "face",
+     "face": "talk",
+     "at": 0
+    },
+    {
+     "who": "doctor",
+     "do": "point",
+     "xy": [
+      3.0,
+      1.0
+     ],
+     "at": "w2"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "happy",
+     "at": "w7"
+    }
+   ],
+   "signs": [
+    {
+     "text": "LOCKED",
+     "over": "leo",
+     "show": 0,
+     "color": "#9ca3af",
+     "size": 0.8
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "doctor",
+      "leo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "So for twelve years, I could not buy anything.",
+   "set": "candy_store",
+   "place": {
+    "leo": [
+     0.0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "turn": 40,
+     "at": "w2"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "turn": -40,
+     "at": "w6"
+    }
+   ],
+   "signs": [
+    {
+     "text": "LOCKED",
+     "over": "leo",
+     "show": 0,
+     "color": "#9ca3af",
+     "size": 0.8
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "My mom paid for my food.",
+   "set": "dining_room",
+   "place": {
+    "mom": [
+     -2.5,
+     1.0,
+     10
+    ],
+    "leo": [
+     2.5,
+     1.0,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "eat",
+     "item": "burger",
+     "at": 0,
+     "until": "w5"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "-1 HOUR",
+     "over": "mom",
+     "show": "w2",
+     "color": "#ef4444",
+     "size": 0.8
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "leo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "My friend Max paid for my bike, and he never let me forget it.",
+   "set": "driveway",
+   "place": {
+    "max": [
+     -3.5,
+     1.0,
+     -30
+    ],
+    "leo": [
+     3.5,
+     1.0,
+     20
+    ]
+   },
+   "props": [
+    {
+     "prop": "bike",
+     "name": "bike",
+     "pos": [
+      0.5,
+      -2.5,
+      0.0
+     ],
+     "yaw": 90
+    }
+   ],
+   "do": [
+    {
+     "who": "max",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "max",
+     "do": "point",
+     "xy": [
+      0.5,
+      -2.5
+     ],
+     "at": "w2"
+    },
+    {
+     "who": "max",
+     "do": "point",
+     "xy": [
+      3.5,
+      1.0
+     ],
+     "at": "w8"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sad",
+     "at": "w8"
+    }
+   ],
+   "signs": [
+    {
+     "text": "-2 DAYS",
+     "over": "max",
+     "show": "w4",
+     "color": "#ef4444",
+     "size": 0.8
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "max",
+      "leo",
+      "prop:bike"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w8",
+     "on": "max",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Max had sixty years on his timer.",
+   "set": "driveway",
+   "place": {
+    "max": [
+     -3.5,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "max",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "max",
+     "do": "pose",
+     "pose": "flex_r",
+     "at": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "60 YEARS",
+     "over": "max",
+     "show": "w3",
+     "color": "#facc15",
+     "size": 0.8
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w3",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "max",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "He bought a gaming chair with one week, just to flex on me.",
+   "set": "bedroom",
+   "place": {
+    "max": [
+     2.0,
+     1.0,
+     20
+    ],
+    "leo": [
+     -5.0,
+     1.5,
+     30
+    ]
+   },
+   "props": [
+    {
+     "prop": "gaming_chair",
+     "name": "chair",
+     "pos": [
+      6.5,
+      -1.0,
+      0.0
+     ],
+     "yaw": -20
+    }
+   ],
+   "do": [
+    {
+     "who": "max",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "max",
+     "do": "point",
+     "xy": [
+      6.5,
+      -1.0
+     ],
+     "at": "w1"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": "w9"
+    }
+   ],
+   "signs": [
+    {
+     "text": "-1 WEEK",
+     "over": "max",
+     "show": "w5",
+     "color": "#ef4444",
+     "size": 0.8
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "max",
+      "prop:chair"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w8",
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Then came midnight on my thirteenth birthday.",
+   "set": "bedroom",
+   "look": "night",
+   "place": {
+    "leo": [
+     -5.9,
+     -3.0,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "sleep",
+     "on": "bed",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "12:00 AM",
+     "pos": [
+      -5.0,
+      -3.0,
+      6.0
+     ],
+     "show": "w3",
+     "color": "#60a5fa",
+     "size": 1.0
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w3",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": -5.0,
+      "y": -3.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "My hand started glowing.",
+   "set": "bedroom",
+   "look": "night",
+   "place": {
+    "leo": [
+     -3.5,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": 0.1
+    },
+    {
+     "who": "leo",
+     "do": "shock",
+     "at": 0.1
+    }
+   ],
+   "signs": [
+    {
+     "text": "LOCKED",
+     "over": "leo",
+     "show": 0,
+     "color": "#fde047",
+     "size": 0.8
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.05,
+     0.8
+    ],
+    [
+     "rise",
+     0.05,
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "punch": 0.1
+    }
+   ]
+  },
+  {
+   "text": "Mom, Dad and Max all ran into my room.",
+   "set": "bedroom",
+   "look": "night",
+   "place": {
+    "leo": [
+     -4.5,
+     -3.0,
+     0
+    ],
+    "mom": [
+     6.0,
+     5.0,
+     90
+    ],
+    "dad": [
+     6.5,
+     0.0,
+     90
+    ],
+    "max": [
+     7.0,
+     -5.0,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "hold",
+     "item": "cake",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "run",
+     "to": [
+      -1.0,
+      5.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "run",
+     "to": [
+      2.0,
+      0.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "max",
+     "do": "run",
+     "to": [
+      4.0,
+      -5.0
+     ],
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "LOCKED",
+     "over": "leo",
+     "show": 0,
+     "color": "#fde047",
+     "size": 0.8
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "dad",
+      "max"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": -30,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "The lock clicked open.",
+   "set": "bedroom",
+   "look": "night",
+   "place": {
+    "leo": [
+     -3.5,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "LOCKED",
+     "over": "leo",
+     "show": 0,
+     "color": "#fde047",
+     "size": 0.8,
+     "hide": "w3"
+    },
+    {
+     "text": "UNLOCKED",
+     "over": "leo",
+     "show": "w3",
+     "color": "#22c55e",
+     "size": 0.8
+    }
+   ],
+   "sfx": [
+    [
+     "ui_confirm",
+     "w3",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "My timer said infinity.",
+   "set": "bedroom",
+   "look": "night",
+   "place": {
+    "leo": [
+     -3.5,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "joy",
+     "at": "w3"
+    }
+   ],
+   "signs": [
+    {
+     "text": "UNLOCKED",
+     "over": "leo",
+     "show": 0,
+     "hide": "w3",
+     "color": "#22c55e",
+     "size": 0.8
+    },
+    {
+     "text": "INFINITY",
+     "over": "leo",
+     "show": "w3",
+     "color": "#facc15",
+     "size": 1.0
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w3",
+     0.9
+    ],
+    [
+     "ding",
+     "w3",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "punch": "w3"
+    }
+   ]
+  },
+  {
+   "text": "Max fainted.",
+   "set": "bedroom",
+   "look": "night",
+   "place": {
+    "max": [
+     4.0,
+     -5.0,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "max",
+     "do": "fall_back",
+     "at": 0.05
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "max",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "kick": 0.25
+    }
+   ]
+  },
+  {
+   "text": "Mom dropped the cake.",
+   "set": "bedroom",
+   "look": "night",
+   "place": {
+    "mom": [
+     -1.0,
+     5.0,
+     30
+    ]
+   },
+   "props": [
+    {
+     "prop": "cake",
+     "name": "cake",
+     "pos": [
+      -1.0,
+      7.0,
+      0.0
+     ],
+     "path": [
+      [
+       0,
+       -1.0,
+       6.6,
+       0,
+       3.0
+      ],
+      [
+       "w1+0.3",
+       -1.0,
+       7.0,
+       0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "shock",
+     "at": "w1"
+    }
+   ],
+   "sfx": [
+    [
+     "plate",
+     "w1+0.3",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "prop:cake"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I bought the whole candy store in one second.",
+   "set": "candy_store",
+   "place": {
+    "leo": [
+     0.0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "jump",
+     "height": 5,
+     "at": "w2"
+    },
+    {
+     "who": "leo",
+     "do": "jump",
+     "height": 5,
+     "at": "w6"
+    }
+   ],
+   "signs": [
+    {
+     "text": "INFINITY",
+     "over": "leo",
+     "show": 0,
+     "color": "#facc15",
+     "size": 0.9
+    },
+    {
+     "text": "SOLD!",
+     "pos": [
+      11.5,
+      -4.5,
+      6.5
+     ],
+     "show": "w8",
+     "color": "#ef4444",
+     "size": 1.0
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w8",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Then someone knocked on our door.",
+   "set": "bedroom",
+   "look": "night",
+   "place": {
+    "leo": [
+     -4.0,
+     1.0,
+     30
+    ],
+    "mom": [
+     0.0,
+     1.5,
+     20
+    ],
+    "dad": [
+     4.0,
+     1.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "look",
+     "turn": -60,
+     "at": "w2"
+    },
+    {
+     "who": "mom",
+     "do": "look",
+     "turn": -60,
+     "at": "w2"
+    },
+    {
+     "who": "dad",
+     "do": "look",
+     "turn": -60,
+     "at": "w2"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "worried",
+     "at": "w2"
+    }
+   ],
+   "sfx": [
+    [
+     "wood_knock",
+     "w2",
+     1.0
+    ],
+    [
+     "wood_knock",
+     "w3",
+     1.0
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "mom",
+      "dad"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "A man in a black suit looked at my hand and said, Leo, yours was locked for a reason.",
+   "set": "driveway",
+   "place": {
+    "suit": [
+     -2.5,
+     1.0,
+     -30
+    ],
+    "leo": [
+     2.5,
+     1.0,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "suit",
+     "do": "face",
+     "face": "neutral",
+     "at": 0
+    },
+    {
+     "who": "suit",
+     "do": "look",
+     "nod": -25,
+     "at": "w4"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "worried",
+     "at": "w4"
+    },
+    {
+     "who": "suit",
+     "do": "look",
+     "nod": 0,
+     "at": "w10"
+    },
+    {
+     "who": "suit",
+     "do": "face",
+     "face": "evil",
+     "at": "w12"
+    },
+    {
+     "who": "suit",
+     "do": "point",
+     "xy": [
+      2.5,
+      1.0
+     ],
+     "at": "w12"
+    }
+   ],
+   "signs": [],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "suit",
+      "leo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": "suit",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w10",
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w12",
+     "on": "suit",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Subscribe for part two.",
+   "set": "driveway",
+   "place": {
+    "suit": [
+     -2.5,
+     1.0,
+     -30
+    ],
+    "leo": [
+     2.5,
+     1.0,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "suit",
+     "do": "face",
+     "face": "evil",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     0,
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "suit",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "punch": 0
+    }
+   ]
+  }
+ ]
+}

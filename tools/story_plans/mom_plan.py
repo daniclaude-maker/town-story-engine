@@ -1,0 +1,103 @@
+import json, sys, os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from kb_common import sh, f
+clip = sys.argv[1]
+p = json.load(open(clip + "/plan.json", encoding="utf8"))
+T = [b["text"] for b in p["beats"]]
+O, K, R = "obby_tower", "dining_room", "bedroom"
+TAG = lambda show=0, z=7.2: {"text": "CookieQueen74", "over": "cookie", "show": show, "color": "#ec4899", "size": 0.7, "z": z}
+LAP = {"prop": "laptop", "name": "laptop", "on": "dining_table", "x": 3.2, "yaw": 215}
+RIB = {"prop": "finish_ribbon", "name": "finish", "pos": [14.0, 0.0, 0.0], "yaw": 90}
+MOMSIT = {"who": "mom", "do": "sit", "on": "chair3", "at": 0}
+B = [
+ # 0 hook: race, Leo wipes out, Cookie wins
+ dict(set=O, place={"leo": [-14.0, 4.0, -90], "cookie": [-18.0, -2.0, -90]}, props=[RIB],
+      do=[{"who": "leo", "do": "run", "to": [-4.0, 4.0], "at": 0}, {"who": "cookie", "do": "run", "to": [18.0, -1.5], "at": 0},
+          {"who": "leo", "do": "fall", "face": "cry", "at": "w4"}, f("cookie", "smug", "w6"),
+          {"who": "cookie", "do": "turn", "yaw": 0, "at": "w9"}],
+      signs=[{"text": "LOSS #11", "over": "leo", "show": "w8", "color": "#ef4444", "size": 0.9}],
+      sfx=[["ding", "w7", 0.6]], life=[0, 0],
+      shots=[sh(0, ["leo", "cookie"], "wide", 0, follow=True), sh("w6", "cookie", "medium", 0), sh("w8", "leo", "medium", 10)]),
+ dict(set=K, place={"mom": [0.0, -10.0, 0]}, props=[LAP], do=[MOMSIT, f("mom", "smug"), {"who": "mom", "do": "wave", "at": "w1"}],
+      life=[0, 0], shots=[sh(0, "mom", "medium", 0)]),
+ dict(set=O, place={"leo": [-6.0, 2.0, 10], "cookie": [8.0, 1.0, -15]},
+      do=[{"who": "leo", "do": "drop", "height": 10, "time": 0.6, "at": "w8", "face": "joy"},
+          {"who": "cookie", "do": "drop", "height": 10, "time": 0.6, "at": "w13", "face": "smug"},
+          f("leo", "sus", "w15")],
+      signs=[TAG("w15")], sfx=[["sparkle", "w7", 0.5], ["sparkle", "w12", 0.5]], life=[1, 1],
+      shots=[sh(0, "leo", "wide", 0), sh("w9", "leo", "medium", 15), sh("w12", "cookie", "wide", -10),
+             sh("w15", "cookie", "medium", 0)]),
+ dict(set=O, place={"cookie": [-8.0, 1.0, -90]}, do=[{"who": "cookie", "do": "jump", "dx": 9, "height": 9, "at": "w1"},
+      f("cookie", "smug")], signs=[TAG(0)], life=[0, 1], shots=[sh(0, "cookie", "wide", 0, follow=True)]),
+ dict(set=O, place={"cookie": [6.0, 1.0, -90], "leo": [-10.0, 3.0, -60]},
+      do=[{"who": "cookie", "do": "jump", "dx": 8, "height": 11, "at": 0}, f("leo", "shock", "w1"), {"who": "leo", "do": "shock", "at": "w1"}],
+      life=[0, 1], shots=[sh(0, "cookie", "wide", 0, follow=True), sh("w1", "leo", "close", 0)]),
+ dict(set=O, place={"cookie": [-10.0, 0.0, -90], "leo": [-14.0, 3.0, -90]}, props=[RIB],
+      do=[{"who": "cookie", "do": "run", "to": [15.0, 0.5], "at": 0}, {"who": "leo", "do": "run", "to": [6.0, 3.0], "at": 0},
+          {"who": "cookie", "do": "turn", "yaw": 0, "at": "w6"}, f("cookie", "smug", "w6"), f("leo", "angry", "w7")],
+      sfx=[["ding", "w4", 0.6]], life=[0, 0],
+      shots=[sh(0, ["cookie", "leo"], "wide", 0, follow=True), sh("w6", "cookie", "medium", 0)]),
+ dict(set=O, place={"cookie": [15.0, 0.5, -20], "leo": [6.0, 3.0, 40]}, props=[RIB],
+      do=[f("cookie", "smug"), {"who": "cookie", "do": "wave", "at": "w1"}], life=[0, 0], shots=[sh(0, "cookie", "medium", 0)]),
+ dict(set=O, place={"leo": [6.0, 3.0, 40]}, do=[f("leo", "furious")], life=[0, 0], shots=[sh(0, "leo", "close", 20, punch=0)]),
+ dict(set=O, place={"leo": [4.0, 3.0, -50], "cookie": [13.0, 0.5, 30]},
+      do=[f("leo", "angry"), {"who": "leo", "do": "point", "xy": [13.0, 0.5], "at": "w3"}, f("cookie", "smug")],
+      signs=[{"text": "u got lucky", "over": "leo", "show": "w5", "color": "#ffffff", "size": 0.8}], life=[0, 0],
+      shots=[sh(0, ["leo", "cookie"], "medium", 0), sh("w5", "leo", "medium", 0)]),
+ dict(set=O, place={"leo": [4.0, 3.0, -50], "cookie": [13.0, 0.5, 30]},
+      do=[f("leo", "angry"), {"who": "leo", "do": "point", "xy": [13.0, 0.5], "at": "w1"}, f("cookie", "neutral"), f("cookie", "sad", "w8")],
+      signs=[{"text": "go outside", "over": "leo", "show": "w2", "hide": "w4", "color": "#ffffff", "size": 0.8},
+             {"text": "get a job", "over": "leo", "show": "w4", "hide": "w6", "color": "#ffffff", "size": 0.8},
+             {"text": "ur probably 40", "over": "leo", "show": "w6", "color": "#ffffff", "size": 0.8}],
+      life=[0, 0], shots=[sh(0, "leo", "medium", 0), sh("w6", "cookie", "medium", 0)]),
+ dict(set=K, place={"mom": [0.0, -10.0, 0]}, props=[LAP], do=[MOMSIT, f("mom", "blushing", "w2"), {"who": "mom", "do": "nod", "at": "w4"}],
+      life=[0, 0], shots=[sh(0, "mom", "medium", 0)]),
+ dict(set=O, place={"leo": [-6.0, 3.0, -90], "cookie": [-12.0, 0.0, -90]}, props=[RIB],
+      do=[{"who": "leo", "do": "run", "to": [9.0, 2.0], "at": 0}, f("leo", "joy", "w3"),
+          {"who": "cookie", "do": "run", "to": [-4.0, 0.0], "at": 0}, {"who": "cookie", "do": "turn", "yaw": 0, "at": "w7"}],
+      life=[0, 0], shots=[sh(0, "leo", "wide", 0, follow=True), sh("w6", "cookie", "medium", 0)]),
+ dict(set=O, place={"cookie": [-4.0, 0.0, 0]}, do=[f("cookie", "happy")],
+      signs=[{"text": "dinner's ready", "over": "cookie", "show": 0.1, "color": "#ffffff", "size": 0.8}], sfx=[["ui_pop", 0.1, 0.6]],
+      life=[0, 0], shots=[sh(0, "cookie", "medium", 0)]),
+ dict(set=O, place={"leo": [9.0, 2.0, -20]}, props=[RIB], do=[f("leo", "sus"), {"who": "leo", "do": "look", "turn": -30, "at": "w2"}],
+      life=[0, 0], shots=[sh(0, "leo", "close", 0)]),
+ dict(set=R, look="night", place={"leo": [-5.9, -3.0, -90]}, props=[{"prop": "console", "name": "tv", "pos": [1.5, -3.0, 0.0], "yaw": 90}],
+      do=[{"who": "leo", "do": "sit", "on": "bed", "at": 0}, {"who": "leo", "do": "hold", "item": "controller", "at": 0},
+          {"who": "leo", "do": "look", "turn": 50, "at": "w2"}, f("leo", "shock", "w2")],
+      life=[0, 0], shots=[sh(0, "leo", "medium", 20)]),
+ dict(set=R, look="night", place={"leo": [-5.9, -3.0, -90]}, props=[{"prop": "console", "name": "tv", "pos": [1.5, -3.0, 0.0], "yaw": 90}],
+      do=[{"who": "leo", "do": "sit", "on": "bed", "at": 0}, {"who": "leo", "do": "hold", "item": "controller", "at": 0},
+          {"who": "leo", "do": "look", "nod": -25, "at": 0}, f("leo", "terror")],
+      life=[0, 0], shots=[sh(0, "leo", "close", 0)]),
+ dict(set=K, place={"mom": [0.0, -10.0, 0]}, props=[LAP], do=[MOMSIT, f("mom", "scream")], life=[0, 0],
+      shots=[sh(0, "mom", "close", 0, punch=0)]),
+ dict(set=K, place={"leo": [14.0, 1.0, 90], "mom": [0.0, -10.0, 0]}, props=[LAP],
+      do=[MOMSIT, {"who": "leo", "do": "walk", "to": [5.0, 0.5], "at": 0}, {"who": "leo", "do": "turn", "yaw": 40, "at": "w4"},
+          f("mom", "happy", "w6"), f("leo", "shock", "w7")],
+      life=[0, 0], shots=[sh(0, "leo", "wide", 0, follow=True), sh("w6", ["mom", "prop:laptop"], "medium", 0)]),
+ dict(set=K, place={"leo": [5.0, 0.5, 40], "mom": [0.0, -10.0, 0]}, props=[LAP],
+      do=[MOMSIT, f("mom", "smug"), {"who": "mom", "do": "wave", "at": 0}, f("leo", "shock")],
+      life=[0, 0], shots=[sh(0, ["mom", "leo"], "medium", 0)]),
+ dict(set=O, place={"cookie": [0.0, 1.0, 0]}, do=[f("cookie", "sus"), {"who": "cookie", "do": "look", "turn": 40, "at": "w2"},
+      {"who": "cookie", "do": "look", "turn": -40, "at": "w6"}], signs=[TAG(0)], life=[2, 1],
+      shots=[sh(0, "cookie", "medium", 0), sh("w6", "cookie", "close", -15)]),
+ dict(set=O, place={"cookie": [0.0, 1.0, 0]}, do=[f("cookie", "joy"), {"who": "cookie", "do": "hop", "at": "w1"},
+      {"who": "cookie", "do": "hop", "at": "w3"}], signs=[TAG(0)], life=[2, 1], shots=[sh(0, "cookie", "wide", 0)]),
+ dict(set=O, place={"cookie": [-5.0, 1.0, 10], "leo": [5.0, 1.0, -10]},
+      do=[f("cookie", "smug"), f("leo", "sad", "w4")],
+      signs=[{"text": "WINS: 99", "over": "cookie", "show": "w1", "color": "#facc15", "size": 0.8},
+             {"text": "WINS: 2", "over": "leo", "show": "w5", "color": "#ef4444", "size": 0.8}],
+      life=[0, 0], shots=[sh(0, ["cookie", "leo"], "medium", 0)]),
+ dict(set=O, place={"leo": [0.0, 2.0, 0]}, do=[f("leo", "talk"), {"who": "leo", "do": "point", "xy": [0.0, 30.0], "at": "w1"}],
+      life=[1, 0], shots=[sh(0, "leo", "close", 0)]),
+ dict(set=O, place={"cookie": [-6.0, 1.0, 15], "leo": [0.0, 2.0, 0], "bro": [6.0, 1.5, -15]},
+      do=[f("leo", "sus"), {"who": "cookie", "do": "wave", "at": "w4", "face": "smug"},
+          {"who": "bro", "do": "wave", "at": "w8", "face": "smug"}],
+      signs=[TAG(0)], life=[0, 0],
+      shots=[sh(0, ["cookie", "leo", "bro"], "medium", 0), sh("w4", "cookie", "medium", 0), sh("w8", "bro", "medium", 0)]),
+]
+assert len(B) == len(T), (len(B), len(T))
+p["beats"] = [dict(text=t, **b) for t, b in zip(T, B)]
+p["cast"] = {"leo": "red", "cookie": "zoe", "mom": "mom", "bro": "ben"}
+json.dump(p, open(clip + "/plan.json", "w", encoding="utf8"), indent=1)
+print("ok", len(B))

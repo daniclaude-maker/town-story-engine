@@ -1,0 +1,2598 @@
+{
+ "cast": {
+  "lily": "lily",
+  "kai": "kai",
+  "tess": "tess",
+  "fogg": "fogg"
+ },
+ "beats": [
+  {
+   "text": "In this world, the delete key erases you forever, and Tess was standing on it.",
+   "place": {
+    "tess": [
+     55.0,
+     1.5,
+     0
+    ],
+    "lily": [
+     36.0,
+     2.0,
+     -90
+    ]
+   },
+   "props": [
+    {
+     "prop": "finger",
+     "name": "finger",
+     "pos": [
+      56,
+      -10.0,
+      16.0
+     ],
+     "path": [
+      [
+       0,
+       56,
+       -10.0,
+       0,
+       16.0
+      ],
+      [
+       "w14",
+       56,
+       -10.0,
+       0,
+       12.0
+      ]
+     ]
+    },
+    {
+     "prop": "soccer_ball",
+     "name": "ball",
+     "pos": [
+      57.0,
+      1.5,
+      0.0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "tess",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "tess",
+     "do": "look",
+     "nod": -25,
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "run",
+     "to": [
+      44.0,
+      2.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "tess",
+     "size": "medium",
+     "height": "ground",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": "lily",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    }
+   ],
+   "set": "keyboard",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I didn't think.",
+   "place": {
+    "lily": [
+     44.0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "set": "keyboard",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I just ran.",
+   "place": {
+    "lily": [
+     44.0,
+     2.0,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "run",
+     "to": [
+      48.0,
+      2.0
+     ],
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "follow": true
+    }
+   ],
+   "set": "keyboard",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Kai screamed my name, but I was already halfway down the row.",
+   "place": {
+    "kai": [
+     38.0,
+     2.0,
+     -20
+    ],
+    "lily": [
+     48.0,
+     2.0,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "point",
+     "xy": [
+      50.0,
+      2.0
+     ],
+     "at": "w1"
+    },
+    {
+     "who": "lily",
+     "do": "run",
+     "to": [
+      51.5,
+      2.0
+     ],
+     "at": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "lily",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "follow": true
+    }
+   ],
+   "set": "keyboard",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The finger was so big it blocked out the light.",
+   "place": {
+    "tess": [
+     55.0,
+     1.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "finger",
+     "name": "finger",
+     "pos": [
+      56,
+      -10.0,
+      12.0
+     ],
+     "path": [
+      [
+       0,
+       56,
+       -10.0,
+       0,
+       12.0
+      ],
+      [
+       "w9",
+       56,
+       -10.0,
+       0,
+       10.5
+      ]
+     ]
+    },
+    {
+     "prop": "soccer_ball",
+     "name": "ball",
+     "pos": [
+      57.0,
+      1.5,
+      0.0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "tess",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "tess",
+     "size": "medium",
+     "height": "ground",
+     "az": 0
+    },
+    {
+     "at": "w3",
+     "on": "prop:finger",
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "set": "keyboard",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Ten feet.",
+   "place": {
+    "tess": [
+     55.0,
+     1.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "finger",
+     "name": "finger",
+     "pos": [
+      56,
+      -10.0,
+      10.5
+     ],
+     "path": [
+      [
+       0,
+       56,
+       -10.0,
+       0,
+       10.5
+      ],
+      [
+       "w1",
+       56,
+       -10.0,
+       0,
+       9.0
+      ]
+     ]
+    },
+    {
+     "prop": "soccer_ball",
+     "name": "ball",
+     "pos": [
+      57.0,
+      1.5,
+      0.0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "tess",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "tess",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "punch": 0
+    }
+   ],
+   "set": "keyboard",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Five feet.",
+   "place": {
+    "tess": [
+     55.5,
+     1.5,
+     0
+    ],
+    "lily": [
+     50.5,
+     2.0,
+     -30
+    ]
+   },
+   "props": [
+    {
+     "prop": "finger",
+     "name": "finger",
+     "pos": [
+      56,
+      -10.0,
+      9.0
+     ],
+     "path": [
+      [
+       0,
+       56,
+       -10.0,
+       0,
+       9.0
+      ],
+      [
+       "w1",
+       56,
+       -10.0,
+       0,
+       7.5
+      ]
+     ]
+    },
+    {
+     "prop": "soccer_ball",
+     "name": "ball",
+     "pos": [
+      57.0,
+      1.5,
+      0.0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lily",
+      "tess"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "punch": 0
+    }
+   ],
+   "set": "keyboard",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I grabbed Tess and dove.",
+   "place": {
+    "tess": [
+     55.5,
+     1.5,
+     0
+    ],
+    "lily": [
+     50.5,
+     2.0,
+     -30
+    ]
+   },
+   "props": [
+    {
+     "prop": "finger",
+     "name": "finger",
+     "pos": [
+      56.0,
+      -10.0,
+      7.5
+     ]
+    },
+    {
+     "prop": "soccer_ball",
+     "name": "ball",
+     "pos": [
+      57.0,
+      1.5,
+      0.0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "tess",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "turn",
+     "yaw": 0,
+     "at": "w1"
+    },
+    {
+     "who": "lily",
+     "do": "jump",
+     "dx": -6,
+     "dy": 3,
+     "height": 4,
+     "at": "w4"
+    },
+    {
+     "who": "tess",
+     "do": "jump",
+     "dx": -6,
+     "dy": 3,
+     "height": 4,
+     "at": "w4"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w4",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lily",
+      "tess"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "set": "keyboard",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Boom.",
+   "place": {},
+   "props": [
+    {
+     "prop": "finger",
+     "name": "finger",
+     "pos": [
+      56.0,
+      -10.0,
+      7.5
+     ],
+     "path": [
+      [
+       0,
+       56.0,
+       -10.0,
+       0,
+       7.5
+      ],
+      [
+       0.1,
+       56.0,
+       -10.0,
+       0,
+       5.5
+      ],
+      [
+       0.2,
+       56.0,
+       -10.0,
+       0,
+       5.1
+      ]
+     ]
+    },
+    {
+     "prop": "soccer_ball",
+     "name": "ball",
+     "pos": [
+      57.0,
+      1.5,
+      0.0
+     ],
+     "hide": 0.15
+    }
+   ],
+   "do": [],
+   "sfx": [
+    [
+     "thud",
+     0.1,
+     1.0
+    ],
+    [
+     "ui_pop",
+     0.15,
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 56,
+      "y": 1
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "kick": 0.1
+    }
+   ],
+   "set": "keyboard",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The delete key slammed down right behind us.",
+   "place": {
+    "lily": [
+     45.0,
+     5.0,
+     0
+    ],
+    "tess": [
+     49.5,
+     4.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "finger",
+     "name": "finger",
+     "pos": [
+      56.0,
+      -10.0,
+      5.1
+     ],
+     "path": [
+      [
+       0,
+       56.0,
+       -10.0,
+       0,
+       5.1
+      ],
+      [
+       "w5",
+       56.0,
+       -10.0,
+       0,
+       5.1
+      ],
+      [
+       "w8",
+       56.0,
+       -10.0,
+       0,
+       60.0
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "lily",
+     "do": "fall",
+     "face": "terror",
+     "at": 0.15
+    },
+    {
+     "who": "tess",
+     "do": "fall",
+     "face": "terror",
+     "at": 0.2
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lily",
+      "tess"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "set": "keyboard",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "When the dust cleared, we were okay.",
+   "place": {
+    "lily": [
+     45.0,
+     5.0,
+     10
+    ],
+    "tess": [
+     49.5,
+     4.5,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "happy",
+     "at": "w5"
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "face": "happy",
+     "at": "w6"
+    },
+    {
+     "who": "lily",
+     "do": "hop",
+     "at": "w6"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lily",
+      "tess"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "set": "keyboard",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "But her ball was gone.",
+   "place": {
+    "lily": [
+     45.0,
+     5.0,
+     10
+    ],
+    "tess": [
+     49.5,
+     4.5,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "tess",
+     "do": "look",
+     "turn": 40,
+     "at": "w1"
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "face": "sad",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "tess",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w3",
+     "on": {
+      "x": 56,
+      "y": 1.5
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "set": "keyboard",
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "ball": "the ball is gone: the empty spot is the picture"
+   }
+  },
+  {
+   "text": "Erased.",
+   "place": {
+    "tess": [
+     49.5,
+     4.5,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "tess",
+     "do": "face",
+     "face": "teary",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "tess",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "set": "keyboard",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Tess started crying, and honestly, so did I.",
+   "place": {
+    "lily": [
+     45.0,
+     5.0,
+     10
+    ],
+    "tess": [
+     49.5,
+     4.5,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "tess",
+     "do": "face",
+     "face": "cry",
+     "at": "w1"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "cry",
+     "at": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "tess",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": "lily",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "set": "keyboard",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Then everything went quiet.",
+   "place": {
+    "lily": [
+     46.0,
+     1.5,
+     15
+    ],
+    "tess": [
+     51.0,
+     1.5,
+     -10
+    ],
+    "kai": [
+     41.0,
+     1.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "look",
+     "nod": -20,
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      "lily",
+      "tess"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 0
+    }
+   ],
+   "set": "keyboard",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The giant had stopped typing.",
+   "place": {
+    "lily": [
+     46.0,
+     1.5,
+     15
+    ],
+    "tess": [
+     51.0,
+     1.5,
+     -10
+    ],
+    "kai": [
+     41.0,
+     1.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "look",
+     "nod": -20,
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "look",
+     "nod": -20,
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      "lily"
+     ],
+     "size": "medium",
+     "height": "ground",
+     "az": 0
+    }
+   ],
+   "set": "keyboard",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Kai whispered, he deleted half of his essay by accident.",
+   "place": {
+    "lily": [
+     46.0,
+     1.5,
+     15
+    ],
+    "tess": [
+     51.0,
+     1.5,
+     -10
+    ],
+    "kai": [
+     41.0,
+     1.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "talk",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "worried",
+     "at": "w5"
+    },
+    {
+     "who": "kai",
+     "do": "point",
+     "xy": [
+      41.0,
+      -60.0
+     ],
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": [
+      "kai",
+      "lily"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "set": "keyboard",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "And then we heard it.",
+   "place": {
+    "lily": [
+     46.0,
+     1.5,
+     15
+    ],
+    "tess": [
+     51.0,
+     1.5,
+     -10
+    ],
+    "kai": [
+     41.0,
+     1.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      "lily",
+      "tess"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "set": "keyboard",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Two keys pressed at the same time.",
+   "place": {
+    "lily": [
+     46.0,
+     1.5,
+     15
+    ],
+    "tess": [
+     51.0,
+     1.5,
+     -10
+    ],
+    "kai": [
+     41.0,
+     1.5,
+     20
+    ]
+   },
+   "props": [
+    {
+     "prop": "finger",
+     "name": "finger",
+     "pos": [
+      -71,
+      -10.0,
+      80.0
+     ],
+     "path": [
+      [
+       "w4-0.30",
+       -71,
+       -10.0,
+       0,
+       80.0
+      ],
+      [
+       "w4-0.18",
+       -71,
+       -10.0,
+       0,
+       26.0
+      ],
+      [
+       "w4",
+       -71,
+       -10.0,
+       0,
+       5.5
+      ],
+      [
+       "w4+0.10",
+       -71,
+       -10.0,
+       0,
+       5.1
+      ],
+      [
+       "w4+0.40",
+       -71,
+       -10.0,
+       0,
+       80.0
+      ]
+     ]
+    },
+    {
+     "prop": "finger",
+     "name": "finger2",
+     "pos": [
+      -86,
+      -10.0,
+      80.0
+     ],
+     "path": [
+      [
+       "w4-0.30",
+       -86,
+       -10.0,
+       0,
+       80.0
+      ],
+      [
+       "w4-0.18",
+       -86,
+       -10.0,
+       0,
+       26.0
+      ],
+      [
+       "w4",
+       -86,
+       -10.0,
+       0,
+       5.5
+      ],
+      [
+       "w4+0.10",
+       -86,
+       -10.0,
+       0,
+       5.1
+      ],
+      [
+       "w4+0.40",
+       -86,
+       -10.0,
+       0,
+       80.0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w4",
+     0.9
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": -78,
+      "y": -6
+     },
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "kick": "w4"
+    }
+   ],
+   "set": "keyboard",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Control.",
+   "place": {
+    "lily": [
+     46.0,
+     1.5,
+     15
+    ],
+    "tess": [
+     51.0,
+     1.5,
+     -10
+    ],
+    "kai": [
+     41.0,
+     1.5,
+     20
+    ]
+   },
+   "props": [
+    {
+     "prop": "finger",
+     "name": "finger",
+     "pos": [
+      -71,
+      -10.0,
+      5.5
+     ]
+    },
+    {
+     "prop": "finger",
+     "name": "finger2",
+     "pos": [
+      -86,
+      -10.0,
+      5.5
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0,
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": -71,
+      "y": -6
+     },
+     "size": "medium",
+     "height": "high",
+     "az": 20
+    }
+   ],
+   "set": "keyboard",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "And Z.",
+   "place": {
+    "lily": [
+     46.0,
+     1.5,
+     15
+    ],
+    "tess": [
+     51.0,
+     1.5,
+     -10
+    ],
+    "kai": [
+     41.0,
+     1.5,
+     20
+    ]
+   },
+   "props": [
+    {
+     "prop": "finger",
+     "name": "finger",
+     "pos": [
+      -71,
+      -10.0,
+      5.5
+     ]
+    },
+    {
+     "prop": "finger",
+     "name": "finger2",
+     "pos": [
+      -86,
+      -10.0,
+      5.5
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w1",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": -86,
+      "y": -6
+     },
+     "size": "medium",
+     "height": "high",
+     "az": -20
+    }
+   ],
+   "set": "keyboard",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Undo.",
+   "place": {
+    "lily": [
+     46.0,
+     1.5,
+     15
+    ],
+    "tess": [
+     51.0,
+     1.5,
+     -10
+    ],
+    "kai": [
+     41.0,
+     1.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0,
+     0.8
+    ],
+    [
+     "rise",
+     0,
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      "lily",
+      "tess"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "punch": 0
+    }
+   ],
+   "set": "keyboard",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The ground started to glow.",
+   "place": {
+    "lily": [
+     46.0,
+     1.5,
+     15
+    ],
+    "tess": [
+     51.0,
+     1.5,
+     -10
+    ],
+    "kai": [
+     41.0,
+     1.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "look",
+     "nod": 25,
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "face": "joy",
+     "at": "w3"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0,
+     0.7
+    ],
+    [
+     "rise",
+     "w2",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lily",
+      "tess"
+     ],
+     "size": "medium",
+     "height": "ground",
+     "az": 0
+    }
+   ],
+   "set": "keyboard"
+  },
+  {
+   "text": "And her ball came flying back out of nowhere.",
+   "place": {
+    "lily": [
+     46.0,
+     1.5,
+     15
+    ],
+    "tess": [
+     51.0,
+     1.5,
+     -10
+    ],
+    "kai": [
+     41.0,
+     1.5,
+     20
+    ]
+   },
+   "props": [
+    {
+     "prop": "soccer_ball",
+     "name": "ball",
+     "pos": [
+      56.0,
+      2.0,
+      18.0
+     ],
+     "path": [
+      [
+       0,
+       56.0,
+       -1.0,
+       0,
+       18.0
+      ],
+      [
+       "w6",
+       53.5,
+       -1.0,
+       0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "tess",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "face": "joy",
+     "at": "w6"
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w6",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "flying": "the ball flies back as a moving prop"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:ball",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "tess",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "set": "keyboard"
+  },
+  {
+   "text": "Tess caught it and laughed.",
+   "place": {
+    "lily": [
+     46.0,
+     1.5,
+     15
+    ],
+    "tess": [
+     51.0,
+     1.5,
+     -10
+    ],
+    "kai": [
+     41.0,
+     1.5,
+     20
+    ]
+   },
+   "props": [
+    {
+     "prop": "soccer_ball",
+     "name": "ball",
+     "pos": [
+      53.5,
+      -1.0,
+      0.0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "tess",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "tess",
+     "do": "hop",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "tess",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "set": "keyboard"
+  },
+  {
+   "text": "But it wasn't just the ball.",
+   "place": {
+    "lily": [
+     46.0,
+     1.5,
+     15
+    ],
+    "tess": [
+     51.0,
+     1.5,
+     -10
+    ],
+    "kai": [
+     41.0,
+     1.5,
+     20
+    ]
+   },
+   "props": [
+    {
+     "prop": "soccer_ball",
+     "name": "ball",
+     "pos": [
+      53.5,
+      -1.0,
+      0.0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "lily",
+     "do": "look",
+     "nod": -25,
+     "at": "w2"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w3",
+     "on": "prop:ball",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "set": "keyboard"
+  },
+  {
+   "text": "Something else was falling from the sky.",
+   "place": {
+    "lily": [
+     46.0,
+     1.5,
+     15
+    ],
+    "tess": [
+     51.0,
+     1.5,
+     -10
+    ],
+    "kai": [
+     41.0,
+     1.5,
+     20
+    ],
+    "fogg": [
+     57.0,
+     2.5,
+     -20
+    ]
+   },
+   "flying": {
+    "fogg": 24.0
+   },
+   "props": [
+    {
+     "prop": "soccer_ball",
+     "name": "ball",
+     "pos": [
+      53.5,
+      -1.0,
+      0.0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "fogg",
+     "do": "fly",
+     "h": 18,
+     "dur": 2.0,
+     "at": 0
+    },
+    {
+     "who": "fogg",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "falling": "he floats down here and drops two lines later"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "fogg",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    }
+   ],
+   "set": "keyboard"
+  },
+  {
+   "text": "Something wearing a blue hat.",
+   "place": {
+    "lily": [
+     46.0,
+     1.5,
+     15
+    ],
+    "tess": [
+     51.0,
+     1.5,
+     -10
+    ],
+    "kai": [
+     41.0,
+     1.5,
+     20
+    ],
+    "fogg": [
+     57.0,
+     2.5,
+     -20
+    ]
+   },
+   "flying": {
+    "fogg": 18.0
+   },
+   "props": [
+    {
+     "prop": "soccer_ball",
+     "name": "ball",
+     "pos": [
+      53.5,
+      -1.0,
+      0.0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "fogg",
+     "do": "fly",
+     "h": 14,
+     "dur": 1.5,
+     "at": 0
+    },
+    {
+     "who": "fogg",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "fogg",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    }
+   ],
+   "set": "keyboard"
+  },
+  {
+   "text": "Mr.",
+   "place": {
+    "lily": [
+     46.0,
+     1.5,
+     15
+    ],
+    "tess": [
+     51.0,
+     1.5,
+     -10
+    ],
+    "kai": [
+     41.0,
+     1.5,
+     20
+    ],
+    "fogg": [
+     57.0,
+     2.5,
+     -20
+    ]
+   },
+   "flying": {
+    "fogg": 14.0
+   },
+   "props": [
+    {
+     "prop": "soccer_ball",
+     "name": "ball",
+     "pos": [
+      53.5,
+      -1.0,
+      0.0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "fogg",
+     "do": "hold",
+     "item": "mailbag",
+     "at": 0,
+     "arm": "down"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "fogg",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    }
+   ],
+   "set": "keyboard"
+  },
+  {
+   "text": "Fogg dropped right in front of us, still holding his mailbag.",
+   "place": {
+    "lily": [
+     46.0,
+     1.5,
+     15
+    ],
+    "tess": [
+     51.0,
+     1.5,
+     -10
+    ],
+    "kai": [
+     41.0,
+     1.5,
+     20
+    ],
+    "fogg": [
+     57.0,
+     2.5,
+     -20
+    ]
+   },
+   "props": [
+    {
+     "prop": "soccer_ball",
+     "name": "ball",
+     "pos": [
+      53.5,
+      -1.0,
+      0.0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "fogg",
+     "do": "hold",
+     "item": "mailbag",
+     "at": 0,
+     "arm": "down"
+    },
+    {
+     "who": "fogg",
+     "do": "drop",
+     "height": 12,
+     "time": 0.6,
+     "at": "w2",
+     "face": "dizzy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "tess",
+      "fogg"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "kick": "w2"
+    },
+    {
+     "at": "w6",
+     "on": "fogg",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "set": "keyboard"
+  },
+  {
+   "text": "He brushed himself off and looked around.",
+   "place": {
+    "lily": [
+     46.0,
+     1.5,
+     15
+    ],
+    "tess": [
+     51.0,
+     1.5,
+     -10
+    ],
+    "kai": [
+     41.0,
+     1.5,
+     20
+    ],
+    "fogg": [
+     57.0,
+     2.5,
+     -20
+    ]
+   },
+   "props": [
+    {
+     "prop": "soccer_ball",
+     "name": "ball",
+     "pos": [
+      53.5,
+      -1.0,
+      0.0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "fogg",
+     "do": "hold",
+     "item": "mailbag",
+     "at": 0,
+     "arm": "down"
+    },
+    {
+     "who": "fogg",
+     "do": "loop",
+     "kind": "scrub",
+     "at": 0,
+     "until": "w3"
+    },
+    {
+     "who": "fogg",
+     "do": "look",
+     "turn": 30,
+     "at": "w5"
+    },
+    {
+     "who": "fogg",
+     "do": "look",
+     "turn": -30,
+     "at": "w6"
+    }
+   ],
+   "not_shown": {
+    "brushed": "he brushes his clothes off, no toothbrush"
+   },
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "fogg",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "set": "keyboard"
+  },
+  {
+   "text": "Then he said, so, did I miss anything?",
+   "place": {
+    "lily": [
+     46.0,
+     1.5,
+     15
+    ],
+    "tess": [
+     51.0,
+     1.5,
+     -10
+    ],
+    "kai": [
+     41.0,
+     1.5,
+     20
+    ],
+    "fogg": [
+     57.0,
+     2.5,
+     -20
+    ]
+   },
+   "props": [
+    {
+     "prop": "soccer_ball",
+     "name": "ball",
+     "pos": [
+      53.5,
+      -1.0,
+      0.0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "fogg",
+     "do": "hold",
+     "item": "mailbag",
+     "at": 0,
+     "arm": "down"
+    },
+    {
+     "who": "fogg",
+     "do": "face",
+     "face": "talk",
+     "at": 0
+    },
+    {
+     "who": "fogg",
+     "do": "face",
+     "face": "happy",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "fogg",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "set": "keyboard"
+  },
+  {
+   "text": "Kai fainted.",
+   "place": {
+    "lily": [
+     46.0,
+     1.5,
+     15
+    ],
+    "tess": [
+     51.0,
+     1.5,
+     -10
+    ],
+    "kai": [
+     41.0,
+     1.5,
+     20
+    ],
+    "fogg": [
+     57.0,
+     2.5,
+     -20
+    ]
+   },
+   "props": [
+    {
+     "prop": "soccer_ball",
+     "name": "ball",
+     "pos": [
+      53.5,
+      -1.0,
+      0.0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "dizzy",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "fall_back",
+     "at": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "kick": "w1+0.2"
+    }
+   ],
+   "set": "keyboard"
+  },
+  {
+   "text": "Tess hugged him.",
+   "place": {
+    "lily": [
+     46.0,
+     1.5,
+     15
+    ],
+    "tess": [
+     51.0,
+     1.5,
+     -10
+    ],
+    "kai": [
+     41.0,
+     1.5,
+     20
+    ],
+    "fogg": [
+     57.0,
+     2.5,
+     -20
+    ]
+   },
+   "props": [
+    {
+     "prop": "soccer_ball",
+     "name": "ball",
+     "pos": [
+      53.5,
+      -1.0,
+      0.0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "tess",
+     "do": "hug",
+     "to": "fogg",
+     "at": "w1",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "tess",
+     "size": "medium",
+     "height": "chest",
+     "az": -40
+    }
+   ],
+   "set": "keyboard"
+  },
+  {
+   "text": "And me?",
+   "place": {
+    "lily": [
+     46.0,
+     1.5,
+     15
+    ],
+    "tess": [
+     51.0,
+     1.5,
+     -10
+    ],
+    "kai": [
+     41.0,
+     1.5,
+     20
+    ],
+    "fogg": [
+     57.0,
+     2.5,
+     -20
+    ]
+   },
+   "props": [
+    {
+     "prop": "soccer_ball",
+     "name": "ball",
+     "pos": [
+      53.5,
+      -1.0,
+      0.0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "set": "keyboard"
+  },
+  {
+   "text": "I finally understood the most important rule in this world.",
+   "place": {
+    "lily": [
+     46.0,
+     1.5,
+     15
+    ],
+    "tess": [
+     51.0,
+     1.5,
+     -10
+    ],
+    "kai": [
+     41.0,
+     1.5,
+     20
+    ],
+    "fogg": [
+     57.0,
+     2.5,
+     -20
+    ]
+   },
+   "props": [
+    {
+     "prop": "soccer_ball",
+     "name": "ball",
+     "pos": [
+      53.5,
+      -1.0,
+      0.0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": [
+      "lily",
+      "fogg",
+      "tess"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 0
+    }
+   ],
+   "set": "keyboard"
+  },
+  {
+   "text": "Nothing is ever really gone.",
+   "place": {
+    "lily": [
+     46.0,
+     1.5,
+     15
+    ],
+    "tess": [
+     51.0,
+     1.5,
+     -10
+    ],
+    "kai": [
+     41.0,
+     1.5,
+     20
+    ],
+    "fogg": [
+     57.0,
+     2.5,
+     -20
+    ]
+   },
+   "props": [
+    {
+     "prop": "soccer_ball",
+     "name": "ball",
+     "pos": [
+      53.5,
+      -1.0,
+      0.0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "fogg",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lily",
+      "fogg",
+      "tess"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "set": "keyboard"
+  },
+  {
+   "text": "As long as somebody remembers to press undo.",
+   "place": {
+    "lily": [
+     46.0,
+     1.5,
+     15
+    ],
+    "tess": [
+     51.0,
+     1.5,
+     -10
+    ],
+    "kai": [
+     41.0,
+     1.5,
+     20
+    ],
+    "fogg": [
+     57.0,
+     2.5,
+     -20
+    ]
+   },
+   "props": [
+    {
+     "prop": "soccer_ball",
+     "name": "ball",
+     "pos": [
+      53.5,
+      -1.0,
+      0.0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "lily",
+     "do": "wave",
+     "at": "w3",
+     "face": "joy"
+    },
+    {
+     "who": "tess",
+     "do": "wave",
+     "at": "w5",
+     "face": "joy"
+    },
+    {
+     "who": "fogg",
+     "do": "wave",
+     "at": "w6",
+     "face": "happy"
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": [
+      "lily",
+      "fogg",
+      "tess"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "set": "keyboard"
+  }
+ ]
+}

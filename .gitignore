@@ -1,0 +1,26 @@
+# your private stuff
+keys.env
+settings.json
+# made while rendering
+__pycache__/
+bounce/clips/*/*
+!bounce/clips/.keep
+# keep each video's recipe (not the 41 GB of frames)
+!bounce/clips/*/plan.json
+!bounce/clips/*/script.txt
+!bounce/clips/*/voice.json
+!bounce/clips/*/timings.json
+!bounce/clips/*/sfx.json
+!bounce/clips/*/amb.json
+bounce/out/
+cast_lineup.png
+*.log
+
+# your own recording notes
+FILMING_NOTES.md
+
+# never upload
+*.env
+!keys.example.env
+.ROBLOSECURITY*
+*cookie*

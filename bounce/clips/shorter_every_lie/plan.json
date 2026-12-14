@@ -1,0 +1,2150 @@
+{
+ "cast": {
+  "leo": "red",
+  "mia": "mia",
+  "jax": "jax",
+  "theo": "theo",
+  "nora": "nora",
+  "zoe": "zoe",
+  "mom": "mom",
+  "dad": "dad",
+  "teacher": "teacher",
+  "gary": "gary",
+  "principal": "principal"
+ },
+ "beats": [
+  {
+   "text": "In this town, every lie you tell makes you shorter.",
+   "set": "school_front",
+   "place": {
+    "jax": [
+     -2.5,
+     0.5,
+     15
+    ],
+    "theo": [
+     3.5,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "sink",
+     "to": 2.6,
+     "slam": true,
+     "at": "w0+0.1"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "theo",
+     "do": "sink",
+     "to": 2.2,
+     "slam": true,
+     "at": "w6"
+    },
+    {
+     "who": "jax",
+     "do": "sink",
+     "to": 3.4,
+     "slam": true,
+     "at": "w9"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w5",
+     "on": "theo",
+     "size": "medium",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": "w9",
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Say you finished your homework?",
+   "set": "school_hall",
+   "place": {
+    "nora": [
+     -2.5,
+     0.5,
+     15
+    ],
+    "teacher": [
+     2.5,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "hold",
+     "item": "homework",
+     "at": 0
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "smug",
+     "at": "w2"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "face": "sus",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "nora",
+      "teacher"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Down you go.",
+   "set": "school_hall",
+   "place": {
+    "nora": [
+     -2.5,
+     0.5,
+     15
+    ],
+    "teacher": [
+     2.5,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "hold",
+     "item": "homework",
+     "at": 0
+    },
+    {
+     "who": "nora",
+     "do": "sink",
+     "to": 2.4,
+     "slam": true,
+     "at": "w0"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "shock",
+     "at": "w1"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "Tell your mom you cleaned your room?",
+   "set": "bedroom",
+   "place": {
+    "theo": [
+     -2.0,
+     0.0,
+     15
+    ],
+    "mom": [
+     2.5,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "smug",
+     "at": "w4"
+    },
+    {
+     "who": "theo",
+     "do": "nod",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Gone to the knees.",
+   "set": "bedroom",
+   "place": {
+    "theo": [
+     -2.0,
+     0.0,
+     15
+    ],
+    "mom": [
+     2.5,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "sink",
+     "to": 1.2,
+     "slam": true,
+     "at": "w0"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "angry",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "theo",
+      "mom"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "But every time you tell the truth, you grow one inch back.",
+   "set": "school_front",
+   "place": {
+    "zoe": [
+     0,
+     0.5,
+     0,
+     1.8
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "sink",
+     "to": 1.2,
+     "at": "w6"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "happy",
+     "at": "w6"
+    },
+    {
+     "who": "zoe",
+     "do": "sink",
+     "to": 0.6,
+     "at": "w9"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "joy",
+     "at": "w9"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w6",
+     0.6
+    ],
+    [
+     "rise",
+     "w6",
+     0.5
+    ],
+    [
+     "sparkle",
+     "w9",
+     0.6
+    ],
+    [
+     "rise",
+     "w9",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "My best friend Mia never lies, so she's the tallest kid in school.",
+   "set": "school_hall",
+   "place": {
+    "mia": [
+     0,
+     0.5,
+     0
+    ],
+    "jax": [
+     -5.0,
+     0.5,
+     15,
+     2.6
+    ],
+    "nora": [
+     5.0,
+     0.5,
+     -15,
+     2.4
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "wave",
+     "at": "w3"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "sad",
+     "at": "w8"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "sad",
+     "at": "w9"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w7",
+     "on": [
+      "jax",
+      "mia",
+      "nora"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Me?",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0,
+     3.8
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "I'm Leo, and I'm basically a head on the floor.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     -2.0,
+     0.5,
+     10,
+     3.8
+    ],
+    "mia": [
+     3.0,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "talk",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "worried",
+     "at": "w5"
+    },
+    {
+     "who": "mia",
+     "do": "point",
+     "xy": [
+      -2.0,
+      0.5
+     ],
+     "at": "w6"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Tomorrow was picture day, and Mom said I had to be in it.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     -1.5,
+     1.0,
+     25,
+     3.8
+    ],
+    "mom": [
+     3.0,
+     1.0,
+     -45
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "photo",
+     "at": "w2",
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "smug",
+     "at": "w6"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "worried",
+     "at": "w8"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "So I spent one whole night telling the truth.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     0,
+     0.0,
+     0,
+     3.8
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "talk",
+     "at": "w6"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I told Dad I broke his lamp.",
+   "set": "dining_room",
+   "place": {
+    "leo": [
+     -2.5,
+     1.0,
+     15,
+     3.8
+    ],
+    "dad": [
+     2.5,
+     1.0,
+     -15
+    ]
+   },
+   "props": [
+    {
+     "prop": "lamp_broken",
+     "name": "lamp",
+     "pos": [
+      0.0,
+      -0.6,
+      0.0
+     ],
+     "yaw": 20
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "talk",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "angry",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "prop:lamp"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": [
+      "dad",
+      "prop:lamp"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -10
+    }
+   ]
+  },
+  {
+   "text": "One inch.",
+   "set": "dining_room",
+   "place": {
+    "leo": [
+     -2.5,
+     1.0,
+     15,
+     3.8
+    ],
+    "dad": [
+     2.5,
+     1.0,
+     -15
+    ]
+   },
+   "props": [
+    {
+     "prop": "lamp_broken",
+     "name": "lamp",
+     "pos": [
+      0.0,
+      -0.6,
+      0.0
+     ],
+     "yaw": 20
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "sink",
+     "to": 3.2,
+     "at": "w0"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "happy",
+     "at": "w0"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w0",
+     0.6
+    ],
+    [
+     "rise",
+     "w0",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I told Mom I ate all her cookies.",
+   "set": "dining_room",
+   "place": {
+    "leo": [
+     -2.5,
+     1.0,
+     15,
+     3.2
+    ],
+    "mom": [
+     2.5,
+     1.0,
+     -15
+    ]
+   },
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "name": "cookies",
+     "on": "dining_table",
+     "x": 0
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "eat",
+     "item": "cookie",
+     "at": "w3"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "prop:cookies"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": [
+      "mom",
+      "prop:cookies"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Two inches!",
+   "set": "dining_room",
+   "place": {
+    "leo": [
+     -2.5,
+     1.0,
+     15,
+     3.2
+    ],
+    "mom": [
+     2.5,
+     1.0,
+     -15
+    ]
+   },
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "name": "cookies",
+     "on": "dining_table",
+     "x": 0
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "sink",
+     "to": 2.6,
+     "at": "w0"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "joy",
+     "at": "w0"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w0",
+     0.6
+    ],
+    [
+     "rise",
+     "w0",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "By morning, I was back up to my belt.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     0,
+     0.0,
+     0,
+     2.6
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "sink",
+     "to": 2.0,
+     "at": "w4"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "grin",
+     "at": "w4"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w4",
+     0.6
+    ],
+    [
+     "rise",
+     "w4",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Then the photographer said, this is going to be fun!",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     0.0,
+     0.5,
+     0,
+     2.0
+    ],
+    "mia": [
+     -5.0,
+     0.5,
+     15
+    ],
+    "gary": [
+     5.0,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "gary",
+     "do": "hold",
+     "item": "camera",
+     "at": 0
+    },
+    {
+     "who": "gary",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "worried",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gary",
+     "size": "medium",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": "w5",
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "And I said, yeah, it is.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     0.0,
+     0.5,
+     0,
+     2.0
+    ],
+    "mia": [
+     -5.0,
+     0.5,
+     15
+    ],
+    "gary": [
+     5.0,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "gary",
+     "do": "hold",
+     "item": "camera",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "smug",
+     "at": "w3"
+    },
+    {
+     "who": "leo",
+     "do": "sink",
+     "to": 3.8,
+     "slam": true,
+     "at": "w5"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Boom.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     0.0,
+     0.5,
+     0,
+     3.8
+    ],
+    "mia": [
+     -5.0,
+     0.5,
+     15
+    ],
+    "gary": [
+     5.0,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "gary",
+     "do": "hold",
+     "item": "camera",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "shock",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "leo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Back in the floor.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     0.0,
+     0.5,
+     0,
+     3.8
+    ],
+    "mia": [
+     -5.0,
+     0.5,
+     15
+    ],
+    "gary": [
+     5.0,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "gary",
+     "do": "hold",
+     "item": "camera",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "gary",
+     "do": "face",
+     "face": "sus",
+     "at": "w1"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "gary"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Mia looked down and said, just tell him the truth.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     0.0,
+     0.5,
+     0,
+     3.8
+    ],
+    "mia": [
+     -5.0,
+     0.5,
+     15
+    ],
+    "gary": [
+     5.0,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "gary",
+     "do": "hold",
+     "item": "camera",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "look",
+     "nod": 20,
+     "at": "w1"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "worried",
+     "at": "w1"
+    },
+    {
+     "who": "mia",
+     "do": "point",
+     "xy": [
+      5.0,
+      0.5
+     ],
+     "at": "w6"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "leo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": [
+      "mia",
+      "leo",
+      "gary"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "So I did.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     0.0,
+     0.5,
+     0,
+     3.8
+    ],
+    "mia": [
+     -5.0,
+     0.5,
+     15
+    ],
+    "gary": [
+     5.0,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "gary",
+     "do": "hold",
+     "item": "camera",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "talk",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I said, I hate smiling for cameras.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     0.0,
+     0.5,
+     0,
+     3.8
+    ],
+    "mia": [
+     -5.0,
+     0.5,
+     15
+    ],
+    "gary": [
+     5.0,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "gary",
+     "do": "hold",
+     "item": "camera",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "angry",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gary",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w3",
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "And I popped up just in time for the flash.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     0.0,
+     0.5,
+     0,
+     3.8
+    ],
+    "mia": [
+     -5.0,
+     0.5,
+     15
+    ],
+    "gary": [
+     5.0,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pop",
+     "at": "w2"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "joy",
+     "at": "w3"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "joy",
+     "at": "w4"
+    },
+    {
+     "who": "gary",
+     "do": "photo",
+     "at": "w9",
+     "face": "happy"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    },
+    {
+     "at": "w6",
+     "on": [
+      "leo",
+      "gary"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Everyone cheered, even Mia.",
+   "set": "school_front",
+   "life": [
+    0,
+    1
+   ],
+   "place": {
+    "leo": [
+     0.0,
+     0.5,
+     0
+    ],
+    "mia": [
+     -4.5,
+     0.5,
+     15
+    ],
+    "gary": [
+     4.5,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "gary",
+     "do": "hold",
+     "item": "camera",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "wave",
+     "at": "w3",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w3",
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "Then the principal grabbed the camera and looked at the picture.",
+   "set": "school_front",
+   "life": [
+    0,
+    1
+   ],
+   "place": {
+    "leo": [
+     0.0,
+     0.5,
+     0
+    ],
+    "mia": [
+     -4.5,
+     0.5,
+     15
+    ],
+    "gary": [
+     4.5,
+     0.5,
+     -15
+    ],
+    "principal": [
+     13.0,
+     0.5,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "gary",
+     "do": "hold",
+     "item": "camera",
+     "at": 0,
+     "until": "w4"
+    },
+    {
+     "who": "principal",
+     "do": "walk",
+     "to": [
+      8.0,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "gary",
+     "do": "give",
+     "to": "principal",
+     "item": "camera",
+     "at": "w4"
+    },
+    {
+     "who": "principal",
+     "do": "face",
+     "face": "sus",
+     "at": "w8"
+    },
+    {
+     "who": "principal",
+     "do": "turn",
+     "yaw": -25,
+     "at": "w7"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "principal",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    },
+    {
+     "at": "w8",
+     "on": "principal",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "He said, somebody in this photo lied today, and they're getting kicked out of school.",
+   "set": "school_front",
+   "life": [
+    0,
+    1
+   ],
+   "place": {
+    "leo": [
+     0.0,
+     0.5,
+     0
+    ],
+    "mia": [
+     -4.5,
+     0.5,
+     15
+    ],
+    "principal": [
+     8.0,
+     0.5,
+     -35
+    ]
+   },
+   "do": [
+    {
+     "who": "principal",
+     "do": "hold",
+     "item": "camera",
+     "at": 0
+    },
+    {
+     "who": "principal",
+     "do": "face",
+     "face": "angry",
+     "at": "w2"
+    },
+    {
+     "who": "principal",
+     "do": "point",
+     "xy": [
+      0.0,
+      0.5
+     ],
+     "at": "w5"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "terror",
+     "at": "w11"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "principal",
+     "size": "medium",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": "w10",
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "He looked straight at me, and my knees started shaking.",
+   "set": "school_front",
+   "life": [
+    0,
+    1
+   ],
+   "place": {
+    "leo": [
+     0.0,
+     0.5,
+     0
+    ],
+    "mia": [
+     -4.5,
+     0.5,
+     15
+    ],
+    "principal": [
+     8.0,
+     0.5,
+     -35
+    ]
+   },
+   "do": [
+    {
+     "who": "principal",
+     "do": "hold",
+     "item": "camera",
+     "at": 0
+    },
+    {
+     "who": "principal",
+     "do": "face",
+     "face": "furious",
+     "at": "w1"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "shock",
+     "at": "w7"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "principal",
+     "size": "close",
+     "height": "chest",
+     "az": -10,
+     "punch": "w1"
+    },
+    {
+     "at": "w6",
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Then Mia stepped in front of me.",
+   "set": "school_front",
+   "life": [
+    0,
+    1
+   ],
+   "place": {
+    "leo": [
+     0.0,
+     0.5,
+     0
+    ],
+    "mia": [
+     -4.5,
+     0.5,
+     15
+    ],
+    "principal": [
+     8.0,
+     0.5,
+     -35
+    ]
+   },
+   "do": [
+    {
+     "who": "principal",
+     "do": "hold",
+     "item": "camera",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "run",
+     "to": [
+      -2.5,
+      -3.0
+     ],
+     "stop": false,
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "run",
+     "to": [
+      3.5,
+      -3.0
+     ],
+     "stop": false,
+     "at": "w1"
+    },
+    {
+     "who": "mia",
+     "do": "run",
+     "to": [
+      4.0,
+      1.5
+     ],
+     "at": "w3"
+    },
+    {
+     "who": "mia",
+     "do": "turn",
+     "yaw": -35,
+     "at": "w6"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "angry",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Mia, who has never told a single lie in her whole entire life.",
+   "set": "school_front",
+   "life": [
+    0,
+    1
+   ],
+   "place": {
+    "leo": [
+     0.0,
+     0.5,
+     0
+    ],
+    "mia": [
+     4.0,
+     1.5,
+     -35
+    ],
+    "principal": [
+     8.0,
+     0.5,
+     -35
+    ]
+   },
+   "do": [
+    {
+     "who": "principal",
+     "do": "hold",
+     "item": "camera",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": "w6"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w7",
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "She looked up at him and said, it was me.",
+   "set": "school_front",
+   "life": [
+    0,
+    1
+   ],
+   "place": {
+    "leo": [
+     0.0,
+     0.5,
+     0
+    ],
+    "mia": [
+     4.0,
+     1.5,
+     -35
+    ],
+    "principal": [
+     8.0,
+     0.5,
+     -35
+    ]
+   },
+   "do": [
+    {
+     "who": "principal",
+     "do": "hold",
+     "item": "camera",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "look",
+     "nod": -15,
+     "at": "w1"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "angry",
+     "at": "w1"
+    },
+    {
+     "who": "principal",
+     "do": "face",
+     "face": "shock",
+     "at": "w9"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "principal"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "punch": "w9"
+    }
+   ]
+  },
+  {
+   "text": "The ground started to shake.",
+   "set": "school_front",
+   "life": [
+    0,
+    1
+   ],
+   "place": {
+    "leo": [
+     0.0,
+     0.5,
+     0
+    ],
+    "mia": [
+     4.0,
+     1.5,
+     -35
+    ],
+    "principal": [
+     8.0,
+     0.5,
+     -35
+    ]
+   },
+   "do": [
+    {
+     "who": "principal",
+     "do": "hold",
+     "item": "camera",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "sink",
+     "to": 0.3,
+     "slam": true,
+     "at": "w1"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "terror",
+     "at": "w2"
+    },
+    {
+     "who": "principal",
+     "do": "shock",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "kick": "w1"
+    }
+   ]
+  },
+  {
+   "text": "Cracks spread under her shoes.",
+   "set": "school_front",
+   "life": [
+    0,
+    1
+   ],
+   "place": {
+    "leo": [
+     0.0,
+     0.5,
+     0
+    ],
+    "mia": [
+     4.0,
+     1.5,
+     -35,
+     0.3
+    ],
+    "principal": [
+     8.0,
+     0.5,
+     -35
+    ]
+   },
+   "do": [
+    {
+     "who": "principal",
+     "do": "hold",
+     "item": "camera",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "sink",
+     "to": 0.8,
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "And for the very first time, Mia started to sink.",
+   "set": "school_front",
+   "life": [
+    0,
+    1
+   ],
+   "place": {
+    "leo": [
+     0.0,
+     0.5,
+     0
+    ],
+    "mia": [
+     4.0,
+     1.5,
+     -35,
+     0.8
+    ],
+    "principal": [
+     8.0,
+     0.5,
+     -35
+    ]
+   },
+   "do": [
+    {
+     "who": "principal",
+     "do": "hold",
+     "item": "camera",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "sink",
+     "to": 1.6,
+     "slam": true,
+     "at": "w7"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "scream",
+     "at": "w7"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "punch": "w7"
+    }
+   ]
+  },
+  {
+   "text": "Subscribe for part two.",
+   "set": "school_front",
+   "life": [
+    0,
+    1
+   ],
+   "place": {
+    "leo": [
+     0.0,
+     0.5,
+     0
+    ],
+    "mia": [
+     4.0,
+     1.5,
+     -35,
+     1.6
+    ],
+    "principal": [
+     8.0,
+     0.5,
+     -35
+    ]
+   },
+   "do": [
+    {
+     "who": "principal",
+     "do": "hold",
+     "item": "camera",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "sink",
+     "to": 2.3,
+     "dur": 1.4,
+     "at": "w0"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "cry",
+     "at": "w0"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "terror",
+     "at": "w2"
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w0",
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  }
+ ],
+ "belly": false
+}

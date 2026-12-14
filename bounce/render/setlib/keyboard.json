@@ -1,0 +1,48 @@
+{
+  "use": "inside a keyboard, tiny people living in a computer keyboard, keys, typing, giant's desk",
+  "look": "day",
+  "surface": "tile",
+  "ambience": null,
+  "stage": [
+    -66,
+    -3,
+    66,
+    5
+  ],
+  "lanes": [
+    [
+      -80,
+      1.0,
+      80,
+      1.0
+    ],
+    [
+      -80,
+      4.0,
+      80,
+      4.0
+    ]
+  ],
+  "spots": [
+    [
+      -48,
+      2.5,
+      20
+    ],
+    [
+      -12,
+      2.0,
+      -30
+    ],
+    [
+      18,
+      2.5,
+      25
+    ],
+    [
+      44,
+      2.0,
+      -20
+    ]
+  ]
+}
