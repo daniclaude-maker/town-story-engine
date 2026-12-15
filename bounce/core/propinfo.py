@@ -84,6 +84,8 @@ PROPS = {
     "rain_frozen":  dict(size=(0.2, 0.2, 0.2)),
     "fireball":     dict(size=(1.1, 1.1, 1.7), hand=True),
     "time_mark":    dict(size=(0.9, 0.2, 1.0), hand=True),
+    "fire_wall":    dict(size=(10.5, 1.6, 4.5)),
+    "time_mark_red": dict(size=(1.3, 0.2, 1.3), hand=True),
 }
 HAND = {k for k, v in PROPS.items() if v.get("hand")}
 

@@ -754,12 +754,34 @@ def time_mark(k):
         k.box((0.08, 0.06, 0.08), (0.42 * math.cos(t), 0, 0.5 + 0.42 * math.sin(t)), "#ecfeff", emit=14.0, bevel=0.0)
 
 
+def fire_wall(k):
+    """A wall of fire about 10 wide and 4 tall: rows of glowing flame blobs (faces +y)."""
+    rng = random.Random(5)
+    for i in range(22):
+        x = -5.0 + i * 0.48 + rng.uniform(-0.15, 0.15)
+        h = rng.uniform(2.2, 4.2)
+        y = rng.uniform(-0.5, 0.5)
+        k.sphere(0.75, (x, y, 0.7), "#ff5a00", scale=(1.0, 1.0, 1.1), rough=0.4, emit=8.0)
+        k.sphere(0.55, (x, y, 0.7 + h * 0.45), "#ff9a1a", scale=(0.8, 0.8, 1.6), rough=0.4, emit=10.0)
+        k.sphere(0.3, (x, y + 0.2, 0.7 + h * 0.8), "#ffe27a", scale=(0.7, 0.7, 1.8), rough=0.4, emit=13.0)
+
+
+def time_mark_red(k):
+    """The time symbol after it grows: bigger and glowing red."""
+    k.torus(0.6, 0.1, (0, 0, 0.65), "#ef4444", rot=(90, 0, 0), emit=12.0)
+    k.box((0.1, 0.08, 0.42), (0, 0, 0.82), "#fca5a5", emit=14.0, bevel=0.0)
+    k.box((0.32, 0.08, 0.1), (0.14, 0, 0.65), "#fca5a5", emit=14.0, bevel=0.0)
+    for a in range(8):
+        t = a * math.pi / 4
+        k.box((0.1, 0.08, 0.1), (0.6 * math.cos(t), 0, 0.65 + 0.6 * math.sin(t)), "#fee2e2", emit=16.0, bevel=0.0)
+
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
     "swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
-    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon finger laptop burger gaming_chair cake car car2 headlight_beams rain rain_frozen fireball time_mark").split()}
+    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon finger laptop burger gaming_chair cake car car2 headlight_beams rain rain_frozen fireball time_mark fire_wall time_mark_red").split()}
 
 
 def build(name, parent=None):
