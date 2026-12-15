@@ -89,6 +89,12 @@ LOOKS["dusk"] = dict(          # sunset: orange-pink sky, low warm sun, long sha
     ambient=dict(color="#b48ad8", strength=0.55),
     sky=[(0.0, "#ffcf8a"), (0.05, "#ff9a62"), (0.2, "#e2607a"), (0.55, "#6a4aa8"), (1.0, "#2d2a6e")],
     clouds=[(0.5, "#d9879a"), (0.75, "#ffd2a8")])
+LOOKS["freeze_in"] = dict(     # time stopped indoors: cold blue, drained, lights dimmed (superpower part 2)
+    exposure=-0.35, sat=0.55, contrast=0.1, lift=(0.0, 0.01, 0.05),
+    bloom=0.45, bloom_threshold=0.95, bloom_size=0.5, haze=None,
+    dof=((16.0, 1.0), (10.0, 4.0), (5.5, 7.0)),
+    sun=dict(energy=0.0, elev=70.0, az=-30.0, color="#cfe3ff", angle=8.0, shadow=False),
+    ambient=dict(color="#8fb3ff", strength=0.5), lights=0.6)
 LOOKS["freeze"] = dict(        # time stopped at night: cold blue, a little drained, glowing edges (superpower video)
     exposure=0.15, sat=0.7, contrast=0.12, lift=(0.0, 0.01, 0.04),
     bloom=0.8, bloom_threshold=0.8, bloom_size=0.65,

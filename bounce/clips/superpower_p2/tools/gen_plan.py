@@ -71,7 +71,7 @@ CAF_KIDS = {"mia": [3, 2.5, 20], "kai": [5.5, -1.5, 10], "zoe": [1, -2, -10], "b
 ROW = {"ben": [-9, 2.6, 20], "jax": [-4.5, 2.6, -10], "mia": [0, 2.6, 10], "kai": [4.5, 2.6, 0],
        "zoe": [9, 2.6, -10]}
 CAF = dict(set="cafeteria", life=[0, 0])
-CAF_Z = dict(set="cafeteria", look="freeze", life=[0, 0])
+CAF_Z = dict(set="cafeteria", look="freeze_in", life=[0, 0])
 
 B = []
 # 0 hook: the car speeds at Leo and he stops time
@@ -131,7 +131,7 @@ B.append(dict(NIGHT, place={"leo": [0, -4.6, -20]}, props=[rain_fall(1.8), car(-
               do=[{"who": "leo", "do": "pose", "pose": "cover", "face": "terror", "at": 0, "keep": True},
                   {"who": "leo", "do": "face", "face": "shock", "at": "w4"}],
               sfx=[["whoosh", 0.1, 0.7]],
-              shots=[{"at": 0, "on": "leo", "size": "wide", "height": "ground", "az": -10}]))
+              shots=[{"at": 0, "on": "leo", "size": "medium", "height": "ground", "az": -10}]))
 # 8 the man was gone
 B.append(dict(NIGHT, place={"leo": [-2, -4.6, -40], "man": [2.5, -4.6, 50]}, props=[rain_fall(1.6)],
               do=[{"who": "man", "do": "vanish", "at": "w3"},
@@ -196,15 +196,15 @@ B.append(dict(CAF, place=dict(CAF_KIDS, dex=[0, 0.5, 0], leo=[-5, 2.5, -30]),
               shots=[{"at": 0, "on": ["leo", "dex", "mia"], "size": "wide", "height": "chest", "az": 0, "world_az": True},
                      {"at": "w6", "on": "dex", "size": "medium", "height": "chest", "az": 10}]))
 # 17 threw a fireball across the cafeteria
-B.append(dict(CAF, place=dict(ROW, dex=[12, -1.5, 90]),
-              props=[{"prop": "fireball", "name": "fireball", "pos": [10.7, -2, 3], "show": "w2",
-                      "path": [[0, 10.7, -2, 0, 3], ["w2", 10.7, -2, 0, 3], ["w2+0.8", -16, -2.5, 0, 5]]}],
+B.append(dict(CAF, place={"dex": [3, 0, 60], "mia": [-6, 2.6, -20], "kai": [-10, 0.5, -10]},
+              props=[{"prop": "fireball", "name": "fireball", "pos": [1.8, -1, 3], "show": "w2",
+                      "path": [[0, 1.8, -1, 0, 3], ["w2", 1.8, -1, 0, 3], ["w2+0.8", -16, -2.5, 0, 5]]}],
               do=[{"who": "dex", "do": "pose", "pose": "point", "face": "grin", "at": "w2", "keep": True}],
               sfx=[["whoosh", "w2", 0.7]],
-              shots=[{"at": 0, "on": "dex", "size": "medium", "height": "chest", "az": 20},
+              shots=[{"at": 0, "on": "dex", "size": "medium", "height": "chest", "az": 0},
                      {"at": "w2+0.2", "on": "prop:fireball", "size": "wide", "height": "chest", "az": 0, "world_az": True}]))
 # 18 everyone cheered
-B.append(dict(CAF, place=dict(ROW, dex=[12, -1.5, 60]),
+B.append(dict(CAF, place=dict(ROW, dex=[3, -2.5, 60]),
               do=[{"who": w, "do": "face", "face": "joy", "at": 0} for w in ("mia", "kai", "zoe", "ben", "jax")]
                  + [{"who": w, "do": "hop", "at": i * 0.12} for i, w in enumerate(("mia", "kai", "zoe", "ben", "jax"))],
               sfx=[["sparkle", 0, 0.4]],
@@ -296,7 +296,7 @@ B.append(dict(CAF_Z, place={"leo": [-2, -2.5, 68], "jax": [-11.8, -1.2, -35]}, p
                   {"who": "jax", "do": "carry", "to": [-4.5, 2.6], "at": "w7"},
                   {"who": "leo", "do": "walk", "to": [-0.5, 2.8], "at": "w7"}],
               shots=[{"at": 0, "on": ["leo", "prop:fire"], "size": "wide", "height": "high", "az": 0, "world_az": True},
-                     {"at": "w7", "on": ["leo", "jax"], "size": "wide", "height": "high", "az": -40, "world_az": True}]))
+                     {"at": "w7", "on": ["leo", "jax"], "size": "medium", "height": "high", "az": -40, "world_az": True}]))
 # 32 then I let time go
 B.append(dict(CAF, place={"leo": [-0.5, 2.8, 0], "jax": [-4.5, 2.6, 20]}, props=[FIRE_A, FIRE_B],
               do=[{"who": "leo", "do": "flash", "color": "#a5f3fc", "peak": 0.6, "at": "w3"},
@@ -333,14 +333,14 @@ B.append(dict(CAF, place={"mia": [-4, -1.5, 0], "kai": [0, -2.5, 0], "zoe": [4, 
               do=[{"who": w, "do": "face", "face": "shock", "at": 0} for w in ("mia", "kai", "zoe", "dex", "ben")],
               shots=[{"at": 0, "on": ["mia", "kai", "zoe"], "size": "wide", "height": "chest", "az": 0, "world_az": True}]))
 # 38 even the principal
-B.append(dict(CAF, place={"man": [0, -1, 0], "leo": [3, 3, 160]},
+B.append(dict(CAF, place={"man": [0, -1, 0]},
               do=[{"who": "man", "do": "pose", "pose": "arms_crossed", "face": "smug", "at": 0, "keep": True}],
               shots=[{"at": 0, "on": "man", "size": "medium", "height": "chest", "az": 0}]))
 # 39 the symbol had grown bigger
 B.append(dict(CAF, place={"leo": [-1, 2, 0]},
               do=[{"who": "leo", "do": "hold", "item": "time_mark", "at": 0},
                   {"who": "leo", "do": "face", "face": "worried", "at": "w5"}],
-              shots=[{"at": 0, "on": "leo", "size": "close", "height": "chest", "az": 25}]))
+              shots=[{"at": 0, "on": "leo", "size": "medium", "height": "chest", "az": -20}]))
 # 40 it wasn't glowing blue
 B.append(dict(CAF, place={"leo": [-1, 2, 0]},
               do=[dict(MARK, at=0), {"who": "leo", "do": "face", "face": "shock", "at": "w4"}],
@@ -351,7 +351,7 @@ B.append(dict(CAF, place={"leo": [-1, 2, 0]},
                   {"who": "leo", "do": "flash", "color": "#ef4444", "peak": 0.7, "at": "w3"},
                   {"who": "leo", "do": "face", "face": "terror", "at": "w3"}],
               sfx=[["thud", "w3", 0.7]],
-              shots=[{"at": 0, "on": "leo", "size": "close", "height": "chest", "az": 20}]))
+              shots=[{"at": 0, "on": "leo", "size": "medium", "height": "chest", "az": -20}]))
 
 assert len(B) == len(texts), (len(B), len(texts))
 order = ["text", "set", "look", "place", "flying", "props", "do", "signs", "sfx", "shots", "life", "not_shown"]

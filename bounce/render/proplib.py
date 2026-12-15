@@ -768,12 +768,12 @@ def fire_wall(k):
 
 def time_mark_red(k):
     """The time symbol after it grows: bigger and glowing red."""
-    k.torus(0.6, 0.1, (0, 0, 0.65), "#ef4444", rot=(90, 0, 0), emit=12.0)
-    k.box((0.1, 0.08, 0.42), (0, 0, 0.82), "#fca5a5", emit=14.0, bevel=0.0)
-    k.box((0.32, 0.08, 0.1), (0.14, 0, 0.65), "#fca5a5", emit=14.0, bevel=0.0)
+    k.torus(0.6, 0.1, (0, 0, 0.65), "#dc2626", rot=(90, 0, 0), emit=4.0)
+    k.box((0.1, 0.08, 0.42), (0, 0, 0.82), "#ef4444", emit=5.0, bevel=0.0)
+    k.box((0.32, 0.08, 0.1), (0.14, 0, 0.65), "#ef4444", emit=5.0, bevel=0.0)
     for a in range(8):
         t = a * math.pi / 4
-        k.box((0.1, 0.08, 0.1), (0.6 * math.cos(t), 0, 0.65 + 0.6 * math.sin(t)), "#fee2e2", emit=16.0, bevel=0.0)
+        k.box((0.1, 0.08, 0.1), (0.6 * math.cos(t), 0, 0.65 + 0.6 * math.sin(t)), "#f87171", emit=6.0, bevel=0.0)
 
 
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
