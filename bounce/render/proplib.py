@@ -775,13 +775,51 @@ def time_mark_red(k):
         t = a * math.pi / 4
         k.box((0.1, 0.08, 0.1), (0.6 * math.cos(t), 0, 0.65 + 0.6 * math.sin(t)), "#f87171", emit=6.0, bevel=0.0)
 
+def flashlight(k):
+    """Handheld flashlight, lens glowing at +y."""
+    k.box((0.32, 1.1, 0.32), (0, 0, 0.2), "#1f2937", bevel=0.08)
+    k.box((0.46, 0.3, 0.46), (0, 0.65, 0.2), "#374151", bevel=0.08)
+    k.box((0.38, 0.05, 0.38), (0, 0.82, 0.2), "#fff7c2", emit=12.0, bevel=0.0)
+    k.box((0.12, 0.2, 0.06), (0, -0.1, 0.39), "#ef4444", bevel=0.0)
+
+
+def red_door_frame(k):
+    """A tiny door hole in a wall (faces +y): white frame, a dark doorway with a faint glow inside."""
+    k.box((1.0, 0.12, 0.1), (0, 0, 1.3), "#f8fafc", bevel=0.02)
+    for x in (-0.45, 0.45):
+        k.box((0.1, 0.12, 1.3), (x, 0, 0.65), "#f8fafc", bevel=0.02)
+    k.box((0.8, 0.04, 1.25), (0, -0.04, 0.625), "#1e3a5f", emit=1.2, bevel=0.0)
+
+
+def red_door(k):
+    """The tiny red door leaf, hinged at its origin (left edge), 0.8 wide x 1.25 tall, faces +y."""
+    k.box((0.8, 0.08, 1.25), (0.4, 0, 0.625), "#dc2626", bevel=0.03)
+    k.box((0.6, 0.1, 0.45), (0.4, 0.01, 0.9), "#b91c1c", bevel=0.02)
+    k.box((0.6, 0.1, 0.45), (0.4, 0.01, 0.35), "#b91c1c", bevel=0.02)
+    k.sphere(0.06, (0.68, 0.08, 0.62), "#facc15", rough=0.3)
+
+
+def note(k):
+    """A handwritten note: folded paper with scribbled lines (lies flat, readable from above)."""
+    k.box((0.9, 0.65, 0.03), (0, 0, 0.015), "#fffbeb", bevel=0.01)
+    for i in range(5):
+        k.box((0.6 - 0.08 * (i % 2), 0.03, 0.005), (-0.05, 0.22 - i * 0.11, 0.032), "#1e3a8a", bevel=0.0)
+
+
+def red_eyes(k):
+    """Two glowing red eyes in the dark (face +y), with a shadowy head around them."""
+    k.sphere(1.6, (0, -0.6, 0.0), "#05060a", scale=(1.3, 0.6, 1.0), rough=0.9)
+    for x in (-0.65, 0.65):
+        k.box((0.75, 0.1, 0.28), (x, 0.0, 0.1), "#ff1f1f", rot=(0, 15 if x < 0 else -15, 0), emit=14.0, bevel=0.0)
+
+
 
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
     "swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
-    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon finger laptop burger gaming_chair cake car car2 headlight_beams rain rain_frozen fireball time_mark fire_wall time_mark_red").split()}
+    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon finger laptop burger gaming_chair cake car car2 headlight_beams rain rain_frozen fireball time_mark fire_wall time_mark_red flashlight red_door_frame red_door note red_eyes").split()}
 
 
 def build(name, parent=None):
