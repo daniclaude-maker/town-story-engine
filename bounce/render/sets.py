@@ -89,6 +89,13 @@ LOOKS["dusk"] = dict(          # sunset: orange-pink sky, low warm sun, long sha
     ambient=dict(color="#b48ad8", strength=0.55),
     sky=[(0.0, "#ffcf8a"), (0.05, "#ff9a62"), (0.2, "#e2607a"), (0.55, "#6a4aa8"), (1.0, "#2d2a6e")],
     clouds=[(0.5, "#d9879a"), (0.75, "#ffd2a8")])
+LOOKS["city_night"] = dict(    # a lit town at night: readable faces, warm street lamps (lie_door miniature city)
+    exposure=0.45, sat=1.0, contrast=0.08, lift=(0.0, 0.005, 0.02),
+    bloom=0.6, bloom_threshold=0.85, bloom_size=0.6,
+    haze=dict(color="#1d2b4a", start=30.0, scale=80.0, max=0.6),
+    dof=((18.0, 1.0), (10.0, 4.0), (5.5, 7.0)),
+    sun=dict(energy=1.8, elev=45.0, az=30.0, color="#c7d6ff", angle=3.0),
+    ambient=dict(color="#6f86c9", strength=0.6), night=True)
 LOOKS["freeze_in"] = dict(     # time stopped indoors: cold blue, drained, lights dimmed (superpower part 2)
     exposure=-0.35, sat=0.55, contrast=0.1, lift=(0.0, 0.01, 0.05),
     bloom=0.45, bloom_threshold=0.95, bloom_size=0.5, haze=None,

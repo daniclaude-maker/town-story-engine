@@ -808,7 +808,7 @@ def note(k):
 
 def red_eyes(k):
     """Two glowing red eyes in the dark (face +y), with a shadowy head around them."""
-    k.sphere(1.6, (0, -0.6, 0.0), "#05060a", scale=(1.3, 0.6, 1.0), rough=0.9)
+    k.sphere(1.0, (0, -0.7, 0.0), "#05060a", scale=(1.5, 0.5, 0.8), rough=0.9)
     for x in (-0.65, 0.65):
         k.box((0.75, 0.1, 0.28), (x, 0.0, 0.1), "#ff1f1f", rot=(0, 15 if x < 0 else -15, 0), emit=14.0, bevel=0.0)
 

@@ -29,7 +29,7 @@ assert len(texts) == len(GROUPS), (len(texts), texts)
 
 NIGHT_ROOM = dict(set="bedroom", look="hall_night", life=[0, 0])
 DAY_ROOM = dict(set="bedroom", life=[0, 0])
-CITY = dict(set="school_front", look="street_night")
+CITY = dict(set="school_front", look="city_night")
 
 DX, DY = -3.9, -9.85             # the tiny red door, in the back wall left of the mirror
 
@@ -158,24 +158,24 @@ B.append(dict(NIGHT_ROOM, place={"leo": [-8.6, -3.6, 0]}, props=door(1),
               do=[{"who": "leo", "do": "sleep", "on": "bed", "at": 0},
                   {"who": "leo", "do": "face", "face": "shock", "at": "w5"}],
               shots=[{"at": 0, "on": "leo", "size": "wide", "height": "high", "az": 0},
-                     {"at": "w5", "on": "leo", "size": "close", "height": "high", "az": 10}]))
+                     {"at": "w5", "on": "leo", "size": "medium", "height": "top", "az": 10}]))
 # 11 "Leo... it's me."
 B.append(dict(NIGHT_ROOM, place={"leo": [-8.6, -3.6, 0]}, props=door(1),
               do=[{"who": "leo", "do": "lie", "on": "bed", "face": "terror", "at": 0}],
               signs=[{"text": "LEO... IT'S ME", "pos": [-4.6, 0.5, 1.6], "show": 0, "color": "#e2e8f0", "size": 0.6}],
-              shots=[{"at": 0, "on": "leo", "size": "medium", "height": "high", "az": 20}]))
+              shots=[{"at": 0, "on": "leo", "size": "medium", "height": "top", "az": 20}]))
 # 12 Leo froze. He knew that voice.
 B.append(dict(NIGHT_ROOM, place={"leo": [-8.6, -3.6, 0]}, props=door(1),
               do=[{"who": "leo", "do": "lie", "on": "bed", "face": "terror", "at": 0},
                   {"who": "leo", "do": "face", "face": "teary", "at": "w2"}],
-              shots=[{"at": 0, "on": "leo", "size": "close", "height": "high", "az": 0}]))
+              shots=[{"at": 0, "on": "leo", "size": "medium", "height": "top", "az": 0}]))
 # 13 flashlight, a tiny red door behind the wall
-B.append(dict(NIGHT_ROOM, place={"leo": [-1.5, -6.6, 30]}, props=door(1),
+B.append(dict(NIGHT_ROOM, place={"leo": [0.8, -6.6, -10]}, props=door(1),
               do=[{"who": "leo", "do": "hold", "item": "flashlight", "at": "w1"},
                   {"who": "leo", "do": "face", "face": "sus", "at": "w1"},
                   {"who": "leo", "do": "point", "xy": [DX, DY], "face": "shock", "at": "w5"}],
-              shots=[{"at": 0, "on": "leo", "size": "medium", "height": "chest", "az": 0},
-                     {"at": "w6", "on": "prop:door", "size": "close", "height": "ground", "az": 0, "world_az": True}],
+              shots=[{"at": 0, "on": "leo", "size": "medium", "height": "chest", "az": -20},
+                     {"at": "w6", "on": "prop:doorway", "size": "medium", "height": "ground", "az": 0, "world_az": True}],
               not_shown={"wall": "the bedroom wall: the door is set into it"}))
 # 14 smaller than his hand
 B.append(dict(NIGHT_ROOM, place={"leo": [-2.6, -8.2, 30]}, props=door(1),
@@ -183,25 +183,25 @@ B.append(dict(NIGHT_ROOM, place={"leo": [-2.6, -8.2, 30]}, props=door(1),
                   {"who": "leo", "do": "point", "xy": [DX, DY], "face": "shock", "at": "w1"}],
               shots=[{"at": 0, "on": ["leo", "prop:door"], "size": "medium", "height": "ground", "az": -10, "world_az": True}]))
 # 15 a handwritten note
-B.append(dict(NIGHT_ROOM, place={"leo": [-1.5, -7.0, 30]},
+B.append(dict(NIGHT_ROOM, place={"leo": [0.8, -7.0, -10]},
               props=door(1) + [{"prop": "note", "name": "note", "pos": [DX + 0.3, -9.0, 0], "yaw": 15}],
               do=[{"who": "leo", "do": "hold", "item": "flashlight", "at": 0},
                   {"who": "leo", "do": "point", "xy": [DX + 0.3, -9.0], "face": "sus", "at": "w1"}],
-              shots=[{"at": 0, "on": "prop:note", "size": "close", "height": "high", "az": 0, "world_az": True},
-                     {"at": "w4", "on": "leo", "size": "medium", "height": "chest", "az": 0}]))
+              shots=[{"at": 0, "on": "prop:note", "size": "medium", "height": "top", "az": 0, "world_az": True},
+                     {"at": "w4", "on": "leo", "size": "medium", "height": "chest", "az": -20}]))
 # 16 "become smaller"
-B.append(dict(NIGHT_ROOM, place={"leo": [-1.5, -7.0, 10]}, props=door(1),
+B.append(dict(NIGHT_ROOM, place={"leo": [0.8, -7.0, -10]}, props=door(1),
               do=[{"who": "leo", "do": "hold", "item": "note", "at": 0},
                   {"who": "leo", "do": "face", "face": "shock", "at": "w6"}],
               signs=[{"text": "BECOME SMALLER", "over": "leo", "show": "w11", "color": "#ef4444", "size": 0.8}],
               shots=[{"at": 0, "on": "leo", "size": "close", "height": "chest", "az": 0},
                      {"at": "w8", "on": "leo", "size": "medium", "height": "chest", "az": -20}]))
 # 17 never told a lie
-B.append(dict(NIGHT_ROOM, place={"leo": [-1.5, -7.0, 10]}, props=door(1),
+B.append(dict(NIGHT_ROOM, place={"leo": [0.8, -7.0, -10]}, props=door(1),
               do=[{"who": "leo", "do": "pose", "pose": "think", "face": "worried", "at": 0, "keep": True}],
               shots=[{"at": 0, "on": "leo", "size": "medium", "height": "chest", "az": 20}]))
 # 18 wanted his brother back
-B.append(dict(NIGHT_ROOM, place={"leo": [-1.5, -7.0, 10]}, props=door(1),
+B.append(dict(NIGHT_ROOM, place={"leo": [0.8, -7.0, -10]}, props=door(1),
               do=[{"who": "leo", "do": "face", "face": "angry", "at": "w2"},
                   {"who": "leo", "do": "nod", "at": "w4"}],
               shots=[{"at": 0, "on": "leo", "size": "close", "height": "chest", "az": -10}]))
@@ -227,7 +227,7 @@ B.append(dict(NIGHT_ROOM, place={"leo": LEO_R}, props=door_grow(2.2, 2.8, "w4") 
               do=[{"who": "leo", "do": "pose", "pose": "hips", "face": "smug", "at": 0}],
               signs=[{"text": "100 YEARS", "over": "leo", "show": "w2", "color": "#facc15"}],
               sfx=[["boing", "w4", 0.4]],
-              shots=[{"at": 0, "on": "leo", "size": "wide", "height": "ground", "az": -15}]))
+              shots=[{"at": 0, "on": "leo", "size": "wide", "height": "ground", "az": 20}]))
 # 23 the furniture grew enormous around him
 B.append(dict(NIGHT_ROOM, place={"leo": LEO_R}, props=door_grow(2.8, 3.6, "w7") + furn(2.5, 3.2, 2.9, 3.6, "w7"),
               do=[{"who": "leo", "do": "look", "nod": -25, "at": "w4"},
@@ -237,13 +237,13 @@ B.append(dict(NIGHT_ROOM, place={"leo": LEO_R}, props=door_grow(2.8, 3.6, "w7") 
 B.append(dict(NIGHT_ROOM, place={"leo": [3.0, -2.0, -40]}, props=door(3.6) + furn(3.2, 3.8, 3.6, 3.6, "w4"),
               do=[{"who": "leo", "do": "look", "nod": -30, "at": 0},
                   {"who": "leo", "do": "face", "face": "shock", "at": 0}],
-              shots=[{"at": 0, "on": "prop:chair", "size": "wide", "height": "ground", "az": 0, "world_az": True},
+              shots=[{"at": 0, "on": "prop:chair", "size": "medium", "height": "ground", "az": -20, "world_az": True},
                      {"at": "w4", "on": "leo", "size": "medium", "height": "ground", "az": 60}]))
 # 25 lamp became a giant tower
 B.append(dict(NIGHT_ROOM, place={"leo": [-0.5, -5.0, 20]}, props=door(3.6) + furn(3.8, 3.8, 3.6, 4.3, "w4"),
               do=[{"who": "leo", "do": "look", "nod": -30, "at": 0},
                   {"who": "leo", "do": "face", "face": "shock", "at": 0}],
-              shots=[{"at": 0, "on": "prop:lamp", "size": "wide", "height": "ground", "az": 0, "world_az": True},
+              shots=[{"at": 0, "on": "prop:lamp", "size": "medium", "height": "ground", "az": 0, "world_az": True},
                      {"at": "w3", "on": "leo", "size": "medium", "height": "ground", "az": -30}]))
 # 26 finally small enough to open the door
 B.append(dict(NIGHT_ROOM, place={"leo": [0.5, -5.0, 60]}, props=door(3.6) + furn(3.8, 3.8, 4.3, 4.3),
@@ -302,7 +302,7 @@ B.append(dict(CITY, place={"bro": [-1, -1, -60], "leo": [3, 1.5, 60]},
               shots=[{"at": 0, "on": "bro", "size": "close", "height": "chest", "az": 30},
                      {"at": "w2", "on": "leo", "size": "close", "height": "chest", "az": -30}], life=[3, 1]))
 # 35 behind Leo, two red eyes opened in the dark
-EYES = {"prop": "red_eyes", "name": "eyes", "pos": [0, -6, 4.5], "scale": 1.8}
+EYES = {"prop": "red_eyes", "name": "eyes", "pos": [0, -6, 7.8], "scale": 1.8}
 B.append(dict(CITY, place={"leo": [0, 1.5, 0]},
               props=[dict(EYES, show="w3")],
               do=[{"who": "leo", "do": "face", "face": "worried", "at": 0},
@@ -313,7 +313,7 @@ B.append(dict(CITY, place={"leo": [0, 1.5, 0]},
               life=[0, 0]))
 # 36 subscribe for part 2
 B.append(dict(CITY, place={"leo": [0, 1.5, 0]},
-              props=[dict(EYES, path=[[0, 0, -6, 0, 4.5, 0, 1.8], [1.6, 0, -3.5, 0, 4.8, 0, 2.2]])],
+              props=[dict(EYES, path=[[0, 0, -6, 0, 7.8, 0, 1.8], [1.6, 0, -3.5, 0, 7.4, 0, 2.2]])],
               do=[{"who": "leo", "do": "pose", "pose": "cover", "face": "terror", "at": 0, "keep": True}],
               shots=[{"at": 0, "on": ["leo", "prop:eyes"], "size": "medium", "height": "chest", "az": 0, "world_az": True}],
               life=[0, 0]))
