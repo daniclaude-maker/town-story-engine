@@ -69,7 +69,7 @@ def rise(who, to, at, dur=0.4):
 B = []
 # 0 hook: the door bursts with red light, Leo stumbles back from it
 B.append(dict(CITY, place={"leo": [-3.5, 1.5, 30], "bro": [2.5, 1.0, -20]},
-              props=[DOORWAY, {"prop": "red_eyes", "name": "eyes", "pos": [GATE[0], GATE[1] - 0.4, 2.4], "scale": 0.9}],
+              props=[DOORWAY, {"prop": "red_eyes", "name": "eyes", "pos": [GATE[0], GATE[1] + 0.4, 2.4], "scale": 0.9}],
               do=[{"who": "leo", "do": "flash", "color": "#ef4444", "peak": 0.6, "at": 0.1},
                   {"who": "leo", "do": "backwards", "dist": 2.5, "dur": 0.8, "at": 0.1},
                   {"who": "leo", "do": "face", "face": "terror", "at": 0.1},
@@ -81,7 +81,7 @@ B.append(dict(CITY, place={"leo": [-3.5, 1.5, 30], "bro": [2.5, 1.0, -20]},
 # 1 two red eyes rose up behind Leo
 B.append(dict(CITY, place={"leo": [0, 1.5, 0]},
               props=[{"prop": "red_eyes", "name": "eyes", "pos": [0, -6, 2.0], "scale": 1.8,
-                      "path": [[0, 0, -6, 0, 2.0, 0, 1.8], ["w4", 0, -6, 0, 7.8, 0, 1.8]]}],
+                      "path": [[0, 0, -6, 0, 2.0, 0, 1.8], ["w4", 0, -6, 0, 9.3, 0, 1.8]]}],
               do=[{"who": "leo", "do": "face", "face": "worried", "at": 0},
                   {"who": "leo", "do": "face", "face": "terror", "at": "w6"}],
               sfx=[["whoosh", "w2", 0.6]],
@@ -159,7 +159,7 @@ B.append(dict(CITY, place={},
               life=[0, 0]))
 # 10 taller than the school
 B.append(dict(CITY, place={"leo": [1.5, 2.5, 40]},
-              props=[monster(1.6, 4.0, "w3", x=-6, y=-2.0, yaw=20)],
+              props=[monster(1.8, 5.5, "w3", x=-7, y=-3.0, yaw=20)],
               do=[{"who": "leo", "do": "look", "nod": -25, "at": "w2"},
                   {"who": "leo", "do": "face", "face": "terror", "at": "w2"}],
               sfx=[["metal_heavy", "w3", 0.5]],
@@ -196,39 +196,39 @@ MON_T = monster(3.0, x=-8, y=-2.5, yaw=-60)
 B.append(dict(CITY, place={"leo": LEO_T + [2.2]}, props=[MON_T],
               do=[{"who": "leo", "do": "face", "face": "angry", "at": 0},
                   {"who": "leo", "do": "nod", "at": "w2"}],
-              signs=[{"text": "TRUTH", "over": "leo", "show": "w1", "color": "#22c55e", "size": 0.7}],
+              signs=[{"text": "TRUTH", "pos": [3, 1.5, 4.6], "show": "w1", "color": "#22c55e", "size": 0.6}],
               shots=[{"at": 0, "on": "leo", "size": "medium", "height": "chest", "az": 0}],
               life=[0, 0]))
 B.append(dict(CITY, place={"leo": LEO_T + [2.2]}, props=[MON_T],
               do=[rise("leo", 1.6, "w1"), {"who": "leo", "do": "face", "face": "joy", "at": "w1"}],
-              signs=[{"text": "+1", "over": "leo", "show": "w1", "color": "#22c55e"}],
+              signs=[{"text": "+1", "pos": [3, 1.5, 5.0], "show": "w1", "color": "#22c55e", "size": 0.8}],
               sfx=[["boing", "w1", 0.5]],
               shots=[{"at": 0, "on": "leo", "size": "medium", "height": "ground", "az": 10}],
               life=[0, 0]))
 B.append(dict(CITY, place={"leo": LEO_T + [1.6]}, props=[MON_T],
               do=[{"who": "leo", "do": "face", "face": "angry", "at": 0},
                   {"who": "leo", "do": "nod", "at": "w1"}],
-              signs=[{"text": "TRUTH", "over": "leo", "show": "w1", "color": "#22c55e", "size": 0.7}],
+              signs=[{"text": "TRUTH", "pos": [3, 1.5, 4.6], "show": "w1", "color": "#22c55e", "size": 0.6}],
               shots=[{"at": 0, "on": "leo", "size": "medium", "height": "chest", "az": -10}],
               not_shown={"fly": "the truth: he can't fly"},
               life=[0, 0]))
 B.append(dict(CITY, place={"leo": LEO_T + [1.6]}, props=[MON_T],
               do=[rise("leo", 0.9, "w1"), {"who": "leo", "do": "face", "face": "joy", "at": "w1"}],
-              signs=[{"text": "+2", "over": "leo", "show": "w1", "color": "#22c55e"}],
+              signs=[{"text": "+2", "pos": [3, 1.5, 5.6], "show": "w1", "color": "#22c55e", "size": 0.8}],
               sfx=[["boing", "w1", 0.5]],
               shots=[{"at": 0, "on": "leo", "size": "medium", "height": "ground", "az": 15}],
               life=[0, 0]))
 B.append(dict(CITY, place={"leo": LEO_T + [0.9]}, props=[MON_T],
               do=[{"who": "leo", "do": "face", "face": "angry", "at": 0},
                   {"who": "leo", "do": "nod", "at": "w4"}],
-              signs=[{"text": "12 YEARS OLD", "over": "leo", "show": "w3", "color": "#facc15", "size": 0.7}],
+              signs=[{"text": "12 YEARS OLD", "pos": [3, 1.5, 5.8], "show": "w3", "color": "#facc15", "size": 0.6}],
               shots=[{"at": 0, "on": "leo", "size": "medium", "height": "chest", "az": 0}],
               life=[0, 0]))
 B.append(dict(CITY, place={"leo": LEO_T + [0.9]}, props=[MON_T],
               do=[{"who": "leo", "do": "pop", "at": "w1"},
                   {"who": "leo", "do": "pose", "pose": "both_arms_up", "face": "joy", "at": "w2", "keep": True}],
               sfx=[["whoosh", "w1", 0.6]],
-              shots=[{"at": 0, "on": "leo", "size": "wide", "height": "ground", "az": 10}],
+              shots=[{"at": 0, "on": "leo", "size": "medium", "height": "ground", "az": 10}],
               not_shown={"houses": "the tiny city's buildings behind him"},
               life=[0, 0]))
 # 20 the monster froze
@@ -296,7 +296,7 @@ B.append(dict(CITY, place={"leo": [3, 1.5, 70]}, props=[monster(3.0, 2.2, "w5", 
               sfx=[["ui_scratch", "w3", 0.5]],
               shots=[{"at": 0, "on": "prop:monster", "size": "medium", "height": "ground", "az": 0}],
               life=[0, 0]))
-B.append(dict(CITY, place={"leo": [3, 1.5, 70]},
+B.append(dict(CITY, place={},
               props=[monster(2.2, x=-8, y=-2.5, yaw=-60,
                              path=[[0, -8, -2.5, -60, 0, 0, 2.2], ["w0+0.3", -8, -2.5, -60, 0, 0, 1.4],
                                    ["w2+0.3", -8, -2.5, -60, 0, 0, 0.7]])],
@@ -338,12 +338,12 @@ B.append(dict(DINE, place={"mom": [-3.0, 0.5, 30]},
               do=[{"who": "mom", "do": "hold", "item": "plate", "until": "w2", "at": 0},
                   {"who": "mom", "do": "face", "face": "shock", "at": "w1"},
                   {"who": "mom", "do": "pose", "pose": "hands_on_face", "face": "shock", "at": "w2", "keep": True}],
-              props=[{"prop": "plates_broken", "name": "smashed", "pos": [-2.4, 2.0, 0], "show": "w2+0.2"}],
+              props=[{"prop": "plates_broken", "name": "smashed", "pos": [0.8, 2.6, 0], "show": "w2+0.2"}],
               sfx=[["plate", "w2+0.2", 0.9]],
               shots=[{"at": 0, "on": "mom", "size": "medium", "height": "chest", "az": 0}]))
 # 35 it smashed on the floor, she didn't look down
 B.append(dict(DINE, place={"mom": [-3.0, 0.5, 30]},
-              props=[{"prop": "plates_broken", "name": "plate", "pos": [-2.4, 2.0, 0]}],
+              props=[{"prop": "plates_broken", "name": "plate", "pos": [0.8, 2.6, 0]}],
               do=[{"who": "mom", "do": "pose", "pose": "hands_on_face", "face": "shock", "at": 0, "keep": True}],
               shots=[{"at": 0, "on": "prop:plate", "size": "medium", "height": "ground", "az": 0, "world_az": True},
                      {"at": "w5", "on": "mom", "size": "close", "height": "chest", "az": 0}]))
@@ -367,21 +367,27 @@ B.append(dict(DINE, place={"mom": [-4.2, 0, 30], "bro": [0, 0.8, 0], "leo": [4.2
                  + [{"who": "bro", "do": "wave", "at": "w8"}],
               signs=[{"text": "3 YEARS", "pos": [0, -3, 7.0], "show": "w4", "color": "#facc15"}],
               shots=[{"at": 0, "on": ["mom", "bro", "leo"], "size": "wide", "height": "chest", "az": 0, "world_az": True},
-                     {"at": "w8", "on": "prop:plate", "size": "medium", "height": "high", "az": 0, "world_az": True}]))
+                     {"at": "w8", "on": "prop:plate", "size": "medium", "height": "chest", "az": 30, "world_az": True}]))
 # 39 behind the wall, the tiny red door creaked open again
-B.append(dict(NIGHT_ROOM, place={}, props=bdoor(open_at="w6"),
+LEO_D = [-2.6, -8.2, 30]
+B.append(dict(NIGHT_ROOM, place={"leo": LEO_D}, props=bdoor(open_at="w6"),
+              do=[{"who": "leo", "do": "hold", "item": "flashlight", "at": 0},
+                  {"who": "leo", "do": "face", "face": "shock", "at": "w6"}],
               sfx=[["door_open", "w6", 0.7]],
-              shots=[{"at": 0, "on": "prop:doorway", "size": "medium", "height": "ground", "az": 0, "world_az": True}],
+              shots=[{"at": 0, "on": ["leo", "prop:door"], "size": "medium", "height": "ground", "az": -10, "world_az": True}],
               not_shown={"wall": "the bedroom wall: the door is set into it"}))
 # 40 "Mom... it's me."
-B.append(dict(NIGHT_ROOM, place={}, props=bdoor(open_at="w0-5", eyes="w4"),
-              signs=[{"text": "MOM... IT'S ME", "pos": [DX, DY + 1.5, 2.0], "show": "w4", "color": "#e2e8f0", "size": 0.5}],
-              shots=[{"at": 0, "on": "prop:doorway", "size": "close", "height": "ground", "az": 0, "world_az": True}],
+B.append(dict(NIGHT_ROOM, place={"leo": LEO_D}, props=bdoor(open_at="w0-5", eyes="w4"),
+              do=[{"who": "leo", "do": "hold", "item": "flashlight", "at": 0},
+                  {"who": "leo", "do": "face", "face": "terror", "at": "w4"}],
+              signs=[{"text": "MOM... IT'S ME", "pos": [DX + 0.6, DY + 1.0, 2.2], "show": "w4", "color": "#e2e8f0", "size": 0.5}],
+              shots=[{"at": 0, "on": ["leo", "prop:doorway"], "size": "medium", "height": "ground", "az": -10, "world_az": True}],
               not_shown={"voice": "the whisper is shown as words by the door"}))
 # 41 subscribe for part 3
-B.append(dict(NIGHT_ROOM, place={}, props=bdoor(open_at="w0-5", eyes=True),
+B.append(dict(NIGHT_ROOM, place={"leo": LEO_D}, props=bdoor(open_at="w0-5", eyes=True),
+              do=[{"who": "leo", "do": "pose", "pose": "cover", "face": "terror", "at": 0, "keep": True}],
               sfx=[["thud", 0.3, 0.6]],
-              shots=[{"at": 0, "on": "prop:eyes", "size": "close", "height": "ground", "az": 0, "world_az": True}]))
+              shots=[{"at": 0, "on": ["leo", "prop:doorway"], "size": "medium", "height": "ground", "az": 10, "world_az": True}]))
 
 assert len(B) == len(texts), (len(B), len(texts))
 order = ["text", "set", "look", "place", "flying", "props", "do", "signs", "sfx", "shots", "life", "not_shown"]

@@ -43,7 +43,7 @@
      "name": "eyes",
      "pos": [
       -7,
-      3.1,
+      3.9,
       2.4
      ],
      "scale": 0.9
@@ -145,7 +145,7 @@
        0,
        -6,
        0,
-       7.8,
+       9.3,
        0,
        1.8
       ]
@@ -789,30 +789,30 @@
      "prop": "lie_monster",
      "name": "monster",
      "pos": [
-      -6,
-      -2.0,
+      -7,
+      -3.0,
       0
      ],
      "yaw": 20,
-     "scale": 1.6,
+     "scale": 1.8,
      "path": [
       [
        0,
-       -6,
-       -2.0,
+       -7,
+       -3.0,
        20,
        0,
        0,
-       1.6
+       1.8
       ],
       [
        "w3",
-       -6,
-       -2.0,
+       -7,
+       -3.0,
        20,
        0,
        0,
-       4.0
+       5.5
       ]
      ]
     }
@@ -1082,10 +1082,14 @@
    "signs": [
     {
      "text": "TRUTH",
-     "over": "leo",
+     "pos": [
+      3,
+      1.5,
+      4.6
+     ],
      "show": "w1",
      "color": "#22c55e",
-     "size": 0.7
+     "size": 0.6
     }
    ],
    "shots": [
@@ -1145,9 +1149,14 @@
    "signs": [
     {
      "text": "+1",
-     "over": "leo",
+     "pos": [
+      3,
+      1.5,
+      5.0
+     ],
      "show": "w1",
-     "color": "#22c55e"
+     "color": "#22c55e",
+     "size": 0.8
     }
    ],
    "sfx": [
@@ -1212,10 +1221,14 @@
    "signs": [
     {
      "text": "TRUTH",
-     "over": "leo",
+     "pos": [
+      3,
+      1.5,
+      4.6
+     ],
      "show": "w1",
      "color": "#22c55e",
-     "size": 0.7
+     "size": 0.6
     }
    ],
    "shots": [
@@ -1278,9 +1291,14 @@
    "signs": [
     {
      "text": "+2",
-     "over": "leo",
+     "pos": [
+      3,
+      1.5,
+      5.6
+     ],
      "show": "w1",
-     "color": "#22c55e"
+     "color": "#22c55e",
+     "size": 0.8
     }
    ],
    "sfx": [
@@ -1345,10 +1363,14 @@
    "signs": [
     {
      "text": "12 YEARS OLD",
-     "over": "leo",
+     "pos": [
+      3,
+      1.5,
+      5.8
+     ],
      "show": "w3",
      "color": "#facc15",
-     "size": 0.7
+     "size": 0.6
     }
    ],
    "shots": [
@@ -1416,7 +1438,7 @@
     {
      "at": 0,
      "on": "leo",
-     "size": "wide",
+     "size": "medium",
      "height": "ground",
      "az": 10
     }
@@ -2014,13 +2036,7 @@
    "text": "Smaller. And smaller.",
    "set": "school_front",
    "look": "city_night",
-   "place": {
-    "leo": [
-     3,
-     1.5,
-     70
-    ]
-   },
+   "place": {},
    "props": [
     {
      "prop": "lie_monster",
@@ -2476,8 +2492,8 @@
      "prop": "plates_broken",
      "name": "smashed",
      "pos": [
-      -2.4,
-      2.0,
+      0.8,
+      2.6,
       0
      ],
      "show": "w2+0.2"
@@ -2543,8 +2559,8 @@
      "prop": "plates_broken",
      "name": "plate",
      "pos": [
-      -2.4,
-      2.0,
+      0.8,
+      2.6,
       0
      ]
     }
@@ -2796,8 +2812,8 @@
      "at": "w8",
      "on": "prop:plate",
      "size": "medium",
-     "height": "high",
-     "az": 0,
+     "height": "chest",
+     "az": 30,
      "world_az": true
     }
    ],
@@ -2810,7 +2826,13 @@
    "text": "But behind the wall, the tiny red door creaked open again.",
    "set": "bedroom",
    "look": "hall_night",
-   "place": {},
+   "place": {
+    "leo": [
+     -2.6,
+     -8.2,
+     30
+    ]
+   },
    "props": [
     {
      "prop": "red_door_frame",
@@ -2862,6 +2884,20 @@
      ]
     }
    ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "flashlight",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": "w6"
+    }
+   ],
    "sfx": [
     [
      "door_open",
@@ -2872,10 +2908,13 @@
    "shots": [
     {
      "at": 0,
-     "on": "prop:doorway",
+     "on": [
+      "leo",
+      "prop:door"
+     ],
      "size": "medium",
      "height": "ground",
-     "az": 0,
+     "az": -10,
      "world_az": true
     }
    ],
@@ -2891,7 +2930,13 @@
    "text": "And a tiny voice whispered, \"Mom... it's me.\"",
    "set": "bedroom",
    "look": "hall_night",
-   "place": {},
+   "place": {
+    "leo": [
+     -2.6,
+     -8.2,
+     30
+    ]
+   },
    "props": [
     {
      "prop": "red_door_frame",
@@ -2954,13 +2999,27 @@
      "show": "w4"
     }
    ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "flashlight",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "terror",
+     "at": "w4"
+    }
+   ],
    "signs": [
     {
      "text": "MOM... IT'S ME",
      "pos": [
-      -3.9,
-      -8.35,
-      2.0
+      -3.3,
+      -8.85,
+      2.2
      ],
      "show": "w4",
      "color": "#e2e8f0",
@@ -2970,10 +3029,13 @@
    "shots": [
     {
      "at": 0,
-     "on": "prop:doorway",
-     "size": "close",
+     "on": [
+      "leo",
+      "prop:doorway"
+     ],
+     "size": "medium",
      "height": "ground",
-     "az": 0,
+     "az": -10,
      "world_az": true
     }
    ],
@@ -2989,7 +3051,13 @@
    "text": "Subscribe for part 3.",
    "set": "bedroom",
    "look": "hall_night",
-   "place": {},
+   "place": {
+    "leo": [
+     -2.6,
+     -8.2,
+     30
+    ]
+   },
    "props": [
     {
      "prop": "red_door_frame",
@@ -3051,6 +3119,16 @@
      "scale": 0.17
     }
    ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "cover",
+     "face": "terror",
+     "at": 0,
+     "keep": true
+    }
+   ],
    "sfx": [
     [
      "thud",
@@ -3061,10 +3139,13 @@
    "shots": [
     {
      "at": 0,
-     "on": "prop:eyes",
-     "size": "close",
+     "on": [
+      "leo",
+      "prop:doorway"
+     ],
+     "size": "medium",
      "height": "ground",
-     "az": 0,
+     "az": 10,
      "world_az": true
     }
    ],
