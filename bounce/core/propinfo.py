@@ -91,6 +91,10 @@ PROPS = {
     "red_door":     dict(size=(0.8, 0.1, 1.25)),
     "note":         dict(size=(0.9, 0.65, 0.05), hand=True),
     "red_eyes":     dict(size=(3.2, 1.0, 2.0)),
+    "lie_monster":  dict(size=(3.4, 2.2, 4.0)),
+    "eyelids":      dict(size=(1.4, 0.1, 0.4)),
+    "smoke_black":  dict(size=(2.6, 1.8, 2.6)),
+    "plate":        dict(size=(1.2, 1.2, 0.08), hand=True),
 }
 HAND = {k for k, v in PROPS.items() if v.get("hand")}
 

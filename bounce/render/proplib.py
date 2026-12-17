@@ -813,13 +813,43 @@ def red_eyes(k):
         k.box((0.75, 0.1, 0.28), (x, 0.0, 0.1), "#ff1f1f", rot=(0, 15 if x < 0 else -15, 0), emit=14.0, bevel=0.0)
 
 
+def lie_monster(k):
+    """The lie monster: a tall lumpy shadow (base on the ground) with two glowing red eyes near the top, faces +y."""
+    dark = "#07080d"
+    k.sphere(1.0, (0, 0, 0.9), dark, scale=(1.5, 1.1, 1.0), rough=0.95)
+    k.sphere(1.0, (0, 0, 2.0), dark, scale=(1.25, 0.95, 1.1), rough=0.95)
+    k.sphere(1.0, (0, 0, 3.1), dark, scale=(1.05, 0.85, 0.9), rough=0.95)
+    for x, z in ((-1.45, 2.3), (1.45, 2.3), (-1.2, 1.2), (1.2, 1.2), (-0.6, 3.75), (0.6, 3.7)):
+        k.sphere(0.5, (x, 0.1, z), dark, scale=(1, 0.8, 1.2), rough=0.95)
+    for x in (-0.42, 0.42):
+        k.box((0.5, 0.1, 0.19), (x, 0.82, 3.2), "#ff1f1f", rot=(0, 15 if x < 0 else -15, 0), emit=14.0, bevel=0.0)
+
+
+def eyelids(k):
+    """Dark lids that cover lie_monster's eyes (same origin and scale as the monster): show briefly = a blink."""
+    for x in (-0.42, 0.42):
+        k.box((0.62, 0.08, 0.34), (x, 0.9, 3.2), "#07080d", rot=(0, 15 if x < 0 else -15, 0), bevel=0.0)
+
+
+def smoke_black(k):
+    """A puff of black smoke (a cluster of soft dark balls), base on the ground."""
+    for x, y, z, r in ((0, 0, 0.8, 0.9), (-0.8, 0.2, 0.6, 0.7), (0.8, -0.1, 0.65, 0.7), (0.3, 0.3, 1.5, 0.75),
+                       (-0.4, -0.2, 1.4, 0.65), (0, 0, 2.1, 0.55)):
+        k.sphere(r, (x, y, z), "#1f2028", rough=1.0)
+
+
+def plate(k):
+    """One dinner plate, held flat."""
+    k.cyl(0.6, 0.06, (0, 0, 0.03), "#f8fafc", r2=0.48, rough=0.6)
+    k.cyl(0.61, 0.015, (0, 0, 0.065), "#60a5fa", bevel=0.0)
+
 
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
     "swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
-    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon finger laptop burger gaming_chair cake car car2 headlight_beams rain rain_frozen fireball time_mark fire_wall time_mark_red flashlight red_door_frame red_door note red_eyes").split()}
+    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon finger laptop burger gaming_chair cake car car2 headlight_beams rain rain_frozen fireball time_mark fire_wall time_mark_red flashlight red_door_frame red_door note red_eyes lie_monster eyelids smoke_black plate").split()}
 
 
 def build(name, parent=None):

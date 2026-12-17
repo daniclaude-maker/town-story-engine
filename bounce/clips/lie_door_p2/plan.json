@@ -1,0 +1,3078 @@
+{
+ "cast": {
+  "leo": "red",
+  "bro": "remy",
+  "jax": "jax",
+  "theo": "theo",
+  "zoe": "zoe",
+  "nora": "nora",
+  "mia": "mia",
+  "mom": "mom",
+  "kai": "kai"
+ },
+ "beats": [
+  {
+   "text": "Something came out of the tiny red door, and it was hungry.",
+   "set": "school_front",
+   "look": "city_night",
+   "place": {
+    "leo": [
+     -3.5,
+     1.5,
+     30
+    ],
+    "bro": [
+     2.5,
+     1.0,
+     -20
+    ]
+   },
+   "props": [
+    {
+     "prop": "red_door_frame",
+     "name": "door",
+     "pos": [
+      -7,
+      3.5,
+      0
+     ],
+     "scale": 3.6
+    },
+    {
+     "prop": "red_eyes",
+     "name": "eyes",
+     "pos": [
+      -7,
+      3.1,
+      2.4
+     ],
+     "scale": 0.9
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "flash",
+     "color": "#ef4444",
+     "peak": 0.6,
+     "at": 0.1
+    },
+    {
+     "who": "leo",
+     "do": "backwards",
+     "dist": 2.5,
+     "dur": 0.8,
+     "at": 0.1
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "terror",
+     "at": 0.1
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "scream",
+     "at": "w4"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.1,
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "prop:door"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 20,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -45
+    }
+   ],
+   "life": [
+    2,
+    0
+   ]
+  },
+  {
+   "text": "Two red eyes rose up behind Leo in the dark.",
+   "set": "school_front",
+   "look": "city_night",
+   "place": {
+    "leo": [
+     0,
+     1.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "red_eyes",
+     "name": "eyes",
+     "pos": [
+      0,
+      -6,
+      2.0
+     ],
+     "scale": 1.8,
+     "path": [
+      [
+       0,
+       0,
+       -6,
+       0,
+       2.0,
+       0,
+       1.8
+      ],
+      [
+       "w4",
+       0,
+       -6,
+       0,
+       7.8,
+       0,
+       1.8
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "terror",
+     "at": "w6"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w2",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "prop:eyes"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "His brother grabbed his hand.",
+   "set": "school_front",
+   "look": "city_night",
+   "place": {
+    "bro": [
+     -4.0,
+     1.2,
+     -30
+    ],
+    "leo": [
+     0,
+     1.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "pose",
+     "pose": "hold_forward",
+     "face": "scream",
+     "at": "w3",
+     "keep": true
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "bro",
+      "leo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "not_shown": {
+    "hand": "he reaches out and takes Leo's hand (hold_forward)"
+   }
+  },
+  {
+   "text": "\"Run! It eats liars!\"",
+   "set": "school_front",
+   "look": "city_night",
+   "place": {
+    "bro": [
+     -2.6,
+     1.2,
+     -30
+    ],
+    "leo": [
+     2.0,
+     1.5,
+     20
+    ]
+   },
+   "props": [
+    {
+     "prop": "lie_monster",
+     "name": "monster",
+     "pos": [
+      -9,
+      -2.5,
+      0
+     ],
+     "yaw": 50,
+     "scale": 1.6
+    }
+   ],
+   "do": [
+    {
+     "who": "bro",
+     "do": "point",
+     "xy": [
+      -9,
+      -2.5
+     ],
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "terror",
+     "at": "w1"
+    },
+    {
+     "who": "leo",
+     "do": "run",
+     "to": [
+      9,
+      1.5
+     ],
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "bro",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w1",
+     "on": [
+      "bro",
+      "prop:monster"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "They ran through the tiny streets as the whole city shook.",
+   "set": "school_front",
+   "look": "city_night",
+   "place": {
+    "leo": [
+     -12,
+     2.8,
+     -90
+    ],
+    "bro": [
+     -14.5,
+     -0.8,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "run",
+     "to": [
+      8,
+      2.8
+     ],
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "run",
+     "to": [
+      6,
+      -0.8
+     ],
+     "at": 0.1
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w7",
+     0.8
+    ],
+    [
+     "thud",
+     "w9",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "wide",
+     "height": "ground",
+     "az": -30,
+     "follow": true
+    }
+   ],
+   "life": [
+    3,
+    0
+   ],
+   "not_shown": {
+    "shook": "rumbling thuds under the running"
+   }
+  },
+  {
+   "text": "Kids screamed and hid inside their houses.",
+   "set": "school_front",
+   "look": "city_night",
+   "place": {
+    "zoe": [
+     -4.5,
+     -2.0,
+     20
+    ],
+    "kai": [
+     0,
+     -2.5,
+     0
+    ],
+    "nora": [
+     4.5,
+     -2.0,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "run",
+     "to": [
+      -4.5,
+      3.5
+     ],
+     "at": "w1"
+    },
+    {
+     "who": "kai",
+     "do": "run",
+     "to": [
+      0,
+      4.0
+     ],
+     "at": "w1+0.1"
+    },
+    {
+     "who": "nora",
+     "do": "run",
+     "to": [
+      4.5,
+      3.5
+     ],
+     "at": "w1+0.2"
+    },
+    {
+     "who": "zoe",
+     "do": "hide",
+     "at": "w5"
+    },
+    {
+     "who": "kai",
+     "do": "hide",
+     "at": "w5+0.1"
+    },
+    {
+     "who": "nora",
+     "do": "hide",
+     "at": "w5+0.2"
+    }
+   ],
+   "sfx": [
+    [
+     "door_close",
+     "w5",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "zoe",
+      "kai",
+      "nora"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "houses": "they run into the buildings of the tiny city"
+   }
+  },
+  {
+   "text": "\"What is that thing?\" Leo shouted.",
+   "set": "school_front",
+   "look": "city_night",
+   "place": {
+    "leo": [
+     0,
+     1.5,
+     -20
+    ],
+    "bro": [
+     -4.6,
+     1.0,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"It's every lie this town ever told,\" his brother said.",
+   "set": "school_front",
+   "look": "city_night",
+   "place": {
+    "bro": [
+     -4.6,
+     1.0,
+     30
+    ],
+    "leo": [
+     0,
+     1.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "nod",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "bro",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"That's where the missing kids went. It ate them, one lie at a time.\"",
+   "set": "school_front",
+   "look": "city_night",
+   "place": {
+    "theo": [
+     -3.5,
+     1.0,
+     -40
+    ],
+    "jax": [
+     3.5,
+     1.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "lie_monster",
+     "name": "monster",
+     "pos": [
+      -9.5,
+      -2.0,
+      0
+     ],
+     "yaw": 50,
+     "scale": 1.8
+    }
+   ],
+   "do": [
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "terror",
+     "at": "w4"
+    },
+    {
+     "who": "theo",
+     "do": "vanish",
+     "at": "w8"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "terror",
+     "at": "w9"
+    }
+   ],
+   "signs": [
+    {
+     "text": "MISSING",
+     "pos": [
+      2,
+      -1,
+      6.5
+     ],
+     "show": "w3",
+     "color": "#ef4444"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "theo",
+      "jax"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": [
+      "theo",
+      "prop:monster"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "ate": "a kid vanishes right next to the monster"
+   }
+  },
+  {
+   "text": "The monster crawled out of the door.",
+   "set": "school_front",
+   "look": "city_night",
+   "place": {},
+   "props": [
+    {
+     "prop": "red_door_frame",
+     "name": "door",
+     "pos": [
+      -7,
+      3.5,
+      0
+     ],
+     "scale": 3.6
+    },
+    {
+     "prop": "lie_monster",
+     "name": "monster",
+     "pos": [
+      -7,
+      2.0,
+      0
+     ],
+     "yaw": 0,
+     "scale": 0.7,
+     "path": [
+      [
+       0,
+       -7,
+       2.0,
+       0,
+       0,
+       0,
+       0.7
+      ],
+      [
+       "w4",
+       -7,
+       4.3,
+       0,
+       0,
+       0,
+       0.9
+      ],
+      [
+       "w6+0.6",
+       -6.0,
+       5.5,
+       -20,
+       0,
+       0,
+       1.6
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w3",
+     0.6
+    ],
+    [
+     "thud",
+     "w5",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:door",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "It was taller than the school.",
+   "set": "school_front",
+   "look": "city_night",
+   "place": {
+    "leo": [
+     1.5,
+     2.5,
+     40
+    ]
+   },
+   "props": [
+    {
+     "prop": "lie_monster",
+     "name": "monster",
+     "pos": [
+      -6,
+      -2.0,
+      0
+     ],
+     "yaw": 20,
+     "scale": 1.6,
+     "path": [
+      [
+       0,
+       -6,
+       -2.0,
+       20,
+       0,
+       0,
+       1.6
+      ],
+      [
+       "w3",
+       -6,
+       -2.0,
+       20,
+       0,
+       0,
+       4.0
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "look",
+     "nod": -25,
+     "at": "w2"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "terror",
+     "at": "w2"
+    }
+   ],
+   "sfx": [
+    [
+     "metal_heavy",
+     "w3",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "prop:monster"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Leo had one idea.",
+   "set": "school_front",
+   "look": "city_night",
+   "place": {
+    "leo": [
+     0,
+     1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "think",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "joy",
+     "at": "w2"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_confirm",
+     "w2",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "If lies made you smaller, then the truth had to make you bigger.",
+   "set": "school_front",
+   "look": "city_night",
+   "place": {
+    "leo": [
+     0,
+     1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "sink",
+     "to": 1.2,
+     "dur": 0.4,
+     "at": "w3"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sad",
+     "at": "w3"
+    },
+    {
+     "who": "leo",
+     "do": "pop",
+     "at": "w11"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "joy",
+     "at": "w11"
+    }
+   ],
+   "signs": [
+    {
+     "text": "LIE = SMALLER",
+     "over": "leo",
+     "show": "w1",
+     "hide": "w6",
+     "color": "#ef4444",
+     "size": 0.7
+    },
+    {
+     "text": "TRUTH = BIGGER",
+     "over": "leo",
+     "show": "w7",
+     "color": "#22c55e",
+     "size": 0.7
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "So he stopped running and turned around.",
+   "set": "school_front",
+   "look": "city_night",
+   "place": {
+    "leo": [
+     -2,
+     1.5,
+     -90
+    ]
+   },
+   "props": [
+    {
+     "prop": "lie_monster",
+     "name": "monster",
+     "pos": [
+      -14,
+      -1.5,
+      0
+     ],
+     "yaw": -70,
+     "scale": 3.0
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "run",
+     "to": [
+      5,
+      1.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "turn",
+     "yaw": 90,
+     "at": "w4"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "angry",
+     "at": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -40,
+     "follow": true
+    },
+    {
+     "at": "w4",
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 110,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"I'm not a millionaire.\"",
+   "set": "school_front",
+   "look": "city_night",
+   "place": {
+    "leo": [
+     3,
+     1.5,
+     70,
+     2.2
+    ]
+   },
+   "props": [
+    {
+     "prop": "lie_monster",
+     "name": "monster",
+     "pos": [
+      -8,
+      -2.5,
+      0
+     ],
+     "yaw": -60,
+     "scale": 3.0
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "nod",
+     "at": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "TRUTH",
+     "over": "leo",
+     "show": "w1",
+     "color": "#22c55e",
+     "size": 0.7
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "He grew a little.",
+   "set": "school_front",
+   "look": "city_night",
+   "place": {
+    "leo": [
+     3,
+     1.5,
+     70,
+     2.2
+    ]
+   },
+   "props": [
+    {
+     "prop": "lie_monster",
+     "name": "monster",
+     "pos": [
+      -8,
+      -2.5,
+      0
+     ],
+     "yaw": -60,
+     "scale": 3.0
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "sink",
+     "to": 1.6,
+     "dur": 0.4,
+     "at": "w1"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "joy",
+     "at": "w1"
+    }
+   ],
+   "signs": [
+    {
+     "text": "+1",
+     "over": "leo",
+     "show": "w1",
+     "color": "#22c55e"
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w1",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "ground",
+     "az": 10
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"I can't fly.\"",
+   "set": "school_front",
+   "look": "city_night",
+   "place": {
+    "leo": [
+     3,
+     1.5,
+     70,
+     1.6
+    ]
+   },
+   "props": [
+    {
+     "prop": "lie_monster",
+     "name": "monster",
+     "pos": [
+      -8,
+      -2.5,
+      0
+     ],
+     "yaw": -60,
+     "scale": 3.0
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "nod",
+     "at": "w1"
+    }
+   ],
+   "signs": [
+    {
+     "text": "TRUTH",
+     "over": "leo",
+     "show": "w1",
+     "color": "#22c55e",
+     "size": 0.7
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -10
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "fly": "the truth: he can't fly"
+   }
+  },
+  {
+   "text": "He grew a little more.",
+   "set": "school_front",
+   "look": "city_night",
+   "place": {
+    "leo": [
+     3,
+     1.5,
+     70,
+     1.6
+    ]
+   },
+   "props": [
+    {
+     "prop": "lie_monster",
+     "name": "monster",
+     "pos": [
+      -8,
+      -2.5,
+      0
+     ],
+     "yaw": -60,
+     "scale": 3.0
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "sink",
+     "to": 0.9,
+     "dur": 0.4,
+     "at": "w1"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "joy",
+     "at": "w1"
+    }
+   ],
+   "signs": [
+    {
+     "text": "+2",
+     "over": "leo",
+     "show": "w1",
+     "color": "#22c55e"
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w1",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "ground",
+     "az": 15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"And I'm only twelve years old.\"",
+   "set": "school_front",
+   "look": "city_night",
+   "place": {
+    "leo": [
+     3,
+     1.5,
+     70,
+     0.9
+    ]
+   },
+   "props": [
+    {
+     "prop": "lie_monster",
+     "name": "monster",
+     "pos": [
+      -8,
+      -2.5,
+      0
+     ],
+     "yaw": -60,
+     "scale": 3.0
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "nod",
+     "at": "w4"
+    }
+   ],
+   "signs": [
+    {
+     "text": "12 YEARS OLD",
+     "over": "leo",
+     "show": "w3",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "He shot up taller than the houses.",
+   "set": "school_front",
+   "look": "city_night",
+   "place": {
+    "leo": [
+     3,
+     1.5,
+     70,
+     0.9
+    ]
+   },
+   "props": [
+    {
+     "prop": "lie_monster",
+     "name": "monster",
+     "pos": [
+      -8,
+      -2.5,
+      0
+     ],
+     "yaw": -60,
+     "scale": 3.0
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "pop",
+     "at": "w1"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": "w2",
+     "keep": true
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w1",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "wide",
+     "height": "ground",
+     "az": 10
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "houses": "the tiny city's buildings behind him"
+   }
+  },
+  {
+   "text": "The monster froze.",
+   "set": "school_front",
+   "look": "city_night",
+   "place": {
+    "leo": [
+     3,
+     1.5,
+     70
+    ]
+   },
+   "props": [
+    {
+     "prop": "lie_monster",
+     "name": "monster",
+     "pos": [
+      -8,
+      -2.5,
+      0
+     ],
+     "yaw": -60,
+     "scale": 3.0
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "flash",
+     "color": "#93c5fd",
+     "peak": 0.3,
+     "at": "w2"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_glitch",
+     "w2",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:monster",
+     "size": "medium",
+     "height": "ground",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Its red eyes blinked.",
+   "set": "school_front",
+   "look": "city_night",
+   "place": {},
+   "props": [
+    {
+     "prop": "lie_monster",
+     "name": "monster",
+     "pos": [
+      -8,
+      -2.5,
+      0
+     ],
+     "yaw": -60,
+     "scale": 3.0
+    },
+    {
+     "prop": "eyelids",
+     "name": "lids",
+     "pos": [
+      -8,
+      -2.5,
+      0
+     ],
+     "yaw": -60,
+     "scale": 3.0,
+     "show": "w3",
+     "hide": "w3+0.18"
+    },
+    {
+     "prop": "eyelids",
+     "name": "lids2",
+     "pos": [
+      -8,
+      -2.5,
+      0
+     ],
+     "yaw": -60,
+     "scale": 3.0,
+     "show": "w3+0.45",
+     "hide": "w3+0.6"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_toggle",
+     "w3",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:monster",
+     "size": "close",
+     "height": "high",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "eyes": "the monster's glowing eyes (they blink)"
+   }
+  },
+  {
+   "text": "Then Leo told the hardest truth of all.",
+   "set": "school_front",
+   "look": "city_night",
+   "place": {
+    "leo": [
+     3,
+     1.5,
+     70
+    ]
+   },
+   "props": [
+    {
+     "prop": "lie_monster",
+     "name": "monster",
+     "pos": [
+      -8,
+      -2.5,
+      0
+     ],
+     "yaw": -60,
+     "scale": 3.0
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "teary",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "nod",
+     "at": "w4"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"Three years ago, I broke the lamp.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     0.5,
+     -2,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "lamp",
+     "name": "lamp",
+     "pos": [
+      -2.6,
+      -2.5,
+      0
+     ],
+     "hide": "w5"
+    },
+    {
+     "prop": "lamp_broken",
+     "name": "lamp_broken",
+     "pos": [
+      -2.6,
+      -2.5,
+      0
+     ],
+     "show": "w5"
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "hold_forward",
+     "face": "grin",
+     "at": "w2"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "face": "shock",
+     "at": "w5",
+     "keep": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "3 YEARS AGO",
+     "pos": [
+      0,
+      -3,
+      7.2
+     ],
+     "show": 0,
+     "color": "#facc15"
+    }
+   ],
+   "sfx": [
+    [
+     "plate",
+     "w5",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "prop:lamp"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Not my brother. He lied to protect me.\"",
+   "set": "bedroom",
+   "place": {
+    "bro": [
+     0,
+     -0.5,
+     0
+    ],
+    "leo": [
+     -3.8,
+     -3.5,
+     20
+    ],
+    "mom": [
+     4.5,
+     0.5,
+     -30
+    ]
+   },
+   "props": [
+    {
+     "prop": "lamp_broken",
+     "name": "lamp",
+     "pos": [
+      -2.0,
+      1.5,
+      0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "bro",
+     "do": "pose",
+     "pose": "shrug",
+     "face": "grin",
+     "at": "w3"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "sus",
+     "at": "w4"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "teary",
+     "at": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "bro",
+      "mom"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": [
+      "bro",
+      "leo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "protect": "his brother stands up and takes the blame"
+   }
+  },
+  {
+   "text": "His brother started crying.",
+   "set": "school_front",
+   "look": "city_night",
+   "place": {
+    "bro": [
+     0,
+     1.5,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "teary",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "face": "teary",
+     "at": "w2",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "bro",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The ground shook. Cracks ran up every street.",
+   "set": "school_front",
+   "look": "city_night",
+   "place": {
+    "leo": [
+     -2.3,
+     1.5,
+     15
+    ],
+    "bro": [
+     2.3,
+     1.0,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "sink",
+     "to": 0,
+     "slam": true,
+     "at": "w1"
+    },
+    {
+     "who": "bro",
+     "do": "sink",
+     "to": 0,
+     "slam": true,
+     "at": "w4"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "shock",
+     "at": "w4"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "bro"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "cracks": "impact rings crack across the ground",
+    "ran": "the cracks spread as impact rings"
+   }
+  },
+  {
+   "text": "Leo grew all the way back to normal. His brother did too.",
+   "set": "school_front",
+   "look": "city_night",
+   "place": {
+    "leo": [
+     -2.3,
+     1.5,
+     15,
+     1.4
+    ],
+    "bro": [
+     2.3,
+     1.0,
+     -15,
+     1.4
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pop",
+     "at": "w1"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "joy",
+     "at": "w1"
+    },
+    {
+     "who": "bro",
+     "do": "pop",
+     "at": "w8"
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "joy",
+     "at": "w8"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "bro"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "And the monster started to shrink.",
+   "set": "school_front",
+   "look": "city_night",
+   "place": {
+    "leo": [
+     3,
+     1.5,
+     70
+    ]
+   },
+   "props": [
+    {
+     "prop": "lie_monster",
+     "name": "monster",
+     "pos": [
+      -8,
+      -2.5,
+      0
+     ],
+     "yaw": -60,
+     "scale": 3.0,
+     "path": [
+      [
+       0,
+       -8,
+       -2.5,
+       -60,
+       0,
+       0,
+       3.0
+      ],
+      [
+       "w5",
+       -8,
+       -2.5,
+       -60,
+       0,
+       0,
+       2.2
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_scratch",
+     "w3",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:monster",
+     "size": "medium",
+     "height": "ground",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Smaller. And smaller.",
+   "set": "school_front",
+   "look": "city_night",
+   "place": {
+    "leo": [
+     3,
+     1.5,
+     70
+    ]
+   },
+   "props": [
+    {
+     "prop": "lie_monster",
+     "name": "monster",
+     "pos": [
+      -8,
+      -2.5,
+      0
+     ],
+     "yaw": -60,
+     "scale": 2.2,
+     "path": [
+      [
+       0,
+       -8,
+       -2.5,
+       -60,
+       0,
+       0,
+       2.2
+      ],
+      [
+       "w0+0.3",
+       -8,
+       -2.5,
+       -60,
+       0,
+       0,
+       1.4
+      ],
+      [
+       "w2+0.3",
+       -8,
+       -2.5,
+       -60,
+       0,
+       0,
+       0.7
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_drop",
+     "w0",
+     0.5
+    ],
+    [
+     "ui_drop",
+     "w2",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:monster",
+     "size": "medium",
+     "height": "ground",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Until it was just a puff of black smoke.",
+   "set": "school_front",
+   "look": "city_night",
+   "place": {
+    "leo": [
+     -3,
+     1.5,
+     30
+    ]
+   },
+   "props": [
+    {
+     "prop": "lie_monster",
+     "name": "monster",
+     "pos": [
+      -8,
+      -2.5,
+      0
+     ],
+     "yaw": -60,
+     "scale": 0.7,
+     "path": [
+      [
+       0,
+       -8,
+       -2.5,
+       -60,
+       0,
+       0,
+       0.7
+      ],
+      [
+       "w6",
+       -8,
+       -2.5,
+       -60,
+       0,
+       0,
+       0.35
+      ]
+     ],
+     "hide": "w8"
+    },
+    {
+     "prop": "smoke_black",
+     "name": "smoke",
+     "pos": [
+      -8,
+      -2.5,
+      0
+     ],
+     "scale": 1.2,
+     "show": "w8",
+     "path": [
+      [
+       0,
+       -8,
+       -2.5,
+       0,
+       0,
+       0,
+       0.5
+      ],
+      [
+       "w8+0.5",
+       -8,
+       -2.5,
+       0,
+       0,
+       0,
+       1.4
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": "w8"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w8",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "prop:monster"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "All around them, the missing kids started growing back.",
+   "set": "school_front",
+   "look": "city_night",
+   "place": {
+    "zoe": [
+     -9,
+     -1,
+     20,
+     3.0
+    ],
+    "theo": [
+     -4.5,
+     -2,
+     10,
+     3.0
+    ],
+    "mia": [
+     0,
+     -2.5,
+     0,
+     3.0
+    ],
+    "nora": [
+     4.5,
+     -2,
+     -10,
+     3.0
+    ],
+    "jax": [
+     9,
+     -1,
+     -20,
+     3.0
+    ],
+    "leo": [
+     -2.3,
+     2.5,
+     0
+    ],
+    "bro": [
+     2.3,
+     2.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "pop",
+     "at": "w3+0.00"
+    },
+    {
+     "who": "theo",
+     "do": "pop",
+     "at": "w3+0.20"
+    },
+    {
+     "who": "mia",
+     "do": "pop",
+     "at": "w3+0.40"
+    },
+    {
+     "who": "nora",
+     "do": "pop",
+     "at": "w3+0.60"
+    },
+    {
+     "who": "jax",
+     "do": "pop",
+     "at": "w3+0.80"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "joy",
+     "at": "w3"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "joy",
+     "at": "w3"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "joy",
+     "at": "w3"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "joy",
+     "at": "w3"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "joy",
+     "at": "w3"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "joy",
+     "at": "w4"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "zoe",
+      "jax",
+      "mia"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "His brother hugged him so hard he couldn't breathe.",
+   "set": "school_front",
+   "look": "city_night",
+   "place": {
+    "bro": [
+     -1.4,
+     1.5,
+     -60
+    ],
+    "leo": [
+     1.4,
+     1.5,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "hug",
+     "to": "leo",
+     "at": "w2",
+     "face": "teary"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "pain",
+     "at": "w6"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "bro",
+      "leo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "That night, they climbed out from under the bed.",
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "leo": [
+     -3.6,
+     0.8,
+     -60,
+     3.0
+    ],
+    "bro": [
+     -3.6,
+     -3.8,
+     -60,
+     3.0
+    ]
+   },
+   "props": [
+    {
+     "prop": "red_door_frame",
+     "name": "doorway",
+     "pos": [
+      -3.9,
+      -9.85,
+      0
+     ],
+     "scale": 1
+    },
+    {
+     "prop": "red_door",
+     "name": "door",
+     "pos": [
+      -4.3,
+      -9.77,
+      0
+     ],
+     "scale": 1
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "pop",
+     "at": "w3"
+    },
+    {
+     "who": "bro",
+     "do": "pop",
+     "at": "w5"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "joy",
+     "at": "w3"
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "joy",
+     "at": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "bro"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": -70,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "climbed": "they pop up out from beside the bed"
+   }
+  },
+  {
+   "text": "Mom dropped the plate she was holding.",
+   "set": "dining_room",
+   "look": "dusk",
+   "place": {
+    "mom": [
+     -3.0,
+     0.5,
+     30
+    ]
+   },
+   "props": [
+    {
+     "prop": "plates_broken",
+     "name": "smashed",
+     "pos": [
+      -2.4,
+      2.0,
+      0
+     ],
+     "show": "w2+0.2"
+    }
+   ],
+   "do": [
+    {
+     "who": "mom",
+     "do": "hold",
+     "item": "plate",
+     "until": "w2",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "face": "shock",
+     "at": "w2",
+     "keep": true
+    }
+   ],
+   "sfx": [
+    [
+     "plate",
+     "w2+0.2",
+     0.9
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "It smashed on the floor, but she didn't even look down.",
+   "set": "dining_room",
+   "look": "dusk",
+   "place": {
+    "mom": [
+     -3.0,
+     0.5,
+     30
+    ]
+   },
+   "props": [
+    {
+     "prop": "plates_broken",
+     "name": "plate",
+     "pos": [
+      -2.4,
+      2.0,
+      0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "face": "shock",
+     "at": 0,
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:plate",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "mom",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Her missing son was home.",
+   "set": "dining_room",
+   "look": "dusk",
+   "place": {
+    "mom": [
+     -3.0,
+     0.5,
+     30
+    ],
+    "bro": [
+     5,
+     1.0,
+     90
+    ],
+    "leo": [
+     8,
+     -2.5,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "walk",
+     "to": [
+      1.6,
+      1.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "walk",
+     "to": [
+      4.0,
+      -2.8
+     ],
+     "at": 0.2
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "teary",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "teary",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "bro"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 40,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "She hugged them both and wouldn't let go.",
+   "set": "dining_room",
+   "look": "dusk",
+   "place": {
+    "mom": [
+     -1.0,
+     0.5,
+     -60
+    ],
+    "bro": [
+     1.6,
+     1.0,
+     60
+    ],
+    "leo": [
+     5.8,
+     -0.5,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "hug",
+     "to": "bro",
+     "at": "w1",
+     "until": "w7",
+     "face": "teary"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "face": "teary",
+     "at": "w2",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "bro",
+      "leo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "both": "she hugs her son while Leo joins in"
+   }
+  },
+  {
+   "text": "For the first time in three years, nobody set an empty plate.",
+   "set": "dining_room",
+   "look": "dusk",
+   "place": {
+    "mom": [
+     -4.2,
+     0,
+     30
+    ],
+    "bro": [
+     0,
+     0.8,
+     0
+    ],
+    "leo": [
+     4.2,
+     0,
+     -30
+    ]
+   },
+   "props": [
+    {
+     "prop": "plate_stack",
+     "name": "plate",
+     "on": "dining_table",
+     "x": 0
+    }
+   ],
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "wave",
+     "at": "w8"
+    }
+   ],
+   "signs": [
+    {
+     "text": "3 YEARS",
+     "pos": [
+      0,
+      -3,
+      7.0
+     ],
+     "show": "w4",
+     "color": "#facc15"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "bro",
+      "leo"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": "prop:plate",
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "But behind the wall, the tiny red door creaked open again.",
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {},
+   "props": [
+    {
+     "prop": "red_door_frame",
+     "name": "doorway",
+     "pos": [
+      -3.9,
+      -9.85,
+      0
+     ],
+     "scale": 1
+    },
+    {
+     "prop": "red_door",
+     "name": "door",
+     "pos": [
+      -4.3,
+      -9.77,
+      0
+     ],
+     "scale": 1,
+     "path": [
+      [
+       0,
+       -4.3,
+       -9.77,
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       "w6",
+       -4.3,
+       -9.77,
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       "w6+0.9",
+       -4.3,
+       -9.77,
+       100,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "door_open",
+     "w6",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:doorway",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "wall": "the bedroom wall: the door is set into it"
+   }
+  },
+  {
+   "text": "And a tiny voice whispered, \"Mom... it's me.\"",
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {},
+   "props": [
+    {
+     "prop": "red_door_frame",
+     "name": "doorway",
+     "pos": [
+      -3.9,
+      -9.85,
+      0
+     ],
+     "scale": 1
+    },
+    {
+     "prop": "red_door",
+     "name": "door",
+     "pos": [
+      -4.3,
+      -9.77,
+      0
+     ],
+     "scale": 1,
+     "path": [
+      [
+       0,
+       -4.3,
+       -9.77,
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       "w0-5",
+       -4.3,
+       -9.77,
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       "w0-5+0.9",
+       -4.3,
+       -9.77,
+       100,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "prop": "red_eyes",
+     "name": "eyes",
+     "pos": [
+      -3.9,
+      -9.9,
+      0.62
+     ],
+     "scale": 0.17,
+     "show": "w4"
+    }
+   ],
+   "signs": [
+    {
+     "text": "MOM... IT'S ME",
+     "pos": [
+      -3.9,
+      -8.35,
+      2.0
+     ],
+     "show": "w4",
+     "color": "#e2e8f0",
+     "size": 0.5
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:doorway",
+     "size": "close",
+     "height": "ground",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "voice": "the whisper is shown as words by the door"
+   }
+  },
+  {
+   "text": "Subscribe for part 3.",
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {},
+   "props": [
+    {
+     "prop": "red_door_frame",
+     "name": "doorway",
+     "pos": [
+      -3.9,
+      -9.85,
+      0
+     ],
+     "scale": 1
+    },
+    {
+     "prop": "red_door",
+     "name": "door",
+     "pos": [
+      -4.3,
+      -9.77,
+      0
+     ],
+     "scale": 1,
+     "path": [
+      [
+       0,
+       -4.3,
+       -9.77,
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       "w0-5",
+       -4.3,
+       -9.77,
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       "w0-5+0.9",
+       -4.3,
+       -9.77,
+       100,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "prop": "red_eyes",
+     "name": "eyes",
+     "pos": [
+      -3.9,
+      -9.9,
+      0.62
+     ],
+     "scale": 0.17
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.3,
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:eyes",
+     "size": "close",
+     "height": "ground",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  }
+ ],
+ "belly": false
+}
