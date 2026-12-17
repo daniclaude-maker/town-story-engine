@@ -1079,19 +1079,6 @@
      "at": "w2"
     }
    ],
-   "signs": [
-    {
-     "text": "TRUTH",
-     "pos": [
-      3,
-      1.5,
-      4.6
-     ],
-     "show": "w1",
-     "color": "#22c55e",
-     "size": 0.6
-    }
-   ],
    "shots": [
     {
      "at": 0,
@@ -1144,19 +1131,6 @@
      "do": "face",
      "face": "joy",
      "at": "w1"
-    }
-   ],
-   "signs": [
-    {
-     "text": "+1",
-     "pos": [
-      3,
-      1.5,
-      5.0
-     ],
-     "show": "w1",
-     "color": "#22c55e",
-     "size": 0.8
     }
    ],
    "sfx": [
@@ -1218,19 +1192,6 @@
      "at": "w1"
     }
    ],
-   "signs": [
-    {
-     "text": "TRUTH",
-     "pos": [
-      3,
-      1.5,
-      4.6
-     ],
-     "show": "w1",
-     "color": "#22c55e",
-     "size": 0.6
-    }
-   ],
    "shots": [
     {
      "at": 0,
@@ -1286,19 +1247,6 @@
      "do": "face",
      "face": "joy",
      "at": "w1"
-    }
-   ],
-   "signs": [
-    {
-     "text": "+2",
-     "pos": [
-      3,
-      1.5,
-      5.6
-     ],
-     "show": "w1",
-     "color": "#22c55e",
-     "size": 0.8
     }
    ],
    "sfx": [
@@ -1358,19 +1306,6 @@
      "who": "leo",
      "do": "nod",
      "at": "w4"
-    }
-   ],
-   "signs": [
-    {
-     "text": "12 YEARS OLD",
-     "pos": [
-      3,
-      1.5,
-      5.8
-     ],
-     "show": "w3",
-     "color": "#facc15",
-     "size": 0.6
     }
    ],
    "shots": [
@@ -2580,7 +2515,7 @@
      "at": 0,
      "on": "prop:plate",
      "size": "medium",
-     "height": "ground",
+     "height": "high",
      "az": 0,
      "world_az": true
     },
@@ -2810,10 +2745,13 @@
     },
     {
      "at": "w8",
-     "on": "prop:plate",
+     "on": [
+      "prop:plate",
+      "bro"
+     ],
      "size": "medium",
      "height": "chest",
-     "az": 30,
+     "az": 0,
      "world_az": true
     }
    ],
@@ -2828,9 +2766,9 @@
    "look": "hall_night",
    "place": {
     "leo": [
-     -2.6,
-     -8.2,
-     30
+     0.6,
+     -7.4,
+     20
     ]
    },
    "props": [
@@ -2913,8 +2851,8 @@
       "prop:door"
      ],
      "size": "medium",
-     "height": "ground",
-     "az": -10,
+     "height": "chest",
+     "az": -30,
      "world_az": true
     }
    ],
@@ -2932,9 +2870,9 @@
    "look": "hall_night",
    "place": {
     "leo": [
-     -2.6,
-     -8.2,
-     30
+     0.6,
+     -7.4,
+     20
     ]
    },
    "props": [
@@ -3034,8 +2972,8 @@
       "prop:doorway"
      ],
      "size": "medium",
-     "height": "ground",
-     "az": -10,
+     "height": "chest",
+     "az": -30,
      "world_az": true
     }
    ],
@@ -3053,9 +2991,9 @@
    "look": "hall_night",
    "place": {
     "leo": [
-     -2.6,
-     -8.2,
-     30
+     0.6,
+     -7.4,
+     20
     ]
    },
    "props": [
@@ -3144,8 +3082,8 @@
       "prop:doorway"
      ],
      "size": "medium",
-     "height": "ground",
-     "az": 10,
+     "height": "chest",
+     "az": -20,
      "world_az": true
     }
    ],
