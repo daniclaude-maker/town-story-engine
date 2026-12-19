@@ -23,7 +23,7 @@ SCHOOL = dict(set="school_front")
 DX, DY = -3.9, -9.85              # the tiny red door in Leo's bedroom wall
 LEO_D = [1.2, -7.4, 20]
 MIA_D = [-2.6, -7.2, -10]
-BRO_D = [5.6, -5.0, -40]
+BRO_D = [5.6, -5.0, -10]
 MOM_D = [0.8, -8.8, 55]
 SMALL, LIE1, T1, T2 = 2.8, 3.1, 2.3, 1.6     # Mia's sink depths: small, after the lie, truth 1, truth 2
 
@@ -72,7 +72,7 @@ B.append(dict(NIGHT_ROOM, place={"leo": LEO_D},
                   f("leo", "terror", 0.05)],
               signs=[{"text": "MOM... IT'S ME", "pos": [DX + 0.6, DY + 1.0, 2.2], "show": 0, "color": "#e2e8f0", "size": 0.5}],
               sfx=[["door_open", 0.05, 0.8], ["thud", 0.1, 0.6]],
-              shots=[shot(["leo", "prop:doorway"], "wide", az=-30, world=True)]))
+              shots=[shot(["leo", "prop:doorway"], "wide", az=15, world=True)]))
 # 1 Mom heard it from the kitchen, and she froze
 B.append(dict(DINE, place={"mom": [-3.0, 0.5, 30]},
               do=[{"who": "mom", "do": "hold", "item": "plate", "at": 0},
@@ -118,7 +118,7 @@ B.append(dict(NIGHT_ROOM, place={"mom": [9.5, -3.0, 90], "mia": MIA_D + [SMALL]}
               do=[{"who": "mom", "do": "run", "to": [4.2, -3.6], "at": 0},
                   {"who": "mom", "do": "turn", "yaw": 150, "at": "w5"},
                   f("mom", "shock"), f("mom", "teary", "w7")],
-              shots=[shot("mom", "medium", az=-30, follow=True),
+              shots=[shot(["mom", "mia"], "wide", az=50, world=True),
                      shot("mom", "close", az=0, at="w7")]))
 # 9 "Mia?"
 B.append(dict(NIGHT_ROOM, place={"mom": [4.2, -3.6, 150], "mia": MIA_D + [SMALL]}, props=bdoor(opened=True),
@@ -155,22 +155,21 @@ B.append(dict(NIGHT_ROOM, place={"mia": MIA_D + [SMALL]}, props=bdoor(opened=Tru
               do=[f("mia", "sad"), {"who": "mia", "do": "look", "nod": 30, "at": "w1"}],
               shots=[shot("mia", "close", "ground", 0)]))
 # 15 flashback: every day, Mom asked me if I was okay
-B.append(dict(DINE_DAY, place={"mom": [-2.6, 0.5, 60], "mia": [2.4, 0.5, -60]},
+B.append(dict(DINE_DAY, place={"mom": [-2.6, 0.5, -60], "mia": [2.4, 0.5, 60]},
               do=[f("mom", "worried"), {"who": "mom", "do": "pose", "pose": "hips", "face": "worried", "at": "w3"},
                   f("mia", "happy")],
               signs=[{"text": "OK?", "over": "mom", "show": "w6", "color": "#e2e8f0", "size": 0.6}],
               shots=[shot(["mom", "mia"], "medium", az=0, world=True)]))
 # 16 and every day, I said yes (and she shrank)
-B.append(dict(DINE_DAY, place={"mom": [-2.6, 0.5, 60], "mia": [2.4, 0.5, -60]},
+B.append(dict(DINE_DAY, place={"mom": [-2.6, 0.5, -60], "mia": [2.4, 0.5, 60]},
               do=[{"who": "mia", "do": "pose", "pose": "both_arms_up", "face": "grin", "at": "w3"},
                   {"who": "mia", "do": "sink", "to": 0.8, "dur": 0.4, "at": "w5"}],
-              signs=[{"text": "YES!", "over": "mia", "show": "w5", "color": "#ef4444", "size": 0.6}],
               sfx=[["ui_drop", "w5", 0.6]],
               shots=[shot("mia", "medium", az=0)]))
 # 17 Leo looked at his brother
 B.append(dict(NIGHT_ROOM, place={"leo": [1.6, -6.6, -20], "bro": BRO_D}, props=bdoor(opened=True),
               do=[{"who": "leo", "do": "turn", "yaw": -60, "at": "w1"}, f("leo", "sus", "w1")],
-              shots=[shot(["leo", "bro"], "medium", az=-10, world=True)]))
+              shots=[shot(["leo", "bro"], "medium", az=-35, world=True)]))
 # 18 "That doesn't sound like a big lie."
 B.append(dict(NIGHT_ROOM, place={"leo": [1.6, -6.6, -40], "bro": BRO_D}, props=bdoor(opened=True),
               do=[{"who": "leo", "do": "pose", "pose": "shrug", "face": "sus", "at": "w2"}],
@@ -205,7 +204,6 @@ B.append(dict(NIGHT_ROOM, place={"leo": [1.2, -7.0, -30, 1.3], "mia": MIA_D + [L
 # 25 "She's been sad for eight years."
 B.append(dict(NIGHT_ROOM, place={"mom": MOM_D}, props=bdoor(opened=True),
               do=[f("mom", "teary")],
-              signs=[{"text": "8 YEARS", "over": "mom", "show": "w4", "color": "#facc15", "size": 0.6}],
               shots=[shot("mom", "close", az=0)]))
 # 26 Mia took a deep breath
 B.append(dict(NIGHT_ROOM, place={"mia": MIA_D + [LIE1]}, props=bdoor(opened=True),
@@ -216,7 +214,7 @@ B.append(dict(NIGHT_ROOM, place={"mia": MIA_D + [LIE1]}, props=bdoor(opened=True
 # 27 "Mom, I wasn't okay."
 B.append(dict(NIGHT_ROOM, place={"mia": MIA_D + [LIE1], "mom": MOM_D}, props=bdoor(opened=True),
               do=[f("mia", "teary")],
-              shots=[shot(["mia", "mom"], "medium", "ground", 0, world=True)]))
+              shots=[shot(["mia", "mom"], "wide", "chest", 0, world=True)]))
 # 28 "I was scared and lonely, and I didn't want you to worry."
 B.append(dict(NIGHT_ROOM, place={"mia": MIA_D + [LIE1], "mom": MOM_D}, props=bdoor(opened=True),
               do=[f("mia", "teary"), f("mom", "teary", "w8")],
@@ -247,20 +245,20 @@ B.append(dict(NIGHT_ROOM, place={"leo": [4.6, -5.6, -20], "bro": [8.4, -4.8, -30
               do=[f(w, "shock", "w1") for w in ("leo", "bro", "mom", "mia")]
                  + [{"who": "leo", "do": "hop", "at": "w2"}, {"who": "bro", "do": "hop", "at": "w2+0.1"}],
               sfx=[["thud", "w1", 0.9], ["thud", "w3", 0.8]],
-              shots=[shot(["leo", "bro", "mom", "mia"], "wide", "high", -15, world=True)],
+              shots=[shot(["leo", "bro", "mom", "mia"], "wide", "chest", 15, world=True)],
               not_shown={"shook": "booming thuds, everyone jolts"}))
 # 34 photos of Mia appeared on every shelf
-PHOTOS = [{"prop": "shelf_photo", "name": "photos", "pos": [-7.0, -9.4, 4.6], "show": "w4", "scale": 1.0},
-          {"prop": "shelf_photo", "name": "photo2", "pos": [3.3, -9.4, 4.6], "show": "w4+0.2", "scale": 0.9},
-          {"prop": "shelf_photo", "name": "photo3", "pos": [-7.0, -9.4, 2.6], "show": "w4+0.4", "scale": 1.0}]
-B.append(dict(NIGHT_ROOM, place={"mia": [-1.6, -5.6, 0]}, props=bdoor(opened=True) + PHOTOS,
-              do=[{"who": "mia", "do": "point", "xy": [-7.0, -9.4], "face": "joy", "at": "w4"}],
+PHOTOS = [{"prop": "shelf_photo", "name": "photos", "pos": [-6.4, -8.9, 4.4], "show": "w4", "scale": 2.0},
+          {"prop": "shelf_photo", "name": "photo2", "pos": [3.2, -9.2, 4.4], "show": "w4+0.2", "scale": 1.3},
+          {"prop": "shelf_photo", "name": "photo3", "pos": [-6.4, -8.9, 2.2], "show": "w4+0.4", "scale": 2.0}]
+B.append(dict(NIGHT_ROOM, place={"mia": [-1.0, -5.0, 20]}, props=bdoor(opened=True) + PHOTOS,
+              do=[{"who": "mia", "do": "point", "xy": [-6.4, -8.9], "face": "joy", "at": "w4"}],
               sfx=[["sparkle", "w4", 0.6]],
-              shots=[shot(["prop:photos", "prop:photo2"], "wide", "chest", 0, world=True)]))
+              shots=[shot(["prop:photos", "prop:photo3", "mia"], "medium", "chest", 0, world=True)]))
 # 35 her old bike leaned against the wall
-B.append(dict(NIGHT_ROOM, place={"mia": [-1.6, -5.6, 30]},
+B.append(dict(NIGHT_ROOM, place={"mia": [-4.2, -5.4, -30]},
               props=bdoor(opened=True) + [dict(p, show=0) for p in PHOTOS]
-                    + [{"prop": "bike", "name": "bike", "pos": [-0.8, -9.0, 0], "yaw": 90, "show": "w2"}],
+                    + [{"prop": "bike", "name": "bike", "pos": [0.6, -8.8, 0], "yaw": 90, "show": "w2"}],
               do=[f("mia", "joy")],
               sfx=[["sparkle", "w2", 0.5]],
               shots=[shot(["prop:bike", "mia"], "medium", "chest", 0, world=True)],
@@ -305,7 +303,8 @@ B.append(dict(DINE, place={"mom": [-6.0, -1.6, 0], "leo": [-2.0, -1.6, 0], "mia"
               props=[dict(p, show=0) for p in PLATES] + FOOD,
               do=[f(w, "joy") for w in ("mom", "leo", "mia", "bro")]
                  + [{"who": "mia", "do": "wave", "at": "w2"}],
-              shots=[shot(["mom", "bro", "prop:plates"], "wide", "chest", 0, world=True)],
+              shots=[shot(["mom", "bro", "prop:plates"], "wide", "chest", 0, world=True),
+                     shot(["prop:food1", "prop:food2", "mia", "leo"], "medium", "high", 0, at="w2", world=True)],
               not_shown={"empty": "every plate has food on it"}))
 # 42 but when Leo looked up, Mom was getting shorter
 B.append(dict(DINE, place={"leo": [3.2, 0.5, -60], "mom": [-2.6, 0.5, 40]},
@@ -315,7 +314,7 @@ B.append(dict(DINE, place={"leo": [3.2, 0.5, -60], "mom": [-2.6, 0.5, 40]},
               shots=[shot("leo", "close", az=0), shot("mom", "medium", "ground", 0, at="w5")]))
 # 43 her head was below the door handle
 B.append(dict(DINE, place={"mom": [-2.6, 0.5, 40, 1.4]},
-              props=[{"prop": "door_leaf", "name": "door", "pos": [-6.4, 2.2, 0], "yaw": 0}],
+              props=[{"prop": "door_leaf", "name": "door", "pos": [-9.2, 2.2, 0], "yaw": 0}],
               do=[{"who": "mom", "do": "sink", "to": 2.6, "dur": 1.0, "at": "w1"}, f("mom", "terror", "w1")],
               sfx=[["ui_drop", "w1", 0.6]],
               shots=[shot(["mom", "prop:door"], "medium", "chest", 0, world=True)],
@@ -330,18 +329,20 @@ B.append(dict(DINE, place={"leo": [3.2, 0.5, -40], "mom": [-2.6, 0.5, 40, 2.6]},
               do=[{"who": "leo", "do": "look", "nod": -20, "at": 0}, f("leo", "worried")],
               shots=[shot(["leo", "mom"], "medium", "chest", 0, world=True)]))
 # 46 Mom looked at the tiny red door and said, "Everything."
-B.append(dict(NIGHT_ROOM, place={"mom": [-1.6, -6.4, 146, 2.6]}, props=bdoor(opened=True, eyes="w6"),
-              do=[f("mom", "sad"), {"who": "mom", "do": "turn", "yaw": 200, "at": "w1"},
+B.append(dict(NIGHT_ROOM, place={"mom": [-1.7, -8.2, 20, 2.6]}, props=bdoor(opened=True, eyes="w6"),
+              do=[f("mom", "sad"), {"who": "mom", "do": "look", "turn": 50, "at": "w1"},
+                  {"who": "mom", "do": "look", "turn": 0, "at": "w8"},
                   f("mom", "teary", "w6")],
               signs=[{"text": "EVERYTHING", "pos": [-1.6, -7.4, 4.2], "show": "w9", "color": "#ef4444", "size": 0.6}],
               sfx=[["ui_glitch", "w9", 0.5]],
-              shots=[shot(["mom", "prop:doorway"], "medium", "ground", 70),
-                     shot("prop:door", "close", "ground", -20, at="w4", world=True)]))
+              not_shown={"looked": "she glances back at the door behind her"},
+              shots=[shot(["mom", "prop:doorway"], "medium", "chest", -20, world=True),
+                     shot(["mom", "prop:door"], "close", "ground", -20, at="w4", world=True)]))
 # 47 subscribe for part 4
 B.append(dict(NIGHT_ROOM, place={"mom": [-2.2, -5.4, 20, 2.6], "leo": [1.8, -7.6, 20]}, props=bdoor(opened=True, eyes=True),
               do=[{"who": "leo", "do": "pose", "pose": "cover", "face": "terror", "at": 0, "keep": True}],
               sfx=[["thud", 0.3, 0.6]],
-              shots=[shot(["leo", "mom", "prop:doorway"], "medium", "chest", -20, world=True)]))
+              shots=[shot(["leo", "mom", "prop:doorway"], "medium", "chest", 10, world=True)]))
 
 for pr in B[46]["props"]:                 # beat 46 names the door: point at the frame (the open leaf is edge-on)
     pr["name"] = {"door": "leaf", "doorway": "door"}.get(pr["name"], pr["name"])

@@ -164,7 +164,7 @@
      ],
      "size": "wide",
      "height": "chest",
-     "az": -30,
+     "az": 15,
      "world_az": true
     }
    ],
@@ -767,11 +767,14 @@
    "shots": [
     {
      "at": 0,
-     "on": "mom",
-     "size": "medium",
+     "on": [
+      "mom",
+      "mia"
+     ],
+     "size": "wide",
      "height": "chest",
-     "az": -30,
-     "follow": true
+     "az": 50,
+     "world_az": true
     },
     {
      "at": "w7",
@@ -1197,12 +1200,12 @@
     "mom": [
      -2.6,
      0.5,
-     60
+     -60
     ],
     "mia": [
      2.4,
      0.5,
-     -60
+     60
     ]
    },
    "do": [
@@ -1260,12 +1263,12 @@
     "mom": [
      -2.6,
      0.5,
-     60
+     -60
     ],
     "mia": [
      2.4,
      0.5,
-     -60
+     60
     ]
    },
    "do": [
@@ -1282,15 +1285,6 @@
      "to": 0.8,
      "dur": 0.4,
      "at": "w5"
-    }
-   ],
-   "signs": [
-    {
-     "text": "YES!",
-     "over": "mia",
-     "show": "w5",
-     "color": "#ef4444",
-     "size": 0.6
     }
    ],
    "sfx": [
@@ -1327,7 +1321,7 @@
     "bro": [
      5.6,
      -5.0,
-     -40
+     -10
     ]
    },
    "props": [
@@ -1376,7 +1370,7 @@
      ],
      "size": "medium",
      "height": "chest",
-     "az": -10,
+     "az": -35,
      "world_az": true
     }
    ],
@@ -1398,7 +1392,7 @@
     "bro": [
      5.6,
      -5.0,
-     -40
+     -10
     ]
    },
    "props": [
@@ -1455,7 +1449,7 @@
     "bro": [
      5.6,
      -5.0,
-     -40
+     -10
     ]
    },
    "props": [
@@ -1516,7 +1510,7 @@
     "bro": [
      5.6,
      -5.0,
-     -40
+     -10
     ]
    },
    "props": [
@@ -1903,15 +1897,6 @@
      "at": 0
     }
    ],
-   "signs": [
-    {
-     "text": "8 YEARS",
-     "over": "mom",
-     "show": "w4",
-     "color": "#facc15",
-     "size": 0.6
-    }
-   ],
    "shots": [
     {
      "at": 0,
@@ -2052,8 +2037,8 @@
       "mia",
       "mom"
      ],
-     "size": "medium",
-     "height": "ground",
+     "size": "wide",
+     "height": "chest",
      "az": 0,
      "world_az": true
     }
@@ -2534,8 +2519,8 @@
       "mia"
      ],
      "size": "wide",
-     "height": "high",
-     "az": -15,
+     "height": "chest",
+     "az": 15,
      "world_az": true
     }
    ],
@@ -2553,9 +2538,9 @@
    "look": "hall_night",
    "place": {
     "mia": [
-     -1.6,
-     -5.6,
-     0
+     -1.0,
+     -5.0,
+     20
     ]
    },
    "props": [
@@ -2584,34 +2569,34 @@
      "prop": "shelf_photo",
      "name": "photos",
      "pos": [
-      -7.0,
-      -9.4,
-      4.6
+      -6.4,
+      -8.9,
+      4.4
      ],
      "show": "w4",
-     "scale": 1.0
+     "scale": 2.0
     },
     {
      "prop": "shelf_photo",
      "name": "photo2",
      "pos": [
-      3.3,
-      -9.4,
-      4.6
+      3.2,
+      -9.2,
+      4.4
      ],
      "show": "w4+0.2",
-     "scale": 0.9
+     "scale": 1.3
     },
     {
      "prop": "shelf_photo",
      "name": "photo3",
      "pos": [
-      -7.0,
-      -9.4,
-      2.6
+      -6.4,
+      -8.9,
+      2.2
      ],
      "show": "w4+0.4",
-     "scale": 1.0
+     "scale": 2.0
     }
    ],
    "do": [
@@ -2619,8 +2604,8 @@
      "who": "mia",
      "do": "point",
      "xy": [
-      -7.0,
-      -9.4
+      -6.4,
+      -8.9
      ],
      "face": "joy",
      "at": "w4"
@@ -2638,9 +2623,10 @@
      "at": 0,
      "on": [
       "prop:photos",
-      "prop:photo2"
+      "prop:photo3",
+      "mia"
      ],
-     "size": "wide",
+     "size": "medium",
      "height": "chest",
      "az": 0,
      "world_az": true
@@ -2657,9 +2643,9 @@
    "look": "hall_night",
    "place": {
     "mia": [
-     -1.6,
-     -5.6,
-     30
+     -4.2,
+     -5.4,
+     -30
     ]
    },
    "props": [
@@ -2688,41 +2674,41 @@
      "prop": "shelf_photo",
      "name": "photos",
      "pos": [
-      -7.0,
-      -9.4,
-      4.6
+      -6.4,
+      -8.9,
+      4.4
      ],
      "show": 0,
-     "scale": 1.0
+     "scale": 2.0
     },
     {
      "prop": "shelf_photo",
      "name": "photo2",
      "pos": [
-      3.3,
-      -9.4,
-      4.6
+      3.2,
+      -9.2,
+      4.4
      ],
      "show": 0,
-     "scale": 0.9
+     "scale": 1.3
     },
     {
      "prop": "shelf_photo",
      "name": "photo3",
      "pos": [
-      -7.0,
-      -9.4,
-      2.6
+      -6.4,
+      -8.9,
+      2.2
      ],
      "show": 0,
-     "scale": 1.0
+     "scale": 2.0
     },
     {
      "prop": "bike",
      "name": "bike",
      "pos": [
-      -0.8,
-      -9.0,
+      0.6,
+      -8.8,
       0
      ],
      "yaw": 90,
@@ -3238,6 +3224,19 @@
      "height": "chest",
      "az": 0,
      "world_az": true
+    },
+    {
+     "at": "w2",
+     "on": [
+      "prop:food1",
+      "prop:food2",
+      "mia",
+      "leo"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "world_az": true
     }
    ],
    "life": [
@@ -3337,7 +3336,7 @@
      "prop": "door_leaf",
      "name": "door",
      "pos": [
-      -6.4,
+      -9.2,
       2.2,
       0
      ],
@@ -3478,9 +3477,9 @@
    "look": "hall_night",
    "place": {
     "mom": [
-     -1.6,
-     -6.4,
-     146,
+     -1.7,
+     -8.2,
+     20,
      2.6
     ]
    },
@@ -3527,9 +3526,15 @@
     },
     {
      "who": "mom",
-     "do": "turn",
-     "yaw": 200,
+     "do": "look",
+     "turn": 50,
      "at": "w1"
+    },
+    {
+     "who": "mom",
+     "do": "look",
+     "turn": 0,
+     "at": "w8"
     },
     {
      "who": "mom",
@@ -3566,12 +3571,16 @@
       "prop:door"
      ],
      "size": "medium",
-     "height": "ground",
-     "az": 70
+     "height": "chest",
+     "az": -20,
+     "world_az": true
     },
     {
      "at": "w4",
-     "on": "prop:door",
+     "on": [
+      "mom",
+      "prop:door"
+     ],
      "size": "close",
      "height": "ground",
      "az": -20,
@@ -3581,7 +3590,10 @@
    "life": [
     0,
     0
-   ]
+   ],
+   "not_shown": {
+    "looked": "she glances back at the door behind her"
+   }
   },
   {
    "text": "Subscribe for part 4.",
@@ -3660,7 +3672,7 @@
      ],
      "size": "medium",
      "height": "chest",
-     "az": -20,
+     "az": 10,
      "world_az": true
     }
    ],
