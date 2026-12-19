@@ -1,0 +1,3674 @@
+{
+ "cast": {
+  "leo": "red",
+  "bro": "remy",
+  "mia": "lily",
+  "mom": "mom",
+  "theo": "theo",
+  "zoe": "zoe",
+  "kai": "kai"
+ },
+ "beats": [
+  {
+   "text": "\"Mom... it's me.\"",
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "leo": [
+     1.2,
+     -7.4,
+     20
+    ]
+   },
+   "props": [
+    {
+     "prop": "red_door_frame",
+     "name": "doorway",
+     "pos": [
+      -3.9,
+      -9.85,
+      0
+     ],
+     "scale": 1
+    },
+    {
+     "prop": "red_door",
+     "name": "door",
+     "pos": [
+      -4.3,
+      -9.77,
+      0
+     ],
+     "scale": 1,
+     "path": [
+      [
+       0,
+       -4.3,
+       -9.77,
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       "0.05",
+       -4.3,
+       -9.77,
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       "0.05+0.6",
+       -4.3,
+       -9.77,
+       100,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "prop": "red_eyes",
+     "name": "glow",
+     "pos": [
+      -3.9,
+      -9.549999999999999,
+      0.62
+     ],
+     "scale": 0.17,
+     "hide": "0.9",
+     "path": [
+      [
+       0,
+       -3.9,
+       -9.549999999999999,
+       0,
+       0.62,
+       0,
+       0.17
+      ],
+      [
+       0.6,
+       -2.9,
+       -8.35,
+       0,
+       2.2,
+       0,
+       2.2
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "flashlight",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "flash",
+     "color": "#ef4444",
+     "peak": 0.6,
+     "at": 0.05
+    },
+    {
+     "who": "leo",
+     "do": "backwards",
+     "dist": 3.2,
+     "dur": 0.7,
+     "at": 0.05
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "terror",
+     "at": 0.05
+    }
+   ],
+   "signs": [
+    {
+     "text": "MOM... IT'S ME",
+     "pos": [
+      -3.3,
+      -8.85,
+      2.2
+     ],
+     "show": 0,
+     "color": "#e2e8f0",
+     "size": 0.5
+    }
+   ],
+   "sfx": [
+    [
+     "door_open",
+     0.05,
+     0.8
+    ],
+    [
+     "thud",
+     0.1,
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "prop:doorway"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": -30,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Mom heard it from the kitchen, and she froze.",
+   "set": "dining_room",
+   "look": "dusk",
+   "place": {
+    "mom": [
+     -3.0,
+     0.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "hold",
+     "item": "plate",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "shock",
+     "at": "w7"
+    },
+    {
+     "who": "mom",
+     "do": "look",
+     "turn": -30,
+     "at": "w7"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_glitch",
+     "w7",
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "She knew that voice.",
+   "set": "dining_room",
+   "look": "dusk",
+   "place": {
+    "mom": [
+     -3.0,
+     0.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "face": "teary",
+     "at": "w1",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "voice": "she reacts to the voice she heard"
+   }
+  },
+  {
+   "text": "Leo opened the tiny red door, and a girl crawled out.",
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "leo": [
+     1.2,
+     -7.4,
+     20
+    ],
+    "mia": [
+     -3.6,
+     -9.25,
+     0,
+     3.6
+    ]
+   },
+   "props": [
+    {
+     "prop": "red_door_frame",
+     "name": "doorway",
+     "pos": [
+      -3.9,
+      -9.85,
+      0
+     ],
+     "scale": 1
+    },
+    {
+     "prop": "red_door",
+     "name": "door",
+     "pos": [
+      -4.3,
+      -9.77,
+      0
+     ],
+     "scale": 1,
+     "path": [
+      [
+       0,
+       -4.3,
+       -9.77,
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       "w1",
+       -4.3,
+       -9.77,
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       "w1+0.6",
+       -4.3,
+       -9.77,
+       100,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "flashlight",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "sink",
+     "to": 2.8,
+     "dur": 0.5,
+     "at": "w6"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "worried",
+     "at": "w6"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": "w7"
+    }
+   ],
+   "sfx": [
+    [
+     "door_open",
+     "w1",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "prop:doorway"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -30,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": [
+      "mia",
+      "prop:doorway"
+     ],
+     "size": "close",
+     "height": "ground",
+     "az": -20,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "crawled": "she comes up out of the tiny doorway"
+   }
+  },
+  {
+   "text": "She was so small, she only came up to his knees.",
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "leo": [
+     1.6,
+     -6.6,
+     -20
+    ],
+    "mia": [
+     -2.6,
+     -7.2,
+     -10,
+     2.8
+    ]
+   },
+   "props": [
+    {
+     "prop": "red_door_frame",
+     "name": "doorway",
+     "pos": [
+      -3.9,
+      -9.85,
+      0
+     ],
+     "scale": 1
+    },
+    {
+     "prop": "red_door",
+     "name": "door",
+     "pos": [
+      -4.3,
+      -9.77,
+      0
+     ],
+     "scale": 1,
+     "yaw": 100
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "look",
+     "nod": -30,
+     "at": "w2"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "knees": "her head is at his knees"
+   }
+  },
+  {
+   "text": "\"Who are you?\" Leo asked.",
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "leo": [
+     1.6,
+     -6.6,
+     -20
+    ],
+    "mia": [
+     -2.6,
+     -7.2,
+     -10,
+     2.8
+    ]
+   },
+   "props": [
+    {
+     "prop": "red_door_frame",
+     "name": "doorway",
+     "pos": [
+      -3.9,
+      -9.85,
+      0
+     ],
+     "scale": 1
+    },
+    {
+     "prop": "red_door",
+     "name": "door",
+     "pos": [
+      -4.3,
+      -9.77,
+      0
+     ],
+     "scale": 1,
+     "yaw": 100
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "look",
+     "nod": -30,
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"I'm your sister,\" she said.",
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "leo": [
+     1.6,
+     -6.6,
+     -20
+    ],
+    "mia": [
+     -2.6,
+     -7.2,
+     -10,
+     2.8
+    ]
+   },
+   "props": [
+    {
+     "prop": "red_door_frame",
+     "name": "doorway",
+     "pos": [
+      -3.9,
+      -9.85,
+      0
+     ],
+     "scale": 1
+    },
+    {
+     "prop": "red_door",
+     "name": "door",
+     "pos": [
+      -4.3,
+      -9.77,
+      0
+     ],
+     "scale": 1,
+     "yaw": 100
+    }
+   ],
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "teary",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "nod",
+     "at": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "SISTER?",
+     "pos": [
+      -2.4,
+      -7.6,
+      3.6
+     ],
+     "show": "w2",
+     "color": "#facc15",
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "height": "ground",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "But Leo didn't have a sister.",
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "leo": [
+     1.6,
+     -6.6,
+     -20
+    ],
+    "mia": [
+     -2.6,
+     -7.2,
+     -10,
+     2.8
+    ]
+   },
+   "props": [
+    {
+     "prop": "red_door_frame",
+     "name": "doorway",
+     "pos": [
+      -3.9,
+      -9.85,
+      0
+     ],
+     "scale": 1
+    },
+    {
+     "prop": "red_door",
+     "name": "door",
+     "pos": [
+      -4.3,
+      -9.77,
+      0
+     ],
+     "scale": 1,
+     "yaw": 100
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "shrug",
+     "face": "sus",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -10
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Then Mom ran into the room and started crying.",
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "mom": [
+     9.5,
+     -3.0,
+     90
+    ],
+    "mia": [
+     -2.6,
+     -7.2,
+     -10,
+     2.8
+    ]
+   },
+   "props": [
+    {
+     "prop": "red_door_frame",
+     "name": "doorway",
+     "pos": [
+      -3.9,
+      -9.85,
+      0
+     ],
+     "scale": 1
+    },
+    {
+     "prop": "red_door",
+     "name": "door",
+     "pos": [
+      -4.3,
+      -9.77,
+      0
+     ],
+     "scale": 1,
+     "yaw": 100
+    }
+   ],
+   "do": [
+    {
+     "who": "mom",
+     "do": "run",
+     "to": [
+      4.2,
+      -3.6
+     ],
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "turn",
+     "yaw": 150,
+     "at": "w5"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "teary",
+     "at": "w7"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": -30,
+     "follow": true
+    },
+    {
+     "at": "w7",
+     "on": "mom",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"Mia?\"",
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "mom": [
+     4.2,
+     -3.6,
+     150
+    ],
+    "mia": [
+     -2.6,
+     -7.2,
+     -10,
+     2.8
+    ]
+   },
+   "props": [
+    {
+     "prop": "red_door_frame",
+     "name": "doorway",
+     "pos": [
+      -3.9,
+      -9.85,
+      0
+     ],
+     "scale": 1
+    },
+    {
+     "prop": "red_door",
+     "name": "door",
+     "pos": [
+      -4.3,
+      -9.77,
+      0
+     ],
+     "scale": 1,
+     "yaw": 100
+    }
+   ],
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "face": "teary",
+     "at": 0,
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Mia had disappeared eight years ago, when Leo was only four.",
+   "set": "bedroom",
+   "place": {
+    "mia": [
+     -1.5,
+     -2,
+     10
+    ],
+    "leo": [
+     2.5,
+     -1.5,
+     -20,
+     1.4
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "vanish",
+     "at": "w2"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    }
+   ],
+   "signs": [
+    {
+     "text": "8 YEARS AGO",
+     "pos": [
+      0,
+      -3,
+      7.2
+     ],
+     "show": 0,
+     "color": "#facc15"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w2",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "leo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "four": "little Leo (smaller) beside her"
+   }
+  },
+  {
+   "text": "And when you disappear in this town, everyone forgets you.",
+   "set": "school_front",
+   "place": {
+    "theo": [
+     -1.0,
+     1.0,
+     0
+    ],
+    "zoe": [
+     -5.0,
+     0.5,
+     20
+    ],
+    "kai": [
+     3.5,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "vanish",
+     "at": "w3"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "pose": "shrug",
+     "face": "sus",
+     "at": "w7"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "shrug",
+     "face": "sus",
+     "at": "w7"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w3",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "zoe",
+      "theo",
+      "kai"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "forgets": "the others shrug: who?",
+    "town": "the town's school"
+   }
+  },
+  {
+   "text": "Everyone except your mom.",
+   "set": "dining_room",
+   "look": "dusk",
+   "place": {
+    "mom": [
+     -3.0,
+     0.5,
+     30
+    ]
+   },
+   "props": [
+    {
+     "prop": "shelf_photo",
+     "name": "photo",
+     "pos": [
+      -3.6,
+      -3.0,
+      3.05
+     ],
+     "yaw": 0
+    }
+   ],
+   "do": [
+    {
+     "who": "mom",
+     "do": "hold",
+     "item": "plate",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "teary",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"Why did you disappear?\" Leo asked.",
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "leo": [
+     1.6,
+     -6.6,
+     -20
+    ],
+    "mia": [
+     -2.6,
+     -7.2,
+     -10,
+     2.8
+    ]
+   },
+   "props": [
+    {
+     "prop": "red_door_frame",
+     "name": "doorway",
+     "pos": [
+      -3.9,
+      -9.85,
+      0
+     ],
+     "scale": 1
+    },
+    {
+     "prop": "red_door",
+     "name": "door",
+     "pos": [
+      -4.3,
+      -9.77,
+      0
+     ],
+     "scale": 1,
+     "yaw": 100
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "look",
+     "nod": -25,
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Mia looked at the floor.",
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "mia": [
+     -2.6,
+     -7.2,
+     -10,
+     2.8
+    ]
+   },
+   "props": [
+    {
+     "prop": "red_door_frame",
+     "name": "doorway",
+     "pos": [
+      -3.9,
+      -9.85,
+      0
+     ],
+     "scale": 1
+    },
+    {
+     "prop": "red_door",
+     "name": "door",
+     "pos": [
+      -4.3,
+      -9.77,
+      0
+     ],
+     "scale": 1,
+     "yaw": 100
+    }
+   ],
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "look",
+     "nod": 30,
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "close",
+     "height": "ground",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"Every day, Mom asked me if I was okay.",
+   "set": "dining_room",
+   "place": {
+    "mom": [
+     -2.6,
+     0.5,
+     60
+    ],
+    "mia": [
+     2.4,
+     0.5,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "hips",
+     "face": "worried",
+     "at": "w3"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "OK?",
+     "over": "mom",
+     "show": "w6",
+     "color": "#e2e8f0",
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "And every day, I said yes.\"",
+   "set": "dining_room",
+   "place": {
+    "mom": [
+     -2.6,
+     0.5,
+     60
+    ],
+    "mia": [
+     2.4,
+     0.5,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "grin",
+     "at": "w3"
+    },
+    {
+     "who": "mia",
+     "do": "sink",
+     "to": 0.8,
+     "dur": 0.4,
+     "at": "w5"
+    }
+   ],
+   "signs": [
+    {
+     "text": "YES!",
+     "over": "mia",
+     "show": "w5",
+     "color": "#ef4444",
+     "size": 0.6
+    }
+   ],
+   "sfx": [
+    [
+     "ui_drop",
+     "w5",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Leo looked at his brother.",
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "leo": [
+     1.6,
+     -6.6,
+     -20
+    ],
+    "bro": [
+     5.6,
+     -5.0,
+     -40
+    ]
+   },
+   "props": [
+    {
+     "prop": "red_door_frame",
+     "name": "doorway",
+     "pos": [
+      -3.9,
+      -9.85,
+      0
+     ],
+     "scale": 1
+    },
+    {
+     "prop": "red_door",
+     "name": "door",
+     "pos": [
+      -4.3,
+      -9.77,
+      0
+     ],
+     "scale": 1,
+     "yaw": 100
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "turn",
+     "yaw": -60,
+     "at": "w1"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sus",
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "bro"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"That doesn't sound like a big lie.\"",
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "leo": [
+     1.6,
+     -6.6,
+     -40
+    ],
+    "bro": [
+     5.6,
+     -5.0,
+     -40
+    ]
+   },
+   "props": [
+    {
+     "prop": "red_door_frame",
+     "name": "doorway",
+     "pos": [
+      -3.9,
+      -9.85,
+      0
+     ],
+     "scale": 1
+    },
+    {
+     "prop": "red_door",
+     "name": "door",
+     "pos": [
+      -4.3,
+      -9.77,
+      0
+     ],
+     "scale": 1,
+     "yaw": 100
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "shrug",
+     "face": "sus",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 45
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"It's the worst kind,\" his brother said.",
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "bro": [
+     5.6,
+     -5.0,
+     -40
+    ]
+   },
+   "props": [
+    {
+     "prop": "red_door_frame",
+     "name": "doorway",
+     "pos": [
+      -3.9,
+      -9.85,
+      0
+     ],
+     "scale": 1
+    },
+    {
+     "prop": "red_door",
+     "name": "door",
+     "pos": [
+      -4.3,
+      -9.77,
+      0
+     ],
+     "scale": 1,
+     "yaw": 100
+    }
+   ],
+   "do": [
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "nod",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "bro",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"The kind you tell every single day.\"",
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "bro": [
+     5.6,
+     -5.0,
+     -40
+    ]
+   },
+   "props": [
+    {
+     "prop": "red_door_frame",
+     "name": "doorway",
+     "pos": [
+      -3.9,
+      -9.85,
+      0
+     ],
+     "scale": 1
+    },
+    {
+     "prop": "red_door",
+     "name": "door",
+     "pos": [
+      -4.3,
+      -9.77,
+      0
+     ],
+     "scale": 1,
+     "yaw": 100
+    }
+   ],
+   "do": [
+    {
+     "who": "bro",
+     "do": "pose",
+     "pose": "point",
+     "face": "worried",
+     "at": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "EVERY DAY",
+     "pos": [
+      4.2,
+      -6.6,
+      7.0
+     ],
+     "show": "w4",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "bro",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Mia sank a little lower.",
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "mia": [
+     -2.6,
+     -7.2,
+     -10,
+     2.8
+    ]
+   },
+   "props": [
+    {
+     "prop": "red_door_frame",
+     "name": "doorway",
+     "pos": [
+      -3.9,
+      -9.85,
+      0
+     ],
+     "scale": 1
+    },
+    {
+     "prop": "red_door",
+     "name": "door",
+     "pos": [
+      -4.3,
+      -9.77,
+      0
+     ],
+     "scale": 1,
+     "yaw": 100
+    }
+   ],
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "sink",
+     "to": 3.1,
+     "dur": 0.4,
+     "at": "w1"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_drop",
+     "w1",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "height": "ground",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"If I tell the truth now, Mom will be sad.\"",
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "mia": [
+     -2.6,
+     -7.2,
+     -10,
+     3.1
+    ],
+    "mom": [
+     0.8,
+     -8.8,
+     55
+    ]
+   },
+   "props": [
+    {
+     "prop": "red_door_frame",
+     "name": "doorway",
+     "pos": [
+      -3.9,
+      -9.85,
+      0
+     ],
+     "scale": 1
+    },
+    {
+     "prop": "red_door",
+     "name": "door",
+     "pos": [
+      -4.3,
+      -9.77,
+      0
+     ],
+     "scale": 1,
+     "yaw": 100
+    }
+   ],
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "teary",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "close",
+     "height": "ground",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": [
+      "mia",
+      "mom"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Leo knelt down next to her.",
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "leo": [
+     1.2,
+     -7.0,
+     -30
+    ],
+    "mia": [
+     -2.6,
+     -7.2,
+     -10,
+     3.1
+    ]
+   },
+   "props": [
+    {
+     "prop": "red_door_frame",
+     "name": "doorway",
+     "pos": [
+      -3.9,
+      -9.85,
+      0
+     ],
+     "scale": 1
+    },
+    {
+     "prop": "red_door",
+     "name": "door",
+     "pos": [
+      -4.3,
+      -9.77,
+      0
+     ],
+     "scale": 1,
+     "yaw": 100
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "sink",
+     "to": 1.3,
+     "dur": 0.5,
+     "at": "w1"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "knelt": "he gets down low beside her"
+   }
+  },
+  {
+   "text": "\"Mom's already sad.",
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "leo": [
+     1.2,
+     -7.0,
+     -30,
+     1.3
+    ],
+    "mia": [
+     -2.6,
+     -7.2,
+     -10,
+     3.1
+    ]
+   },
+   "props": [
+    {
+     "prop": "red_door_frame",
+     "name": "doorway",
+     "pos": [
+      -3.9,
+      -9.85,
+      0
+     ],
+     "scale": 1
+    },
+    {
+     "prop": "red_door",
+     "name": "door",
+     "pos": [
+      -4.3,
+      -9.77,
+      0
+     ],
+     "scale": 1,
+     "yaw": 100
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "height": "ground",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "She's been sad for eight years.\"",
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "mom": [
+     0.8,
+     -8.8,
+     55
+    ]
+   },
+   "props": [
+    {
+     "prop": "red_door_frame",
+     "name": "doorway",
+     "pos": [
+      -3.9,
+      -9.85,
+      0
+     ],
+     "scale": 1
+    },
+    {
+     "prop": "red_door",
+     "name": "door",
+     "pos": [
+      -4.3,
+      -9.77,
+      0
+     ],
+     "scale": 1,
+     "yaw": 100
+    }
+   ],
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "teary",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "8 YEARS",
+     "over": "mom",
+     "show": "w4",
+     "color": "#facc15",
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Mia took a deep breath.",
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "mia": [
+     -2.6,
+     -7.2,
+     -10,
+     3.1
+    ]
+   },
+   "props": [
+    {
+     "prop": "red_door_frame",
+     "name": "doorway",
+     "pos": [
+      -3.9,
+      -9.85,
+      0
+     ],
+     "scale": 1
+    },
+    {
+     "prop": "red_door",
+     "name": "door",
+     "pos": [
+      -4.3,
+      -9.77,
+      0
+     ],
+     "scale": 1,
+     "yaw": 100
+    }
+   ],
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "look",
+     "nod": -15,
+     "at": "w2"
+    },
+    {
+     "who": "mia",
+     "do": "nod",
+     "at": "w4"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "close",
+     "height": "ground",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "breath": "she lifts her head and steadies herself"
+   }
+  },
+  {
+   "text": "\"Mom, I wasn't okay.",
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "mia": [
+     -2.6,
+     -7.2,
+     -10,
+     3.1
+    ],
+    "mom": [
+     0.8,
+     -8.8,
+     55
+    ]
+   },
+   "props": [
+    {
+     "prop": "red_door_frame",
+     "name": "doorway",
+     "pos": [
+      -3.9,
+      -9.85,
+      0
+     ],
+     "scale": 1
+    },
+    {
+     "prop": "red_door",
+     "name": "door",
+     "pos": [
+      -4.3,
+      -9.77,
+      0
+     ],
+     "scale": 1,
+     "yaw": 100
+    }
+   ],
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "teary",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "mom"
+     ],
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I was scared and lonely, and I didn't want you to worry.\"",
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "mia": [
+     -2.6,
+     -7.2,
+     -10,
+     3.1
+    ],
+    "mom": [
+     0.8,
+     -8.8,
+     55
+    ]
+   },
+   "props": [
+    {
+     "prop": "red_door_frame",
+     "name": "doorway",
+     "pos": [
+      -3.9,
+      -9.85,
+      0
+     ],
+     "scale": 1
+    },
+    {
+     "prop": "red_door",
+     "name": "door",
+     "pos": [
+      -4.3,
+      -9.77,
+      0
+     ],
+     "scale": 1,
+     "yaw": 100
+    }
+   ],
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "teary",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "teary",
+     "at": "w8"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "close",
+     "height": "ground",
+     "az": 0
+    },
+    {
+     "at": "w8",
+     "on": "mom",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "She grew a little.",
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "mia": [
+     -2.6,
+     -7.2,
+     -10,
+     3.1
+    ]
+   },
+   "props": [
+    {
+     "prop": "red_door_frame",
+     "name": "doorway",
+     "pos": [
+      -3.9,
+      -9.85,
+      0
+     ],
+     "scale": 1
+    },
+    {
+     "prop": "red_door",
+     "name": "door",
+     "pos": [
+      -4.3,
+      -9.77,
+      0
+     ],
+     "scale": 1,
+     "yaw": 100
+    }
+   ],
+   "do": [
+    {
+     "who": "mia",
+     "do": "sink",
+     "to": 2.3,
+     "dur": 0.4,
+     "at": "w1"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "joy",
+     "at": "w1"
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w1",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "height": "ground",
+     "az": 10
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"I missed you every single day.\"",
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "mia": [
+     -2.6,
+     -7.2,
+     -10,
+     2.3
+    ],
+    "mom": [
+     0.8,
+     -8.8,
+     55
+    ]
+   },
+   "props": [
+    {
+     "prop": "red_door_frame",
+     "name": "doorway",
+     "pos": [
+      -3.9,
+      -9.85,
+      0
+     ],
+     "scale": 1
+    },
+    {
+     "prop": "red_door",
+     "name": "door",
+     "pos": [
+      -4.3,
+      -9.77,
+      0
+     ],
+     "scale": 1,
+     "yaw": 100
+    }
+   ],
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "teary",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "close",
+     "height": "ground",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "She grew a little more.",
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "mia": [
+     -2.6,
+     -7.2,
+     -10,
+     2.3
+    ]
+   },
+   "props": [
+    {
+     "prop": "red_door_frame",
+     "name": "doorway",
+     "pos": [
+      -3.9,
+      -9.85,
+      0
+     ],
+     "scale": 1
+    },
+    {
+     "prop": "red_door",
+     "name": "door",
+     "pos": [
+      -4.3,
+      -9.77,
+      0
+     ],
+     "scale": 1,
+     "yaw": 100
+    }
+   ],
+   "do": [
+    {
+     "who": "mia",
+     "do": "sink",
+     "to": 1.6,
+     "dur": 0.4,
+     "at": "w1"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "joy",
+     "at": "w1"
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w1",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "height": "ground",
+     "az": -10
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Then Mom hugged her, and Mia shot up to full size.",
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "mom": [
+     -0.2,
+     -7.2,
+     60
+    ],
+    "mia": [
+     -2.6,
+     -7.2,
+     -60,
+     1.6
+    ]
+   },
+   "props": [
+    {
+     "prop": "red_door_frame",
+     "name": "doorway",
+     "pos": [
+      -3.9,
+      -9.85,
+      0
+     ],
+     "scale": 1
+    },
+    {
+     "prop": "red_door",
+     "name": "door",
+     "pos": [
+      -4.3,
+      -9.77,
+      0
+     ],
+     "scale": 1,
+     "yaw": 100
+    }
+   ],
+   "do": [
+    {
+     "who": "mia",
+     "do": "pop",
+     "at": "w2"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "joy",
+     "at": "w2"
+    },
+    {
+     "who": "mom",
+     "do": "hug",
+     "to": "mia",
+     "at": "w3",
+     "face": "teary"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w2",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The whole house shook.",
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "leo": [
+     4.6,
+     -5.6,
+     -20
+    ],
+    "bro": [
+     8.4,
+     -4.8,
+     -30
+    ],
+    "mom": [
+     0.2,
+     -6.6,
+     10
+    ],
+    "mia": [
+     -3.0,
+     -6.8,
+     10
+    ]
+   },
+   "props": [
+    {
+     "prop": "red_door_frame",
+     "name": "doorway",
+     "pos": [
+      -3.9,
+      -9.85,
+      0
+     ],
+     "scale": 1
+    },
+    {
+     "prop": "red_door",
+     "name": "door",
+     "pos": [
+      -4.3,
+      -9.77,
+      0
+     ],
+     "scale": 1,
+     "yaw": 100
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "leo",
+     "do": "hop",
+     "at": "w2"
+    },
+    {
+     "who": "bro",
+     "do": "hop",
+     "at": "w2+0.1"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w1",
+     0.9
+    ],
+    [
+     "thud",
+     "w3",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "bro",
+      "mom",
+      "mia"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": -15,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "shook": "booming thuds, everyone jolts"
+   }
+  },
+  {
+   "text": "Photos of Mia appeared on every shelf.",
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "mia": [
+     -1.6,
+     -5.6,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "red_door_frame",
+     "name": "doorway",
+     "pos": [
+      -3.9,
+      -9.85,
+      0
+     ],
+     "scale": 1
+    },
+    {
+     "prop": "red_door",
+     "name": "door",
+     "pos": [
+      -4.3,
+      -9.77,
+      0
+     ],
+     "scale": 1,
+     "yaw": 100
+    },
+    {
+     "prop": "shelf_photo",
+     "name": "photos",
+     "pos": [
+      -7.0,
+      -9.4,
+      4.6
+     ],
+     "show": "w4",
+     "scale": 1.0
+    },
+    {
+     "prop": "shelf_photo",
+     "name": "photo2",
+     "pos": [
+      3.3,
+      -9.4,
+      4.6
+     ],
+     "show": "w4+0.2",
+     "scale": 0.9
+    },
+    {
+     "prop": "shelf_photo",
+     "name": "photo3",
+     "pos": [
+      -7.0,
+      -9.4,
+      2.6
+     ],
+     "show": "w4+0.4",
+     "scale": 1.0
+    }
+   ],
+   "do": [
+    {
+     "who": "mia",
+     "do": "point",
+     "xy": [
+      -7.0,
+      -9.4
+     ],
+     "face": "joy",
+     "at": "w4"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w4",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "prop:photos",
+      "prop:photo2"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Her old bike leaned against the wall.",
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "mia": [
+     -1.6,
+     -5.6,
+     30
+    ]
+   },
+   "props": [
+    {
+     "prop": "red_door_frame",
+     "name": "doorway",
+     "pos": [
+      -3.9,
+      -9.85,
+      0
+     ],
+     "scale": 1
+    },
+    {
+     "prop": "red_door",
+     "name": "door",
+     "pos": [
+      -4.3,
+      -9.77,
+      0
+     ],
+     "scale": 1,
+     "yaw": 100
+    },
+    {
+     "prop": "shelf_photo",
+     "name": "photos",
+     "pos": [
+      -7.0,
+      -9.4,
+      4.6
+     ],
+     "show": 0,
+     "scale": 1.0
+    },
+    {
+     "prop": "shelf_photo",
+     "name": "photo2",
+     "pos": [
+      3.3,
+      -9.4,
+      4.6
+     ],
+     "show": 0,
+     "scale": 0.9
+    },
+    {
+     "prop": "shelf_photo",
+     "name": "photo3",
+     "pos": [
+      -7.0,
+      -9.4,
+      2.6
+     ],
+     "show": 0,
+     "scale": 1.0
+    },
+    {
+     "prop": "bike",
+     "name": "bike",
+     "pos": [
+      -0.8,
+      -9.0,
+      0
+     ],
+     "yaw": 90,
+     "show": "w2"
+    }
+   ],
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w2",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "prop:bike",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "wall": "the bedroom wall behind the bike"
+   }
+  },
+  {
+   "text": "And Leo remembered everything.",
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "leo": [
+     3.6,
+     -5.4,
+     -20
+    ]
+   },
+   "props": [
+    {
+     "prop": "red_door_frame",
+     "name": "doorway",
+     "pos": [
+      -3.9,
+      -9.85,
+      0
+     ],
+     "scale": 1
+    },
+    {
+     "prop": "red_door",
+     "name": "door",
+     "pos": [
+      -4.3,
+      -9.77,
+      0
+     ],
+     "scale": 1,
+     "yaw": 100
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "flash",
+     "color": "#ffffff",
+     "peak": 0.5,
+     "at": "w3"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "teary",
+     "at": "w3"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w3",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Birthday cakes.",
+   "set": "dining_room",
+   "place": {
+    "mia": [
+     -2.8,
+     0.5,
+     10
+    ],
+    "leo": [
+     2.8,
+     0.5,
+     -10,
+     1.4
+    ]
+   },
+   "props": [
+    {
+     "prop": "cake",
+     "name": "cake",
+     "on": "dining_table",
+     "x": 0
+    }
+   ],
+   "do": [
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.1,
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "prop:cake",
+      "leo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Bike rides.",
+   "set": "park",
+   "place": {
+    "mia": [
+     -8,
+     1,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "ride",
+     "to": [
+      6,
+      1
+     ],
+     "until": "w1+0.5",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "wide",
+     "height": "chest",
+     "az": -30,
+     "follow": true
+    }
+   ],
+   "life": [
+    1,
+    1
+   ]
+  },
+  {
+   "text": "His big sister holding his hand on the first day of school.",
+   "set": "school_front",
+   "place": {
+    "mia": [
+     -2.2,
+     1.0,
+     20
+    ],
+    "leo": [
+     1.8,
+     1.2,
+     -20,
+     1.4
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "hold_forward",
+     "face": "happy",
+     "at": "w1",
+     "keep": true
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "happy",
+     "at": "w6"
+    }
+   ],
+   "signs": [
+    {
+     "text": "FIRST DAY",
+     "pos": [
+      0,
+      -3,
+      7.2
+     ],
+     "show": "w7",
+     "color": "#facc15"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "leo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "not_shown": {
+    "hand": "she reaches out to hold little Leo's hand"
+   }
+  },
+  {
+   "text": "That night, Mom set four plates on the table.",
+   "set": "dining_room",
+   "look": "dusk",
+   "place": {
+    "mom": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "plate",
+     "name": "plates",
+     "on": "dining_table",
+     "x": -6.0,
+     "show": "w4+0.0"
+    },
+    {
+     "prop": "plate",
+     "name": "plate1",
+     "on": "dining_table",
+     "x": -2.0,
+     "show": "w4+0.2"
+    },
+    {
+     "prop": "plate",
+     "name": "plate2",
+     "on": "dining_table",
+     "x": 2.0,
+     "show": "w4+0.5"
+    },
+    {
+     "prop": "plate",
+     "name": "plate3",
+     "on": "dining_table",
+     "x": 6.0,
+     "show": "w4+0.8"
+    }
+   ],
+   "do": [
+    {
+     "who": "mom",
+     "do": "hold",
+     "item": "plate",
+     "until": "w4",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w4",
+     0.4
+    ],
+    [
+     "ui_pop",
+     "w4+0.5",
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "prop:plates",
+      "prop:plate3"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": [
+      "prop:plates",
+      "prop:plate1"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Nobody's plate was empty.",
+   "set": "dining_room",
+   "look": "dusk",
+   "place": {
+    "mom": [
+     -6.0,
+     -1.6,
+     0
+    ],
+    "leo": [
+     -2.0,
+     -1.6,
+     0
+    ],
+    "mia": [
+     2.0,
+     -1.6,
+     0
+    ],
+    "bro": [
+     6.0,
+     -1.6,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "plate",
+     "name": "plates",
+     "on": "dining_table",
+     "x": -6.0,
+     "show": 0
+    },
+    {
+     "prop": "plate",
+     "name": "plate1",
+     "on": "dining_table",
+     "x": -2.0,
+     "show": 0
+    },
+    {
+     "prop": "plate",
+     "name": "plate2",
+     "on": "dining_table",
+     "x": 2.0,
+     "show": 0
+    },
+    {
+     "prop": "plate",
+     "name": "plate3",
+     "on": "dining_table",
+     "x": 6.0,
+     "show": 0
+    },
+    {
+     "prop": "burger",
+     "name": "food",
+     "on": "dining_table",
+     "x": -6.0
+    },
+    {
+     "prop": "burger",
+     "name": "food1",
+     "on": "dining_table",
+     "x": -2.0
+    },
+    {
+     "prop": "burger",
+     "name": "food2",
+     "on": "dining_table",
+     "x": 2.0
+    },
+    {
+     "prop": "burger",
+     "name": "food3",
+     "on": "dining_table",
+     "x": 6.0
+    }
+   ],
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "wave",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "bro",
+      "prop:plates"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "empty": "every plate has food on it"
+   }
+  },
+  {
+   "text": "But when Leo looked up, Mom was getting shorter.",
+   "set": "dining_room",
+   "look": "dusk",
+   "place": {
+    "leo": [
+     3.2,
+     0.5,
+     -60
+    ],
+    "mom": [
+     -2.6,
+     0.5,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "look",
+     "nod": -20,
+     "turn": 0,
+     "at": "w3"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": "w4"
+    },
+    {
+     "who": "mom",
+     "do": "sink",
+     "to": 1.4,
+     "dur": 1.6,
+     "at": "w5"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "worried",
+     "at": "w5"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_drop",
+     "w6",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "mom",
+     "size": "medium",
+     "height": "ground",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Her head was below the door handle.",
+   "set": "dining_room",
+   "look": "dusk",
+   "place": {
+    "mom": [
+     -2.6,
+     0.5,
+     40,
+     1.4
+    ]
+   },
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -6.4,
+      2.2,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "do": [
+    {
+     "who": "mom",
+     "do": "sink",
+     "to": 2.6,
+     "dur": 1.0,
+     "at": "w1"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "terror",
+     "at": "w1"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_drop",
+     "w1",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "prop:door"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "handle": "her head sinks below the middle of the door"
+   }
+  },
+  {
+   "text": "\"Mom,\" Leo whispered.",
+   "set": "dining_room",
+   "look": "dusk",
+   "place": {
+    "leo": [
+     3.2,
+     0.5,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "whispered": "a quiet close-up"
+   }
+  },
+  {
+   "text": "\"What did you lie about?\"",
+   "set": "dining_room",
+   "look": "dusk",
+   "place": {
+    "leo": [
+     3.2,
+     0.5,
+     -40
+    ],
+    "mom": [
+     -2.6,
+     0.5,
+     40,
+     2.6
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "look",
+     "nod": -20,
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "mom"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Mom looked at the tiny red door and said, \"Everything.\"",
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "mom": [
+     -1.6,
+     -6.4,
+     146,
+     2.6
+    ]
+   },
+   "props": [
+    {
+     "prop": "red_door_frame",
+     "name": "door",
+     "pos": [
+      -3.9,
+      -9.85,
+      0
+     ],
+     "scale": 1
+    },
+    {
+     "prop": "red_door",
+     "name": "leaf",
+     "pos": [
+      -4.3,
+      -9.77,
+      0
+     ],
+     "scale": 1,
+     "yaw": 100
+    },
+    {
+     "prop": "red_eyes",
+     "name": "eyes",
+     "pos": [
+      -3.9,
+      -9.9,
+      0.62
+     ],
+     "scale": 0.17,
+     "show": "w6"
+    }
+   ],
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "turn",
+     "yaw": 200,
+     "at": "w1"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "teary",
+     "at": "w6"
+    }
+   ],
+   "signs": [
+    {
+     "text": "EVERYTHING",
+     "pos": [
+      -1.6,
+      -7.4,
+      4.2
+     ],
+     "show": "w9",
+     "color": "#ef4444",
+     "size": 0.6
+    }
+   ],
+   "sfx": [
+    [
+     "ui_glitch",
+     "w9",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "prop:door"
+     ],
+     "size": "medium",
+     "height": "ground",
+     "az": 70
+    },
+    {
+     "at": "w4",
+     "on": "prop:door",
+     "size": "close",
+     "height": "ground",
+     "az": -20,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Subscribe for part 4.",
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "mom": [
+     -2.2,
+     -5.4,
+     20,
+     2.6
+    ],
+    "leo": [
+     1.8,
+     -7.6,
+     20
+    ]
+   },
+   "props": [
+    {
+     "prop": "red_door_frame",
+     "name": "doorway",
+     "pos": [
+      -3.9,
+      -9.85,
+      0
+     ],
+     "scale": 1
+    },
+    {
+     "prop": "red_door",
+     "name": "door",
+     "pos": [
+      -4.3,
+      -9.77,
+      0
+     ],
+     "scale": 1,
+     "yaw": 100
+    },
+    {
+     "prop": "red_eyes",
+     "name": "eyes",
+     "pos": [
+      -3.9,
+      -9.9,
+      0.62
+     ],
+     "scale": 0.17
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "cover",
+     "face": "terror",
+     "at": 0,
+     "keep": true
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.3,
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "mom",
+      "prop:doorway"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  }
+ ],
+ "belly": false
+}
