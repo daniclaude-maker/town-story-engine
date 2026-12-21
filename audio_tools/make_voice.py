@@ -44,14 +44,27 @@ KOKORO_FILES = {
 EDGE_PITCH = "+0Hz"     # set per clip from voice.json "pitch" (e.g. "+15Hz" = higher)
 
 
-def edge(text, voice, speed, out_dir):
+def edge(text, voice, speed, out_dir, tries=5):
+    """Microsoft's service fails now and then (empty file, dropped connection): retry a few times before giving up,
+    so the clip keeps the voice that was picked instead of falling back to a different one."""
+    import time
     import edge_tts
     rate = "%+d%%" % round((speed - 1.0) * 100)
     path = os.path.join(out_dir, "vo_raw.mp3")
-    asyncio.run(edge_tts.Communicate(text, voice, rate=rate, pitch=EDGE_PITCH).save(path))
-    if os.path.getsize(path) < 2000:
-        raise RuntimeError("Microsoft sent back an empty voice file")
-    return path
+    for k in range(tries):
+        try:
+            asyncio.run(edge_tts.Communicate(text, voice, rate=rate, pitch=EDGE_PITCH).save(path))
+            if os.path.getsize(path) >= 2000:
+                return path
+            err = "Microsoft sent back an empty voice file"
+        except Exception as e:  # noqa: BLE001
+            err = str(e) or type(e).__name__
+        if os.path.exists(path):
+            os.remove(path)
+        if k + 1 < tries:
+            print("the Microsoft voice hiccuped (%s), trying again..." % err)
+            time.sleep(2 * (k + 1))
+    raise RuntimeError(err)
 
 
 def kokoro_ready():

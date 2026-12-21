@@ -59,11 +59,58 @@ def grade(rgb, p):
     return np.clip(x, 0, 1)
 
 
+_LW = np.array([0.2126, 0.7152, 0.0722], np.float32)
+
+
+def grade_bgr(bgr, p, band=48):
+    """Same maths as grade(), on a uint8 BGR frame (cv2 layout) -> uint8 BGR, about 2x faster on many threads.
+    Only the clarity blur needs the whole frame; everything else runs in strips of `band` rows, so the temporary
+    arrays stay in the CPU cache instead of streaming ~15 full-frame float copies through memory."""
+    if isinstance(p, str):
+        p = PRESETS[p]
+    H, W = bgr.shape[:2]
+    f = bgr.astype(np.float32)
+    f *= 1.0 / 255
+    Lf = f @ _LW[::-1].copy()                                        # luminance (f is BGR)
+    blur = cv2.GaussianBlur(Lf, (0, 0), p["clarity_sigma"] * W)
+    out = np.empty_like(bgr)
+    c, cl, bk, gm = p["contrast"], p["clarity"], p["black"], p.get("gamma", 1.0)
+    for y0 in range(0, H, band):
+        x = f[y0:y0 + band][..., ::-1]                               # RGB view of the strip
+        L, bl = Lf[y0:y0 + band], blur[y0:y0 + band]
+        Ln = np.clip(L + cl * (L - bl) * (1 - np.abs(2 * L - 1)), 0, 1)
+        x = x * ((Ln + 1e-4) / (L + 1e-4))[..., None]                # 1. clarity
+        s = x * x * (3 - 2 * x)                                      # 2. contrast + black point + gamma
+        x += c * (s - x)
+        x -= bk
+        x *= 1 / (1 - bk)
+        np.clip(x, 0, 1, out=x)
+        if gm != 1.0:
+            np.power(x, gm, out=x)
+        L2 = (x @ _LW)[..., None]                                    # 3. vibrance + saturation
+        mx, mn = x.max(2, keepdims=True), x.min(2, keepdims=True)
+        sat = (mx - mn) / (mx + 1e-4)
+        green = np.clip((x[..., 1:2] - np.maximum(x[..., 0:1], x[..., 2:3])) * 4, 0, 1)
+        k = p["sat"] * (1 + p["vibrance"] * 4 * sat * (1 - sat)) - p["green_damp"] * green
+        x = L2 + (x - L2) * k
+        x[..., 0:1] += p["green_warm"] * green * x[..., 1:2]
+        r, g, b = x[..., 0], x[..., 1], x[..., 2]                    # 4. warmth, shadow cool
+        sky = np.clip((b - np.maximum(r, g)) * 5, 0, 1)
+        w = p["warm"] * (1 - sky) * np.clip(L2[..., 0] * 2, 0, 1)
+        x[..., 0] = r * (1 + w)
+        x[..., 2] = b * (1 - w)
+        if p["shadow_cool"]:
+            x[..., 2] += p["shadow_cool"] * np.clip(1 - L2[..., 0] * 3, 0, 1)
+        np.clip(x, 0, 1, out=x)
+        x *= 255
+        x += 0.5
+        out[y0:y0 + band] = x[..., ::-1]
+    return out
+
+
 def _one(job):
     src, dst, preset = job
-    im = cv2.imread(src, cv2.IMREAD_COLOR)[..., ::-1].astype(np.float32) / 255
-    out = grade(im, PRESETS[preset])
-    cv2.imwrite(dst, (out[..., ::-1] * 255 + 0.5).astype(np.uint8))
+    cv2.imwrite(dst, grade_bgr(cv2.imread(src, cv2.IMREAD_COLOR), PRESETS[preset]))
 
 
 def grade_files(pairs, preset="vivid", jobs=None):

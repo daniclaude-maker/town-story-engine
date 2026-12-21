@@ -16,6 +16,8 @@ import glob
 import math
 import os
 import subprocess
+import threading
+from collections import OrderedDict
 
 import cv2
 import numpy as np
@@ -200,24 +202,96 @@ def captions(fdir, data):
         img.convert("RGB").save(f)
 
 
-def sheet(fdir, out, fps, per=None, cols=6, w=180):
-    files = sorted(glob.glob(os.path.join(fdir, "*.png")))
-    per = per or fps
-    for s in range(0, len(files), per):
-        chunk = files[s:s + per]
+def thumb(im, w):
+    """Contact-sheet tile picture: BGR frame -> w px wide."""
+    return cv2.resize(im, (w, int(im.shape[0] * w / im.shape[1])), interpolation=cv2.INTER_AREA)
+
+
+def sheet_from(items, out, fps, per, cols=6, start=1):
+    """items: [(frame number, BGR thumbnail)] in order -> sheet_NN.jpg files, `per` frames each."""
+    for s in range(0, len(items), per):
         tiles = []
-        for f in chunk:
-            im = cv2.imread(f)
-            h = int(im.shape[0] * w / im.shape[1])
-            im = cv2.resize(im, (w, h), interpolation=cv2.INTER_AREA)
-            n = int(os.path.basename(f)[:-4])
+        for n, im in items[s:s + per]:
+            w = im.shape[1]
             bar = np.zeros((14, w, 3), np.uint8)
             cv2.putText(bar, "%d %.2fs" % (n, (n - 1) / fps), (2, 11), cv2.FONT_HERSHEY_PLAIN, 0.8, (80, 255, 255), 1)
             tiles.append(np.vstack([bar, im]))
         while len(tiles) % cols:
             tiles.append(np.zeros_like(tiles[0]))
         rows = [np.hstack(tiles[i:i + cols]) for i in range(0, len(tiles), cols)]
-        cv2.imwrite(os.path.join(out, "sheet_%02d.jpg" % (s // per + 1)), np.vstack(rows), [cv2.IMWRITE_JPEG_QUALITY, 85])
+        cv2.imwrite(os.path.join(out, "sheet_%02d.jpg" % (s // per + start)), np.vstack(rows),
+                    [cv2.IMWRITE_JPEG_QUALITY, 85])
+
+
+def sheet(fdir, out, fps, per=None, cols=6, w=180):
+    files = sorted(glob.glob(os.path.join(fdir, "*.png")))
+    sheet_from([(int(os.path.basename(f)[:-4]), thumb(cv2.imread(f), w)) for f in files], out, fps, per or fps, cols)
+
+
+# ------------------------------------------------------------------ in-memory burn (story_render's fast path)
+# Same look as captions() above, but for numpy BGR frames already in memory: no PNG read/write, and each caption
+# picture (a word at one pop-in scale) is drawn once and reused on every frame that shows it.
+_layers = OrderedDict()
+_layer_lock = threading.Lock()
+
+
+def _pop_scale(style, t0, t):
+    if not STYLES.get(style, STYLES["title"]).get("pop"):
+        return 1.0
+    k = (t - t0) * 30.0
+    if k >= 3:
+        return 1.0
+    u = min(1.0, max(0.0, k / 3.0))
+    return 0.78 + 0.22 * (1 - (1 - u) ** 2)
+
+
+def _caption_layer(W, H, live, t, fps):
+    """-> (x0, y0, bgr float32 premultiplied, alpha float32 HxWx1) for the captions live at t, or None."""
+    key = (W, H, tuple((c[2], c[3], round(_pop_scale(c[3], c[0], t), 5)) for c in live))
+    with _layer_lock:
+        if key in _layers:
+            _layers.move_to_end(key)
+            return _layers[key]
+        canvas = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        _draw_caps(canvas, live, t, fps)
+        box = canvas.getchannel("A").getbbox()
+        lay = None
+        if box:
+            a = np.asarray(canvas.crop(box), np.float32) / 255.0
+            alpha = a[..., 3:4]
+            lay = (box[0], box[1], np.ascontiguousarray(a[..., 2::-1] * 255.0 * alpha), alpha)
+        _layers[key] = lay
+        while len(_layers) > 48:
+            _layers.popitem(last=False)
+        return lay
+
+
+def burn_flash(bgr, effects, t):
+    """Flash effects (kind "flash") at video time t, blended over the frame like captions() does."""
+    fa, col = _flash_alpha([e for e in effects or [] if e.get("kind") == "flash"], t)
+    if fa <= 0:
+        return bgr
+    a = min(1.0, fa)
+    solid = np.empty_like(bgr)
+    solid[:] = col[::-1]
+    return cv2.addWeighted(bgr, 1.0 - a, solid, a, 0.0)
+
+
+def burn_captions(bgr, caps, t, fps):
+    """Captions [(t0, t1, text, style)] live at t, drawn onto a BGR frame (in place)."""
+    live = [c for c in caps or [] if c[0] <= t + 1e-6 < c[1]]
+    if not live:
+        return bgr
+    H, W = bgr.shape[:2]
+    lay = _caption_layer(W, H, live, t, fps)
+    if lay is None:
+        return bgr
+    x0, y0, pre, alpha = lay
+    h, w = alpha.shape[:2]
+    h, w = min(h, H - y0), min(w, W - x0)
+    roi = bgr[y0:y0 + h, x0:x0 + w]
+    roi[:] = (pre[:h, :w] + roi.astype(np.float32) * (1.0 - alpha[:h, :w]) + 0.5).astype(np.uint8)
+    return bgr
 
 
 def encode(fdir, mp4, fps):

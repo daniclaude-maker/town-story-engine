@@ -88,14 +88,17 @@ You can offer the preview to the user too: `bounce/clips/<name>/out.mp4` (small,
 
 ## 7. Final
 
-Tell the user: "Now drawing the full-quality video. This is the slow part: roughly 5-30 minutes depending on the
-length and your computer. I'll tell you when it's done."
+Tell the user: "Now drawing the full-quality video. This is the slow part: roughly 3-15 minutes depending on the
+length and your computer. I'll tell you when it's done." (If a final was already made and only a few beats changed,
+it only redraws those: usually under a minute.)
 
 ```
 python make_video.py final <name>
 ```
 
-Run it in the background if you can. If the computer struggles, set `"render_jobs": 1` in settings.json.
+Run it in the background if you can. It prints each segment as it finishes with the time left. If the computer
+struggles, set `"render_jobs": 1` in settings.json. When it's done it checks the file itself (`check: ... OK`) and, for
+files over 30 MB, makes `<name>_small.mp4` for sending to a phone. `--force` redraws every segment.
 
 ## 8. Done!
 

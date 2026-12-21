@@ -11,6 +11,8 @@
                                                                 camera (back of head, blocked, tiny, edge, inside)
     python make_video.py preview <name>                         540x960 render + contact sheets (fast)
     python make_video.py final <name>                           1080x1920 final -> bounce/clips/<name>/out.mp4
+                                                                preview/final only redraw the beats that changed since
+                                                                the last run of the same kind (--force redraws all)
     python make_video.py cast                                   list the characters you can use
     python make_video.py demo [--final]                         make the built-in test video (checks everything works)
     python make_video.py post <name>                            redo grade / captions / sound mix only
@@ -81,8 +83,10 @@ def cmd_voice(a):
     have = glob.glob(os.path.join(d, "audio", "vo_raw.*"))
     if not have or a.redo:
         make_voice(d)
+    vj = os.path.join(d, "voice.json")          # per-clip timing taste: longer comedy pauses, faster delivery
+    v = json.load(open(vj, encoding="utf8")) if os.path.exists(vj) else {}
     subprocess.run([sys.executable, os.path.join(B, "tools", "vo_prep.py"), d, os.path.join(d, "script.txt"),
-                    str(a.target)], check=True)
+                    str(a.target), str(v.get("max_pause", 0.22)), str(v.get("tempo", 1.0))], check=True)
 
 
 def cmd_dub(a):
@@ -187,9 +191,37 @@ def cmd_check(a):
     print("\n%d problem(s)" % bad)
 
 
+PREVIEW = ["--res", "540x960", "--samples", "8", "--cache", "segs_preview"]
+
+
 def _render(a, extra):
     d = clip_dir(a.name)
     subprocess.run([sys.executable, os.path.join(B, "tools", "story_render.py"), d] + extra, check=True)
+
+
+def _probe(mp4):
+    r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=codec_type,width,height:format=duration",
+                        "-of", "json", mp4], capture_output=True, text=True)
+    return json.loads(r.stdout or "{}")
+
+
+def _finish(d, name, phone_mb=30):
+    """Check the finished video (size, sound, length) and make a small copy for sending to a phone."""
+    out = os.path.join(d, "out.mp4")
+    info = _probe(out)
+    st = info.get("streams", [])
+    v = next((x for x in st if x.get("codec_type") == "video"), {})
+    has_audio = any(x.get("codec_type") == "audio" for x in st)
+    dur = float(info.get("format", {}).get("duration", 0))
+    mb = os.path.getsize(out) / 1e6
+    ok = v.get("width") == 1080 and v.get("height") == 1920 and has_audio and dur > 0
+    print("check: %sx%s, %s, %.1f s, %.0f MB -> %s" % (v.get("width"), v.get("height"),
+          "with sound" if has_audio else "NO SOUND", dur, mb, "OK" if ok else "PROBLEM"))
+    if mb > phone_mb:
+        small = os.path.join(d, name + "_small.mp4")
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", out, "-c:v", "libx264", "-crf", "25", "-preset", "slow",
+                        "-c:a", "copy", "-movflags", "+faststart", small], check=True)
+        print("phone copy (%.0f MB, for sending): %s" % (os.path.getsize(small) / 1e6, small))
 
 
 def cmd_demo(a):
@@ -210,7 +242,7 @@ def cmd_demo(a):
     if a.final:
         _render(a, ["--res", "1080x1920", "--samples", "24", "--quality", "final", "--jobs", a.jobs])
     else:
-        _render(a, ["--res", "540x960", "--samples", "8", "--jobs", "4"])
+        _render(a, PREVIEW + ["--jobs", a.jobs])
     print()
     print("YOUR TEST VIDEO IS READY: " + os.path.join(d, "out.mp4"))
 
@@ -239,6 +271,7 @@ def main():
     ap.add_argument("--jobs", default=None)
     ap.add_argument("--redo", action="store_true", help="voice: make a new voice even if one exists")
     ap.add_argument("--final", action="store_true", help="demo: full quality 1080x1920")
+    ap.add_argument("--force", action="store_true", help="preview/final: redraw every segment, even unchanged ones")
     a = ap.parse_args()
     if a.cmd == "cast":
         return cmd_cast()
@@ -257,10 +290,12 @@ def main():
     elif a.cmd == "check":
         cmd_check(a)
     elif a.cmd == "preview":
-        _render(a, ["--res", "540x960", "--samples", "8", "--jobs", "4"])
+        _render(a, PREVIEW + ["--jobs", a.jobs] + (["--force"] if a.force else []))
         subprocess.run([sys.executable, os.path.join(B, "tools", "frame_qc.py"), clip_dir(a.name)])
     elif a.cmd == "final":
-        _render(a, ["--res", "1080x1920", "--samples", "24", "--quality", "final", "--jobs", a.jobs])
+        _render(a, ["--res", "1080x1920", "--samples", "24", "--quality", "final", "--jobs", a.jobs]
+                + (["--force"] if a.force else []))
+        _finish(clip_dir(a.name), a.name)
     elif a.cmd == "dub":
         cmd_dub(a)
     elif a.cmd == "post":

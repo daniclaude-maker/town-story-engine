@@ -7,12 +7,33 @@ import sys
 from PIL import Image, ImageStat
 
 
-def scan(clip, step=6, fps=24):
+def _frames(clip, step):
+    """Every `step`-th finished frame as a PIL image: from out.mp4 (the fast renderer keeps no frame PNGs), or from
+    <clip>/frames when there is no video yet."""
+    mp4 = os.path.join(clip, "out.mp4")
+    if os.path.exists(mp4):
+        import cv2
+        cap = cv2.VideoCapture(mp4)
+        k = 0
+        while True:
+            if not cap.grab():
+                break
+            if k % step == 0:
+                ok, im = cap.retrieve()
+                if ok:
+                    yield k, Image.fromarray(im[..., ::-1])
+            k += 1
+        return
     fd = os.path.join(clip, "frames")
     files = sorted(os.listdir(fd))
-    bad = []
     for i in range(0, len(files), step):
-        im = Image.open(os.path.join(fd, files[i])).convert("L").resize((54, 96))
+        yield i, Image.open(os.path.join(fd, files[i]))
+
+
+def scan(clip, step=6, fps=24):
+    bad = []
+    for i, frame in _frames(clip, step):
+        im = frame.convert("L").resize((54, 96))
         top = im.crop((0, 0, 54, 70))                  # above the caption band
         sd = ImageStat.Stat(top).stddev[0]
         if sd < 9.0:

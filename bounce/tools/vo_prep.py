@@ -1,6 +1,9 @@
 """Prepare an external voiceover: tighten pauses, speed to a target length, force-align every word.
 
-    python bounce/tools/vo_prep.py <clip_dir> <script.txt> [target_seconds=89] [max_pause=0.22]
+    python bounce/tools/vo_prep.py <clip_dir> <script.txt> [target_seconds=89] [max_pause=0.22] [tempo=1.0]
+
+tempo: speed the voice up at least this much (e.g. 1.15) even when it is already shorter than the target.
+make_video.py voice passes max_pause and tempo from the clip's voice.json ("max_pause": 0.55, "tempo": 1.15).
 
 Reads <clip_dir>/audio/vo_raw.(mp3|wav). Writes <clip_dir>/audio/vo.wav (48 kHz mono) and
 <clip_dir>/timings.json = {"words": [...], "times": [[start, end], ...]}.
@@ -20,6 +23,7 @@ import narrate as N  # noqa: E402
 clip, script = sys.argv[1], sys.argv[2]
 target = float(sys.argv[3]) if len(sys.argv) > 3 else 89.0
 maxp = float(sys.argv[4]) if len(sys.argv) > 4 else 0.22
+tempo = float(sys.argv[5]) if len(sys.argv) > 5 else 1.0
 A = os.path.join(clip, "audio")
 raw = [os.path.join(A, f) for f in os.listdir(A) if f.startswith("vo_raw")][0]
 SR = N.SR
@@ -43,7 +47,7 @@ def write(path, a, sr):
 a = read(raw, SR)
 a = N.tidy(a, SR, maxp)
 d0 = len(a) / SR
-speed = min(1.25, max(1.0, d0 / target))
+speed = min(1.25, max(1.0, tempo, d0 / target))
 tight = os.path.join(A, "_tight.wav")
 write(tight, a, SR)
 out48 = os.path.join(A, "vo.wav")
@@ -54,9 +58,9 @@ dur = len(a) / SR
 toks = open(script, encoding="utf8").read().split()
 align = N.aligner()
 T = align(a, toks)
+miss = sum(1 for x in T if x is None)
 T = N.fill(T, toks, dur)
 json.dump(dict(words=toks, times=[[round(s, 3), round(e, 3)] for s, e in T], duration=round(dur, 3)),
           open(os.path.join(clip, "timings.json"), "w"), indent=0)
-miss = sum(1 for x in align(a, toks) if x is None)
 print("raw %.1fs  tidy %.1fs  speed %.3f  final %.1fs  words %d  unaligned %d" % (
     len(read(raw, SR)) / SR, d0, speed, dur, len(toks), miss))

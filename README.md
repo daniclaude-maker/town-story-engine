@@ -68,8 +68,9 @@ cookie, don't give it: that's how accounts get stolen.
 
 - Windows 10/11 or a Mac (Linux works too). Tested on Windows 11.
 - About 3 GB free space (Blender + this folder + renders).
-- Any normal computer works; a graphics card makes rendering faster. A 60-second video takes roughly 5-30 minutes
-  to render in full quality, depending on the computer.
+- Any normal computer works; a graphics card makes rendering faster. A 60-second video takes roughly 3-15 minutes
+  to render in full quality the first time, depending on the computer. After that, a fix only redraws the parts
+  that changed, which usually takes under a minute.
 - Internet for the free voice (or use the offline Kokoro voice).
 
 ## For the curious: doing it by hand

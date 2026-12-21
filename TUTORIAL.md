@@ -110,8 +110,8 @@ Claude does everything itself and tells you what it's doing:
 3. Makes the narrator voice.
 4. Checks for problems (people overlapping, faces hidden...) and fixes them.
 5. Makes a quick preview and looks at it.
-6. Draws the full-quality video. **This is the slow part: about 5-30 minutes** depending on the length and your
-   computer.
+6. Draws the full-quality video. **This is the slow part: about 3-15 minutes** depending on the length and your
+   computer. If you ask for a change afterwards, only the changed part is redrawn, so that is much quicker.
 
 Keep clicking **Allow** when it asks.
 

@@ -24,21 +24,19 @@ Python pipeline). Read CLAUDE.md and bounce/STORY_PIPELINE.md first. I'm a begin
 4. Stage plan.json: cast, and per beat: set, place, do (verbs), shots, props, signs, sfx, life, not_shown.
 5. python make_video.py check <name>   -> fix until "0 problem(s)". Waivers (not_shown) are shown to me.
 6. python make_video.py preview <name>  -> LOOK at bounce/clips/<name>/sheet_NN.jpg (one per 3 s), fix what reads badly.
-7. python make_video.py final <name>    (background, ~10-20 min) -> bounce/clips/<name>/out.mp4
-8. Verify with ffprobe (1080x1920, audio, length) and grab a few frames to check.
-9. Send it: files over 30 MB can't reach my phone, so make a copy:
-   ffmpeg -i out.mp4 -c:v libx264 -crf 25 -preset slow -c:a copy <name>_small.mp4, then send that.
+   preview and final only redraw the beats whose staging changed since the last run (--force redraws all), so
+   fix -> preview rounds are quick.
+7. python make_video.py final <name>    (background) -> bounce/clips/<name>/out.mp4
+8. final checks the file itself (prints "check: 1080x1920, with sound, 52.2 s, ... OK"); grab a few frames to look.
+9. Send it: files over 30 MB can't reach my phone; final makes bounce/clips/<name>/<name>_small.mp4 for those. Send that.
 10. You can't hear audio: always ask me to listen.
 
 ## Voice I approved ("perfect"): teen boy narrator
-- voice.json: {"provider": "edge", "voice": "en-US-BrianNeural", "speed": 0.85, "pitch": "+20Hz"}
-  (audio_tools/make_voice.py was modified by us to read voice.json per clip, including "pitch").
-- Make it: python make_video.py voice <name> --target 999 --redo  (Edge TTS is flaky: on failure delete any vo_raw.* under
-  1000 bytes and retry).
-- Then redo the timing with longer comedy pauses and 1.15x speed:
-  python bounce/tools/vo_prep.py bounce/clips/<name> bounce/clips/<name>/script.txt 999 0.55   -> note "tidy" seconds T
-  python bounce/tools/vo_prep.py bounce/clips/<name> bounce/clips/<name>/script.txt <T/1.15> 0.55
-  (3rd arg = target seconds, it only speeds up; 4th = max pause, default 0.22.) 173 words ended at 52 s.
+- voice.json: {"provider": "edge", "voice": "en-US-BrianNeural", "speed": 0.85, "pitch": "+20Hz",
+  "max_pause": 0.55, "tempo": 1.15}
+  (max_pause = longer comedy pauses, tempo = then 1.15x faster; this replaces the old two-step vo_prep routine and
+  gives the same result: 173 words ended at 52.2 s.)
+- Make it: python make_video.py voice <name> --target 999 --redo   (Edge hiccups are retried automatically.)
 - Girl kid voice used before: en-US-AnaNeural, speed 1.1, pitch +10Hz.
 
 ## Things we added to the engine

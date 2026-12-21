@@ -413,8 +413,18 @@ inside a wall or counter). Then:
 
 - Look at the contact sheets (`sheet_*.jpg`). Check that every shot shows the place the line names, that extras
   never block the hero, that no camera sits inside a wall or prop, and that the bus and other moving props read.
-- Check `sfx.json` and `amb.json` exist. Run `ffprobe` on `out.mp4` and confirm 1080x1920, 24 fps, the right
-  duration and an audio stream.
+- Check `sfx.json` and `amb.json` exist. `final` probes `out.mp4` itself and prints `check: 1080x1920, with sound,
+  <length>, <size> -> OK`; anything else is a problem to fix.
+
+### How rendering works (fast path, 2026-12)
+
+`tools/story_render.py` bakes every beat, then reuses every segment whose bake, size, quality, render code and
+assets are unchanged since the last run of the same kind (preview: `segs_preview/`, final: `segs/`). Changed
+segments go to a few long-lived Blender workers (`render/worker.py`, driven by `tools/farm.py`; count =
+`render_jobs` in settings.json). While the GPU draws, the CPU grades, captions and encodes each finished segment
+to `segs/<i>/seg.mp4`; at the end they are joined (no re-encode) with the sound into `out.mp4`. So after a small
+plan.json fix, `preview`/`final` only redraw that beat. `--force` redraws everything; `--keep-frames` also saves
+every finished frame as PNG in `frames/`.
 - You cannot hear the audio: say so, and list what was placed.
 
 ## 6. Assets added for this pipeline
