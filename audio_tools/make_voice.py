@@ -50,10 +50,11 @@ def edge(text, voice, speed, out_dir, tries=5):
     import time
     import edge_tts
     rate = "%+d%%" % round((speed - 1.0) * 100)
+    proxy = os.environ.get("HTTPS_PROXY") or os.environ.get("https_proxy") or None     # cloud computers need this
     path = os.path.join(out_dir, "vo_raw.mp3")
     for k in range(tries):
         try:
-            asyncio.run(edge_tts.Communicate(text, voice, rate=rate, pitch=EDGE_PITCH).save(path))
+            asyncio.run(edge_tts.Communicate(text, voice, rate=rate, pitch=EDGE_PITCH, proxy=proxy).save(path))
             if os.path.getsize(path) >= 2000:
                 return path
             err = "Microsoft sent back an empty voice file"
